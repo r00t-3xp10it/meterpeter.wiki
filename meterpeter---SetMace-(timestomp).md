@@ -7,13 +7,13 @@ This Module allows attackers to .<br />
 This technic **Fails** if used more than once againts the same file ..<br /><br />
 
 **Quick Jump List:**<br />
-- [Schtasks - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
+- [Remote Set Mace - TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
 
 ---
 
 <br />
 
-### Step-By-Step
+### Remote Set Mace - TimeStomp
 
 1º - Start **'meterpeter'** to deliver **'Client'** to target
 ![pythonserver](https://user-images.githubusercontent.com/23490060/74612205-1bb3c100-50fb-11ea-8138-a3c9649a8201.png)
