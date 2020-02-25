@@ -3,6 +3,9 @@
 ### Description
 This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes Client with **'xx'** minuts of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minuts Until the Task its manually stoped|Deleted .. 'This Persistence mechanism its ussefull when Client faces network connection issues (Remote Client frequently disconnects)'.
 
+Quick Jump List:
+[Schtasks - Create Remote Task](https://)
+
 ---
 
 <br />
