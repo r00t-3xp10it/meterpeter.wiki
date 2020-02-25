@@ -6,11 +6,11 @@ This Module allows attackers to Persiste (**'run on every StartUp'**) the meterp
 This Article will also Teach Attackers how to Manipulate Remote-Host Tasks sutch as:<br />
 { retrieve task(s) Name(s), retrieve task(s) verbose information, delete remote task(s) }.<br /><br />
 
-**Remark:**<br />
+**Remark**<br />
 All the Modules Used in this article does not require the Client to be executed with Administrator Privs<br />
 Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br /><br />
 
-**Quick Jump List:**<br />
+**Quick Jump List**<br />
 - [Schtasks - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
 - [meterpeter - Manipulate Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
 - [meterpeter - Delete Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
