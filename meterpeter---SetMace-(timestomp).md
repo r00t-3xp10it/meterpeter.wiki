@@ -14,7 +14,7 @@
 2º - Chose to Run meterpeter **'PostExploit'** Module
 ![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
 
-3º - Chose to Run **'SetMace'** Module
+3º - Chose to Run meterpeter **'SetMace'** Module
 - a) Input Remote File Absoluct Path
 - b) Input Day/Month/year hh:mm:ss
 
