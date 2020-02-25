@@ -24,14 +24,32 @@ In this Module attacker needs to Input the full path were Client its remote stor
 
 ---
 
-5º - Manipulate Remote Tasks
+### Manipulate Remote Tasks
+
+1º - Sellect meterpeter **'AdvInfo'** Module
 ![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
 
-6º -
+2º - Sellect meterpeter **'ListTask'** Module
 ![adv12](https://user-images.githubusercontent.com/23490060/75204799-cebe9300-5769-11ea-8932-2b0823e0969f.png)
 
-7º -
+3º - Sellect meterpeter **'Inform'** Module<br />
+In this Module we can review the created task verbose information 
 ![inform](https://user-images.githubusercontent.com/23490060/75204913-278e2b80-576a-11ea-9940-509411fe633a.png)
 
-8º - 
+---
+
+<br />
+
+### Delete Remote Tasks
+
+1º - Sellect meterpeter **'AdvInfo'** Module
+![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
+
+2º - Sellect meterpeter **'ListTask'** Module
+![adv12](https://user-images.githubusercontent.com/23490060/75204799-cebe9300-5769-11ea-8932-2b0823e0969f.png)
+
+3º - Sellect meterpeter **'check'** Module<br />
+In this Module attacker can retrieve remote Task Name, thats going to be needed further ahead.
+
+4º - Sellect meterpeter **'Delete'** Module<br />
 ![del](https://user-images.githubusercontent.com/23490060/75205006-7e940080-576a-11ea-85ca-df7dbdddd80b.png)
