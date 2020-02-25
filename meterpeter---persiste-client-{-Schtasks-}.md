@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a remote task that executes Client with xx minuts of interval, Making the Client Beacons Home from xx to xx minuts.
+This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes Client with **'xx'** minuts of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minuts Until the Task its manually stoped|Deleted ..
 
 ---
 
