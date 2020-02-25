@@ -3,7 +3,8 @@
 ### Description
 This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes Client with **'xx'** minuts of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minuts Until the Task its manually stoped|Deleted .. 'This Persistence mechanism its ussefull when Client faces network connection issues (Remote Client frequently disconnects)'.<br />
 
-This Module will also allows Attackers to Manipulate Remote-Host Tasks sutch as: { retrieve task(s) Name(s), task verbose information, delete remote task(s) }.<br />
+This Module will also allows Attackers to Manipulate Remote-Host Tasks sutch as:<br />
+{ retrieve task(s) Name(s), task verbose information, delete remote task(s) }.<br />
 
 **Remark:**<br />
 All the Modules Used in this article does not require the Client to be executed with Administrator Privs<br />
