@@ -23,4 +23,4 @@
 <br />
 
 ### Remark:
-This technic can not used more than once againts the same file ..
+This technic Fails if used more than once againts the same file ..
