@@ -20,13 +20,11 @@ This Module allows attackers to Persiste (**'run on every StartUp'**) the meterp
 
 4º - Sellect meterpeter **'Schtasks'** Module<br />
 In this Module attacker needs to Input the full path were Client its remote stored and the Interval in minuts for Client Beacons Home. This Module will Create a Task that remote executes the Client in and Interval of **'xx'** Minuts defined by attacker.
-```
-1 - Input Client Absoluct Path: $env:tmp\Update-KB4524147.ps1
-2 - Input Beacon Interval (minuts): 10
-```
 ![fr](https://user-images.githubusercontent.com/23490060/75204561-1c86cb80-5769-11ea-9bd5-ea47c96fc038.png)
 
-5º -
+---
+
+5º - Manipulate Remote Tasks
 ![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
 
 6º -
