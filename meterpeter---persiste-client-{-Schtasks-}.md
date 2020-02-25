@@ -28,7 +28,7 @@ In this Module attacker needs to Input the full path were Client its remote stor
 ![fr](https://user-images.githubusercontent.com/23490060/75204561-1c86cb80-5769-11ea-9bd5-ea47c96fc038.png)
 
 
-- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
+- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
 ---
 
 <br />
@@ -42,9 +42,10 @@ In this Module attacker needs to Input the full path were Client its remote stor
 ![adv12](https://user-images.githubusercontent.com/23490060/75204799-cebe9300-5769-11ea-8932-2b0823e0969f.png)
 
 3º - Sellect meterpeter **'Inform'** Module<br />
-In this Module we can review the created task verbose information 
+In this Module we can Retrieve the **'created'** task verbose information 
 ![inform](https://user-images.githubusercontent.com/23490060/75204913-278e2b80-576a-11ea-9940-509411fe633a.png)
 
+- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
 ---
 
 <br />
@@ -61,4 +62,8 @@ In this Module we can review the created task verbose information
 In this Module attacker can retrieve remote Task Name, thats going to be needed further ahead.
 
 4º - Sellect meterpeter **'Delete'** Module<br />
+In this Module Attacker needs to Input the **'Task Name'** to be remote Deleted.
 ![del](https://user-images.githubusercontent.com/23490060/75205006-7e940080-576a-11ea-85ca-df7dbdddd80b.png)
+
+- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
+---
