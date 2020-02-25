@@ -5,7 +5,7 @@ This Module allows attackers to Persiste (**'run on every StartUp'**) the meterp
 
 **Remark:**<br />
 All the Modules Used in this article does not require the Client to be executed with Administrator Privs<br />
-Attakers can Use all Modules described in this article even if Client its executed in UserLand privileges.<br /><br />
+Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br /><br />
 
 **Quick Jump List:**<br />
 - [Schtasks - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
