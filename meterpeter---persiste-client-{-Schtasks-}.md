@@ -3,14 +3,16 @@
 ### Description
 This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes Client with **'xx'** minuts of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minuts Until the Task its manually stoped|Deleted .. 'This Persistence mechanism its ussefull when Client faces network connection issues (Remote Client frequently disconnects)'.
 
-Quick Jump List:
-[Schtasks - Create Remote Task](https://)
+**Quick Jump List:**<br />
+- [Schtasks - Create Remote Task](https://)
+- [meterpeter - Manipulate Remote Tasks](https://)
+- [meterpeter - Delete Remote Tasks](https://)
 
 ---
 
 <br />
 
-### Create Remote Task
+### Schtasks - Create Remote Task
 
 1º - Start **'meterpeter'** to deliver **'Client'** to target (Update-KB4524147.zip)
 ![pythonserver](https://user-images.githubusercontent.com/23490060/74612205-1bb3c100-50fb-11ea-8138-a3c9649a8201.png)
@@ -27,7 +29,9 @@ In this Module attacker needs to Input the full path were Client its remote stor
 
 ---
 
-### Manipulate Remote Tasks
+<br />
+
+### meterpeter - Manipulate Remote Tasks
 
 1º - Sellect meterpeter **'AdvInfo'** Module
 ![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
@@ -43,7 +47,7 @@ In this Module we can review the created task verbose information
 
 <br />
 
-### Delete Remote Tasks
+### meterpeter - Delete Remote Tasks
 
 1º - Sellect meterpeter **'AdvInfo'** Module
 ![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
