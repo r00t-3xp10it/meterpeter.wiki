@@ -15,5 +15,12 @@
 2º - Chose to Run meterpeter **'PostExploit'** Module
 ![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
 
-3º - SetMace Values
+3º - Chose to Run **'SetMace'** Module
+- a) Input Remote File Absoluct Path
+- b) Input Day/Month/year hh:mm:ss
 ![tree](https://user-images.githubusercontent.com/23490060/75203291-adf43e80-5765-11ea-8558-945103362cdd.png)
+
+<br />
+
+### Remark:
+This technic can not used more than once againts the same file ..
