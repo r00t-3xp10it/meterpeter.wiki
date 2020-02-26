@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to .<br />
+This Module allows attackers to Remote Manipulate Files|Applications TimeStomp Maces by changing **'created'** **'accessed'** and **'modified'** time fields in Files|Application Propertys tab.<br />
 
 **Remark:**<br />
 This technic **Fails** if used more than once againts the same file ..<br /><br />
