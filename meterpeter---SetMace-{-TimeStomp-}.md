@@ -7,7 +7,7 @@ This Module allows attackers to Remote Manipulate Files|Applications TimeStomp M
 This technic **Fails** if used more than once againts the same file ..<br /><br />
 
 **Quick Jump List:**<br />
-- [Remote Set Mace - TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-(timestomp)#remote-set-mace---timestomp)
+- [Remote Set Mace - TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D#remote-set-mace---timestomp)
 
 ---
 
