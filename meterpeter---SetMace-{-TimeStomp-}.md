@@ -27,5 +27,5 @@ This technic **Fails** if used more than once againts the same file ..<br /><br 
 
 ![tree](https://user-images.githubusercontent.com/23490060/75203291-adf43e80-5765-11ea-8558-945103362cdd.png)
 
-- [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-(timestomp)#remote-set-mace---timestomp)
+- [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D#description)
 ---
