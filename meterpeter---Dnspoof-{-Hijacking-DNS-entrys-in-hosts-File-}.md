@@ -37,7 +37,31 @@ Now everytime target access **'www.facebook.com'** on is default browser, it wil
 
 <br />
 
+
+### Retrieve remote Host hosts File
+
+1º - Sellect meterpeter **'PostExploit'** Module
+![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+
+2º - Sellect meterpeter **'Dnspoof'** Module
+![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
+
+3º - Sellect meterpeter - **'Check'** Module
+![dns3](https://user-images.githubusercontent.com/23490060/75306433-f6ccf580-5840-11ea-86d0-f7fe1530c626.png)
+
+- [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
+---
+
+<br />
+
 ### Revert Remote hosts File to Default Settings
+
+1º - Sellect meterpeter **'PostExploit'** Module
+![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+
+2º - Sellect meterpeter **'Dnspoof'** Module
+![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
+
 
 
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
