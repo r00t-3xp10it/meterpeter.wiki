@@ -4,10 +4,11 @@
 This Module allows attackers to .<br />
 [url] [Credential pharming - Mitre T1374](https://attack.mitre.org/techniques/T1374/)<br /><br />
 
-**Remark:**<br />
-- Its **'not'** recomended to use the **'Spoof'** Module twice before **'Defaulting'** hosts file ..<br /><br />
+**Remark**<br />
+- Its **'not'** recomended to use the **'Spoof'** Module twice before **'Defaulting'** hosts file ..<br />
+- To be abble to run **'Spoof'** or **'Default'** Modules of this article, its required **'Client Administrator'** Privs<br /><br />
 
-**Quick Jump List:**<br />
+**Article Quick Jump List**<br />
 - [Manipulate DNS entrys in hosts File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#manipulate-dns-entrys-in-hosts-file)<br />
 - [Retrieve remote-host hosts File Information](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#retrieve-remote-host-hosts-file-information)<br />
 - [Revert Remote hosts File to Default Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#revert-remote-hosts-file-to-default-settings)<br />
