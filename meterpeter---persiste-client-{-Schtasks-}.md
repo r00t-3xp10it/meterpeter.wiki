@@ -31,7 +31,7 @@ This Article will also Teach Attackers how to Manipulate Remote-Host Tasks sutch
 ![gf](https://user-images.githubusercontent.com/23490060/75204255-48558180-5768-11ea-95f9-6c88c6274c5e.png)
 
 4º - Sellect meterpeter **'Schtasks'** Module<br />
-In this Module attacker needs to Input the full path were Client its remote stored and the Interval in minuts for Client Beacons Home. This Module will Create a Task that remote executes the Client in an Interval of **'xx'** Minuts defined by attacker.
+In this Module attacker needs to Input the full path were the Client its remote stored and the Interval in minutes for the Client Beacons Home. This Module will Create a Task that remote executes the Client in an Interval of **'xx'** Minutes defined by attacker.
 ![fr](https://user-images.githubusercontent.com/23490060/75204561-1c86cb80-5769-11ea-9bd5-ea47c96fc038.png)
 
 
@@ -49,7 +49,7 @@ In this Module attacker needs to Input the full path were Client its remote stor
 ![adv12](https://user-images.githubusercontent.com/23490060/75204799-cebe9300-5769-11ea-8932-2b0823e0969f.png)
 
 3º - Sellect meterpeter **'Inform'** Module<br />
-In this Module we can Retrieve the **'created'** Task (or any task) verbose information 
+In this Module we can Review the **'created'** Task (or any other tasks) verbose information.
 ![inform](https://user-images.githubusercontent.com/23490060/75204913-278e2b80-576a-11ea-9940-509411fe633a.png)
 
 - [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
