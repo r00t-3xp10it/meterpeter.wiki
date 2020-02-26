@@ -6,7 +6,9 @@ This Module allows attackers to Hijack Remote-Host hosts File DNS entrys to be a
 
 **Remark**<br />
 - Its **'not'** recomended to use the **'Spoof'** Module twice before **'Defaulting'** hosts file ..<br />
-- To run **'Spoof'** or **'Default'** Modules of this article, its required **'Client:Administrator'** Privs<br /><br />
+- To run **'Spoof'** or **'Default'** Modules of this article, its required **'Client:Administrator'** Privs<br />
+- For this attack to work the **'Domain Name'** to be Redirected must **not be** in the browser cache.<br />
+  'Or target browser cache must be clean before this tecnic have any change of success'.<br /><br />
 
 **Article Quick Jump List**<br />
 - [Manipulate DNS entrys in hosts File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#manipulate-dns-entrys-in-hosts-file)<br />
