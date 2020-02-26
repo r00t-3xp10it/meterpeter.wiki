@@ -5,7 +5,7 @@ This Module allows attackers to .<br />
 [url] [Credential pharming - Mitre T1374](https://attack.mitre.org/techniques/T1374/)<br /><br />
 
 **Remark:**<br />
-- Its **'not'** recomended to use **'Spoof'** Module twice before **'Defaulting'** hosts file ..<br /><br />
+- Its **'not'** recomended to use the **'Spoof'** Module twice before **'Defaulting'** hosts file ..<br /><br />
 
 **Quick Jump List:**<br />
 - [Manipulate DNS entrys in hosts File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#manipulate-dns-entrys-in-hosts-file)<br />
