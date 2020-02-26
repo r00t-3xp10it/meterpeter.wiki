@@ -1,8 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Hijack Remote-Host hosts File DNS entrys to be abble to ReDirect target browsing .<br />
-[url] [Credential pharming - Mitre T1374](https://attack.mitre.org/techniques/T1374/)<br /><br />
+This Module allows attackers to Hijack Remote-Host hosts File DNS entrys to be abble to ReDirect target browsing . [url] [Credential pharming - Mitre T1374](https://attack.mitre.org/techniques/T1374/)<br /><br />
 
 **Remark**<br />
 - Its **'not'** recomended to use the **'Spoof'** Module twice before **'Defaulting'** hosts file ..<br />
