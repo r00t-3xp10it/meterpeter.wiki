@@ -1,11 +1,11 @@
 <br />
 
 ### Description
-This Module allows attackers to Remote Manipulate Files|Applications TimeStomp Maces by changing **'created'** **'accessed'** and **'modified'** time fields in Files|Application Propertys tab.<br />
+This Module allows attackers to Remote Manipulate Files|Applications TimeStomp Maces by changing **'created'** **'accessed'** and **'modified'** time fields in Files|Application Properties tab.<br />
 
 **Remark:**<br />
 - This technic **Fails** if used more than once againts the same file ..<br />
-- This technic its mostely used to fool **'forensic'** investigators that searchs for timestomps<br /><br />
+- This technic its mostely used to fool **'forensic'** investigators that searchs for TimeStomps<br /><br />
 
 **Quick Jump List:**<br />
 - [Remote Set Mace - TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D#remote-set-mace---timestomp)
