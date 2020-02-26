@@ -18,13 +18,11 @@ This technic **Fails** if used more than once againts the same file ..<br /><br 
 1º - Start **'meterpeter'** to deliver **'Client'** to target
 ![pythonserver](https://user-images.githubusercontent.com/23490060/74612205-1bb3c100-50fb-11ea-8138-a3c9649a8201.png)
 
-2º - Chose to Run meterpeter **'PostExploit'** Module
+2º - Sellect meterpeter **'PostExploit'** Module
 ![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
 
-3º - Chose to Run meterpeter **'SetMace'** Module
-- a) Input Remote File Absoluct Path
-- b) Input Day/Month/year hh:mm:ss
-
+3º - Sellect  meterpeter **'SetMace'** Module<br />
+This Module will ask attacker to Input **'Remote File Absoluct Path'** and **'Day/Month/year hh:mm:ss'**
 ![tree](https://user-images.githubusercontent.com/23490060/75203291-adf43e80-5765-11ea-8558-945103362cdd.png)
 
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D#description)
