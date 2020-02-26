@@ -7,8 +7,8 @@ This Article will also Teach Attackers how to Manipulate Remote-Host Tasks sutch
 { retrieve task(s) Name(s), retrieve task(s) verbose information, delete remote task(s) }.<br /><br />
 
 **Remark**<br />
-All the Modules Used in this article does not require the Client to be executed with Administrator Privs<br />
-Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br /><br />
+- All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
+- Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br /><br />
 
 **Quick Jump List**<br />
 - [Schtasks - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
