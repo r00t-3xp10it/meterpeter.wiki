@@ -26,6 +26,11 @@ This technic **Fails** if used more than once againts the same file ..<br /><br 
 3º - Sellect meterpeter **'Dnspoof'** Module
 ![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
 
+4º - Sellect meterpeter **'Spoof'** Module<br />
+In this Module attacker needs to Input **'Ip Addr to Redirect'** and **'Domain name to be Redirected'**..<br />
+Now everytime target access **'www.facebook.com'** it will be redirected to attacker apache2 in **'192.168.1.71'**<br />
+![dns2](https://user-images.githubusercontent.com/23490060/75305966-8a052b80-583f-11ea-817f-c3c624412c30.png)
+
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
 
 ---
