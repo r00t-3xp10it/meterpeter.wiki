@@ -31,7 +31,7 @@ This Article will also Teach Attackers how to Manipulate Remote-Host Tasks sutch
 ![gf](https://user-images.githubusercontent.com/23490060/75204255-48558180-5768-11ea-95f9-6c88c6274c5e.png)
 
 4º - Sellect meterpeter **'Schtasks'** Module<br />
-In this Module attacker needs to Input the full path were the Client its remote stored and the Interval in minutes for the Client Beacons Home. This Module will Create a Task that remote executes the Client in an Interval of **'xx'** Minutes defined by attacker.
+In this Module attacker needs to Input the full path were the Client its remote stored and the Interval in minutes for the Client Beacons Home (meterpeter Server). This Module will Create a Task that remote executes the Client in an Interval of **'xx'** Minutes defined by attacker.
 ![fr](https://user-images.githubusercontent.com/23490060/75204561-1c86cb80-5769-11ea-9bd5-ea47c96fc038.png)
 
 
