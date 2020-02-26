@@ -6,7 +6,7 @@ by changing **'created'** **'accessed'** and **'modified'** time fields in Files
 [url] [TimeStomp - Host forensic analysis bypass - Mitre T1099](https://attack.mitre.org/techniques/T1099/)
 
 **Remark:**<br />
-- This technic **Fails** if used more than once againts the same file ..<br />
+- This technic **Fails** if used more than once againts the same File|Appl ..<br />
 - This technic its mostely used to fool **'forensic'** investigators that searchs for TimeStomps<br /><br />
 
 **Article Quick Jump List:**<br />
