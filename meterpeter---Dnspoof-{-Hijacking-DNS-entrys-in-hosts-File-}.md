@@ -9,6 +9,7 @@ This technic **Fails** if used more than once againts the same file ..<br /><br 
 
 **Quick Jump List:**<br />
 - [Manipulate DNS entrys in hosts File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#manipulate-dns-entrys-in-hosts-file)<br />
+- [Retrieve remote-host hosts File Information](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#retrieve-remote-host-hosts-file-information)<br />
 - [Revert Remote hosts File to Default Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#revert-remote-hosts-file-to-default-settings)<br />
 
 ---
