@@ -64,7 +64,9 @@ In this Module attacker can retrieve remote-host host file contents ..
 2º - Sellect meterpeter **'Dnspoof'** Module
 ![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
 
-
+3º - Sellect meterpeter **'Default'** Module<br />
+When Using the **'Spoof'** Module, meterpeter will backup the original hosts file that this function uses.
+![dns4](https://user-images.githubusercontent.com/23490060/75306799-fb45de00-5841-11ea-9313-c1f349e61164.png)
 
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
 ---
