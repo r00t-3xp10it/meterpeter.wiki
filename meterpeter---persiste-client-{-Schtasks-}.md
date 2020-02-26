@@ -66,11 +66,11 @@ In this Module we can Retrieve the **'created'** Task (or any task) verbose info
 ![adv12](https://user-images.githubusercontent.com/23490060/75204799-cebe9300-5769-11ea-8932-2b0823e0969f.png)
 
 3º - Sellect meterpeter **'check'** Module<br />
-In this Module attacker can retrieve remote Task Name, thats going to be needed further ahead.
+In this Module attacker can retrieve remote **'TaskName'**, thats going to be needed further ahead.
 ![check](https://user-images.githubusercontent.com/23490060/75302076-aa7bb880-5834-11ea-918d-97177f63de4e.png)
 
 4º - Sellect meterpeter **'Delete'** Module<br />
-In this Module Attacker needs to Input the **'Task Name'** to be remote Deleted.
+In this Module Attacker needs to Input the **'TaskName'** to be remote Deleted.
 ![del](https://user-images.githubusercontent.com/23490060/75205006-7e940080-576a-11ea-85ca-df7dbdddd80b.png)
 
 - [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
