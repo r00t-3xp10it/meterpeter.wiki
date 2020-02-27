@@ -69,7 +69,7 @@ In this Module we can Review the **'created'** Task (or any other tasks) verbose
 In this Module attacker can retrieve remote **'TaskName'**, thats going to be needed further ahead.
 ![check](https://user-images.githubusercontent.com/23490060/75302076-aa7bb880-5834-11ea-918d-97177f63de4e.png)
 
-4º - Sellect meterpeter **'Delete'** Module<br />
+4º - Sellect meterpeter **'AdvInfo'** -> **'ListTask'** -> **'Delete'** Module<br />
 In this Module Attacker needs to Input the **'TaskName'** to be remote Deleted.
 ![del](https://user-images.githubusercontent.com/23490060/75205006-7e940080-576a-11ea-85ca-df7dbdddd80b.png)
 
