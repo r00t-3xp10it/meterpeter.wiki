@@ -67,7 +67,7 @@ In this Module attacker can retrieve remote-host **'`hosts`'** file contents ..
 ![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
 
 3º - Sellect meterpeter **'`Default`'** Module<br />
-When Using the **'`Spoof`'** Module, meterpeter will backup the original **'`hosts`'** file that this function uses.
+When Using **'`Spoof`'** Module, meterpeter will backup the original **'`hosts`'** file that this function uses.
 ![dns4](https://user-images.githubusercontent.com/23490060/75306799-fb45de00-5841-11ea-9313-c1f349e61164.png)
 - Its **'not'** recomended to use **'`Spoof`'** Module twice before **'Defaulting'** hosts file ..<br /><br />
 
