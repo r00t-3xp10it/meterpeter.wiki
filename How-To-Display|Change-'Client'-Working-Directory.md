@@ -8,7 +8,7 @@ This Module Teach attackers How To Display|Change meterpeter **'Client'** Workin
 - we can use **'cd'** Command or **'$env:'** (environment variables) to change meterpeter working dir ..<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - How To Display|Change 'Client' Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-client-working-directory)<br />
+- [meterpeter - How To Display|Change 'Client' Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
 
 ---
 
