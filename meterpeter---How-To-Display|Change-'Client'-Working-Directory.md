@@ -2,13 +2,13 @@
 
 ### Description
 This Module Teach attackers How To Display|Change **'Client'** Working Directory.<br />
-**Client** Remote Working directory its located in **$env:tmp**, But meterpeter gives us access to one **'Interactive powershell console',**<br />That means that all powershell commands executed in **' :meterpeter> '** prompt will be executed remotely.<br /><br />
+**Client** Remote Working directory its located in **$env:tmp**, But meterpeter gives us access to one **'Interactive powershell console',** That means that all powershell commands executed in **' :meterpeter> '** prompt will be executed remotely.<br /><br />
 
 **Remark**<br />
 - we can use **'cd'** PS Command or **'$env:'** (evironement variables) to change meterpeter working dir ..<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - How To Display|Change 'Client' Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#manipulate-dns-entrys-in-hosts-file)<br />
+- [meterpeter - How To Display|Change 'Client' Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-client-working-directory)<br />
 
 ---
 
