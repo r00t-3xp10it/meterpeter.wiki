@@ -50,7 +50,7 @@ Now everytime target access **'`www.facebook.com`'** on is default browser, it w
 ![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
 
 3º - Sellect meterpeter - **'`Check`'** Module<br />
-In this Module attacker can retrieve remote-host **'`host`'** file contents ..
+In this Module attacker can retrieve remote-host **'`hosts`'** file contents ..
 ![dns3](https://user-images.githubusercontent.com/23490060/75306433-f6ccf580-5840-11ea-86d0-f7fe1530c626.png)
 
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
@@ -60,16 +60,16 @@ In this Module attacker can retrieve remote-host **'`host`'** file contents ..
 
 ### Revert Remote hosts File to Default Settings
 
-1º - Sellect meterpeter **'PostExploit'** Module
+1º - Sellect meterpeter **'`PostExploit`'** Module
 ![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
 
-2º - Sellect meterpeter **'Dnspoof'** Module
+2º - Sellect meterpeter **'`Dnspoof`'** Module
 ![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
 
-3º - Sellect meterpeter **'Default'** Module<br />
-When Using the **'Spoof'** Module, meterpeter will backup the original hosts file that this function uses.
+3º - Sellect meterpeter **'`Default`'** Module<br />
+When Using the **'`Spoof`'** Module, meterpeter will backup the original **'`hosts`'** file that this function uses.
 ![dns4](https://user-images.githubusercontent.com/23490060/75306799-fb45de00-5841-11ea-9313-c1f349e61164.png)
-- Its **'not'** recomended to use **'Spoof'** Module twice before **'Defaulting'** hosts file ..<br /><br />
+- Its **'not'** recomended to use **'`Spoof`'** Module twice before **'Defaulting'** hosts file ..<br /><br />
 
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
 ---
