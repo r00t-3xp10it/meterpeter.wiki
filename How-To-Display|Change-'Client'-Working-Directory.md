@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module Teach attackers How To Display|Change **'Client'** Working Directory.<br />
+This Module Teach attackers How To Display|Change meterpeter **'Client'** Working Directory.<br />
 **Client** Remote Working directory its located in **$env:tmp**, But meterpeter gives us access to one **'Interactive powershell console',** That means that all powershell commands executed in **' :meterpeter> '** prompt will be executed remotely.<br /><br />
 
 **Remark**<br />
