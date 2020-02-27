@@ -20,4 +20,4 @@ This Module Teach attackers How To Display|Change meterpeter **'Client'** Workin
 Environment variables (or Absoluct Paths) can be used to change the meterpeter working dir ..
 ![dirs2](https://user-images.githubusercontent.com/23490060/75086924-e01d5a80-5531-11ea-84a5-87fcc1aa6818.png)
 
-- **[Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#quick-jump-list)**<br />
+- **[Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)**<br />
