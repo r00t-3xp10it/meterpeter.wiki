@@ -1,14 +1,14 @@
 <br />
 
 ### Description
-This Module allows attackers to .<br /><br />
+This Module allows attackers to retrieve Client **'running privileges'**, **'working directory'** and if **'PSv2 downgrade attack'** its available in remote target machine...<br /><br />
 
 
 **Remark**<br />
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#retrieve-user-sellected-folder-permissions)
+- [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges#retrieve-client-shell-pathprivileges)
 
 ---
 
