@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to retrieve Client **'running privileges'**, **'working directory'** and if **'PSv2 downgrade attack'** its available in remote target machine...<br /><br />
+This Module allows attackers to retrieve Client **'running privileges'**, **'working directory'**<br />and if **'PSv2 downgrade attack'** its available in remote target machine...<br /><br />
 
 
 **Remark**<br />
