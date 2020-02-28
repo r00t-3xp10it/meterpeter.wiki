@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Wiki Teach attackers How To Display|Change meterpeter **'Client'** Working Directory.<br />
+This Wiki explains How To Display|Change meterpeter remote **'Client'** Working Directory.<br />
 **Client** Remote Working directory its located in **`$env:tmp`** (IF the dropper.bat its executed), But meterpeter gives us access to one **'Interactive powershell console',** That means that all powershell commands executed in **`:meterpeter>`** prompt will be executed remotely sutch as: **`cd <DirName>`**<br /><br />
 
 **Remark**<br />
