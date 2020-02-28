@@ -9,7 +9,7 @@ Welcome to the meterpeter wiki!
 [4] [meterpeter - Persist Remote Client - Using Schtasks Native Appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
 [5] [meterpeter - Dnspoof  - Hijacking DNS Entrys In Remote **`hosts`** File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
 [6] [meterpeter - Retrive Remote-Host Stored WiFi Acess Point Passwords](https://not-done-yet)<br />
-[7] [meterpeter - Retrieve Remote-Host Weak Services|Folders Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions)<br />
+[7] [meterpeter - Retrieve Remote-Host Weak Services|Folders Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
 
 ---
 
