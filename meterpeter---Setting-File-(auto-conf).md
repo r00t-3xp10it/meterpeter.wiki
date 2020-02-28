@@ -18,13 +18,6 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 ![set1](https://user-images.githubusercontent.com/23490060/75512221-9c6e9900-59e8-11ea-9144-fbe5cf9433db.png)
 
-- Edit **'`SettingZZZ.txt`'** Conf File ussing your fav text editor
-- Change Values To Suite your needs
-- save file (rename it from SettingsZZZ.txt to Settings.txt)
-- run meterpeter Script
-
-<br />
-
 |Value|Default|Description|Remark|
 |---|---|---|---|
 |HTTPSERVER|8087|Python http.server Number Port|Only Available in windows Distros|
@@ -32,8 +25,16 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 |PORT|666|Local Port Number to use in Handler\|Client Reverse Shell|Any range accepted|
 |OBFUS|2 (BXOR)|Obfuscation Sellection to use in Client (ANCII\|BXOR)|1 or 2 options available|
 
+<br /><br />
 
+- 1º -Edit **'`SettingZZZ.txt`'** Conf File ussing your fav text editor
+- 2º - Change Values To Suite your needs
+- 3º - save file (rename it from SettingsZZZ.txt to Settings.txt)
+- 4º - run meterpeter Script (powershell -File meterpeter.ps1)
 
+<br />
+
+- [Jump To Top]()<br />
 ---
 
 <br />
