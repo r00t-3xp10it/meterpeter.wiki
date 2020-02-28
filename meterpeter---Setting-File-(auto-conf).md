@@ -16,10 +16,12 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 ### How To Change Values Inside Settings File
 
-```
-Edit 'SettingZZZ.txt' File, change the values and save the file as 'Settings.txt'
-```
 ![set1](https://user-images.githubusercontent.com/23490060/75512221-9c6e9900-59e8-11ea-9144-fbe5cf9433db.png)
+
+- Edit **'`SettingZZZ.txt`'** Conf File ussing your fav text editor
+- Change Values To Suite your needs
+- save file (rename it from SettingsZZZ.txt to Settings.txt)
+- run meterpeter Script
 
 |Value|Default|Description|Remark|
 |---|---|---|---|
