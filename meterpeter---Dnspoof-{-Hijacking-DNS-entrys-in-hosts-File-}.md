@@ -4,7 +4,7 @@
 This Module allows attackers to Hijack Remote-Host hosts File DNS entrys to be abble to ReDirect target browsing . [url] [Credential pharming - Mitre T1374](https://attack.mitre.org/techniques/T1374/)<br /><br />
 
 **Remark**<br />
-- Its **'not'** recomended to use the **'`Spoof`'** Module twice before **'Defaulting'** hosts file ..<br />
+- Its **'not'** recomended to use the **'`Spoof`'** Module twice before **'Defaulting'** the hosts file ..<br />
 - To run **'`Spoof`'** or **'`Default`'** Modules of this article, its required **'`Client:Administrator`'** Privs<br />
 - For this attack to work the **'Domain Name'** to be Redirected must **not be** in the browser cache.<br />
   'Or target browser cache must be clean before this tecnic have any change of success'.<br /><br />
@@ -50,7 +50,7 @@ Now everytime target access **'`www.facebook.com`'** on is default browser, it w
 ![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
 
 3º - Sellect meterpeter - **'`Check`'** Module<br />
-In this Module attacker can retrieve remote-host **'`hosts`'** file contents ..
+In this Module attacker can retrieve remote-host **'`hosts`'** file contents or check if **'``Spoof`'** Module as successfuly added the dns entry ..
 ![dns3](https://user-images.githubusercontent.com/23490060/75306433-f6ccf580-5840-11ea-86d0-f7fe1530c626.png)
 
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
