@@ -9,9 +9,9 @@ This Module allows attackers to .<br />[url] [File System Permissions Weakness -
 - Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br /><br />
 
 **Article Quick Jump List**<br />
-- [Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#retrieve-user-sellected-folder-permissions)
-- [meterpeter - Manipulate Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
-- [meterpeter - Delete Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
+- [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#retrieve-user-sellected-folder-permissions)
+- [meterpeter - Search for weak Folder Permissions recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
+- [meterpeter - Search for Unquoted Service Folder Paths](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
 
 ---
 
@@ -33,7 +33,7 @@ This Module allows attacker to **manualy** input one directory to be scaned.
 
 <br />
 
-### search for weak Folder Permissions recursive (Everyone)
+### Search for weak Folder Permissions recursive
 
 ### Search for Unquoted Service Folder Paths 
 
