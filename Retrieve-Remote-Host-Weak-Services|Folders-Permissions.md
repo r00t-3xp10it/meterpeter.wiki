@@ -25,7 +25,7 @@ This Module allows attackers to . [url] [Scheduled Task - Mitre ATT&CK technique
 2º - Sellect meterpeter **'`ListPriv`'** Module
 ![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
 
-3º - Sellect meterpeter **'`Check`'** Module
+3º - Sellect meterpeter **'`Check`'** Module<br />
 This Module allows attacker to **manualy** input one directory to be scaned.
 ![priv2](https://user-images.githubusercontent.com/23490060/75508694-e2256480-59dc-11ea-89ba-efd81b697c41.png)
 
