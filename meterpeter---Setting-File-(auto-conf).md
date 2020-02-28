@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration File (under meterpeter Working Dir)<br />To automate the creation of **'`Client|AttackVector`'** tasks on meterpeter startup.<br /><br />
+This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration File (under meterpeter Working Dir). To automate the creation of **'`Client|AttackVector`'** tasks on meterpeter startup.<br /><br />
 
 **Remark**<br />
 - To Automate the **Creation|Deliver** of payloads, we must rename  **'`SettingsZZZ.txt`'** to **'`Settings.txt`'**.<br /><br />
