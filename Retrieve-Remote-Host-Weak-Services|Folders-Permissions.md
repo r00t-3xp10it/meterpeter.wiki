@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes the Client with **'xx'** minutes of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minutes Until the Task its manually Stoped|Deleted .. 'This Persistence mechanism its ussefull when the Client faces network connection issues (Remote Client frequently disconnects)'. [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
+This Module allows attackers to . [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
 
 
 **Remark**<br />
