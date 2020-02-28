@@ -27,10 +27,13 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 <br />
 
-- 1º -Edit **'`SettingZZZ.txt`'** Conf File ussing your fav text editor
-- 2º - Change Values To Suite your needs
-- 3º - save file (rename it from SettingsZZZ.txt to Settings.txt)
-- 4º - run meterpeter Script (powershell -File meterpeter.ps1)
+**Step-By-Step**<br />
+```
+1º - Edit SettingZZZ.txt Conf File using your fav text editor
+2º - Change the Values To Suite your needs
+3º - Save file (rename it from SettingsZZZ.txt to Settings.txt)
+4º - Run meterpeter Script (powershell -File meterpeter.ps1)
+```
 
 <br />
 
@@ -41,6 +44,9 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 ### How to `Disable` Settings File
 
+```
+1º - Rename Settings.txt to SettingsZZZ.txt
+```
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf)#description)**<br />
 ---
