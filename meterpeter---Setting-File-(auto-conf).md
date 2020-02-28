@@ -19,11 +19,11 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 ![set1](https://user-images.githubusercontent.com/23490060/75512221-9c6e9900-59e8-11ea-9144-fbe5cf9433db.png)
 
 
-|Value|Default Value|Description|Remark|
+|Value|Default|Description|Remark|
 |---|---|---|---|
-|HTTPSERVER|8087|Python http.server Number Port|Only Available for windows Distros|
-|IP|192.168.1.72|Local Ip Address to use in Handler\|Client Reverse Shell|Only LAN sccepted|
-|PORT|666|Local Port Number to use in Handler\|Client Reverse Shell|Any Range accepted|
+|HTTPSERVER|8087|Python http.server Number Port|Only Available in windows Distros|
+|IP|192.168.1.72|Local Ip Address to use in Handler\|Client Reverse Shell|Only LAN accepted|
+|PORT|666|Local Port Number to use in Handler\|Client Reverse Shell|Any range accepted|
 |OBFUS|2 (BXOR)|Obfuscation Sellection to use in Client (ANCII\|BXOR)|1 or 2 options available|
 
 
