@@ -8,7 +8,7 @@ Welcome to the meterpeter wiki!
 [3] [meterpeter - SetMace - Change Remote-Host Files|Appl TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
 [4] [meterpeter - Persist Remote Client - Using Schtasks Native Appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
 [5] [meterpeter - Dnspoof  - Hijacking DNS Entrys In Remote **`hosts`** File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
-[6] [meterpeter - Retrive Remote-Host Stored WiFi Acess Point Passwords](https://not-done-yet)<br />
+[6] [meterpeter - Retrive Remote-Host Stored WiFi Acess Point Passwords](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Acess-Point-Passwords)<br />
 [7] [meterpeter - Retrieve Remote-Host Weak Services|Folders Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
 
 ---
