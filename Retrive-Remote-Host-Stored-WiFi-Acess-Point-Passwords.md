@@ -47,7 +47,7 @@ This Module Retrieves remote wifi profile information..
 This Module allows attackers to List all stored SSID Profiles.
 ![wifi2](https://user-images.githubusercontent.com/23490060/75574416-2739ad00-5a56-11ea-9404-ca3c5f002eb6.png)
 
-4º - Sellect meterpeter **'`SSIDPass`'** Module<br />
+4º - Sellect meterpeter **'`AdvInfo`'** -> **'`ListWifi`'** -> **'`SSIDPass`'** Module<br />
 This Module allows attackers to Retrieve Sellected SSID profile access point passwords
 ![wifi3](https://user-images.githubusercontent.com/23490060/75574850-eee69e80-5a56-11ea-9e7d-85a4ce8079b5.png)
 
