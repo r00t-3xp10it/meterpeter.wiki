@@ -16,6 +16,8 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 ### How To Change Values Inside Settings File
 
+![set1](https://user-images.githubusercontent.com/23490060/75512221-9c6e9900-59e8-11ea-9144-fbe5cf9433db.png)
+
 
 ---
 
