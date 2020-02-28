@@ -50,7 +50,7 @@ Now everytime target access **'`www.facebook.com`'** on is default browser, it w
 ![dns1](https://user-images.githubusercontent.com/23490060/75305372-cdf73100-583d-11ea-8247-f9e2e9dbd64a.png)
 
 3º - Sellect meterpeter - **'`Check`'** Module<br />
-In this Module attacker can retrieve remote-host **'`hosts`'** file contents or to check if **'`Spoof`'** Module has successfuly added our dns entry to hosts file (Its Not required Client:admin privs to run this module)..
+In this Module attacker can retrieve remote **'`hosts`'** file contents or to check if **'`Spoof`'** Module has successfuly added our dns entry to hosts file (Its Not required Client:admin privs to run this module)..
 ![dns3](https://user-images.githubusercontent.com/23490060/75306433-f6ccf580-5840-11ea-86d0-f7fe1530c626.png)
 
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D#description)
