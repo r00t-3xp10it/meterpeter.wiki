@@ -18,6 +18,14 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 ![set1](https://user-images.githubusercontent.com/23490060/75512221-9c6e9900-59e8-11ea-9144-fbe5cf9433db.png)
 
+|---|---|
+|Value|Description|
+|HTTPSERVER|Python http.server Number Port|
+|IP|Local Ip Address to use in Handler|Client Reverse Shell|
+|PORT|Local Port Number to use in Handler|Client Reverse Shell|
+|OBFUS|Obfuscation Sellection to use in Client (ANCII|BXOR)|
+
+
 
 ---
 
