@@ -25,7 +25,7 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 |PORT|666|Local Port Number to use in Handler\|Client Reverse Shell|Any range accepted|
 |OBFUS|2 (BXOR)|Obfuscation Sellection to use in Client (ANCII\|BXOR)|1 or 2 options available|
 
-<br /><br />
+<br />
 
 - 1º -Edit **'`SettingZZZ.txt`'** Conf File ussing your fav text editor
 - 2º - Change Values To Suite your needs
