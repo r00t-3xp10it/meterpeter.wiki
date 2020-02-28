@@ -8,7 +8,7 @@ by changing **`created`** **`accessed`** and **`modified`** time fields in Files
 **Remark:**<br />
 - This technic **'Fails'** if used more than once againts the same File|Appl ..<br />
 - The Module Used in this article does not require the Client to be executed with Admin Privileges<br />
-- This technic its mostely used to Trick **`forensic`** investigators that relays for TimeStomps<br /><br />
+- This technic its mostely used to Trick **`forensic`** investigators that relays on TimeStomps<br /><br />
 
 **Article Quick Jump List:**<br />
 - [Remote Set Mace - TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D#remote-set-mace---timestomp)
