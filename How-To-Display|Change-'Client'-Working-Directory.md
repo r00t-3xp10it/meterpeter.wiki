@@ -6,7 +6,8 @@ This Wiki explains How To Display|Change meterpeter remote **'Client'** Working 
 
 **Remark**<br />
 - we can use **`cd`** Command or **`$env:`** (environment variables) to change the Client working dir ..<br />
-- Client default working dir is: **`$env:tmp`** and meterpeter working dir depends of were its executed.<br /><br />
+- Client default working dir is: **`$env:tmp`** and meterpeter working dir depends of were its executed.<br />
+- meterpeter.ps1 **must** be executed inside meterpeter directory because it depends of other scripts<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - How To Display|Change 'Client' Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
