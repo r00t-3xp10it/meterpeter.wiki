@@ -13,7 +13,6 @@ This Module allows attackers to .<br />[url] [File System Permissions Weakness -
 - [meterpeter - Search for weak Folder Permissions recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#search-for-weak-folder-permissions-recursive)
 - [meterpeter - Search for Unquoted Service Folder Paths](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#search-for-unquoted-service-folder-paths)
 
-- [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#description)
 ---
 
 <br />
