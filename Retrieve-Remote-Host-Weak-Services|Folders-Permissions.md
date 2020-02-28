@@ -51,4 +51,12 @@ This Module will start scanning from the User Input directory recursive for **'E
 
 ### Search for Unquoted Service Folder Paths 
 
+1º - Sellect meterpeter **'`AdvInfo`'** Module
+![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
+
+2º - Sellect meterpeter **'`ListPriv`'** Module
+![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
+
+3º - Sellect meterpeter **'`Service`'** Module<br />
+![priv4](https://user-images.githubusercontent.com/23490060/75509767-a8565d00-59e0-11ea-9ec3-295ae02966f3.png)
 
