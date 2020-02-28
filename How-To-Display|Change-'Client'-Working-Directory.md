@@ -6,8 +6,7 @@ This Wiki Teach attackers How To Display|Change meterpeter **'Client'** Working 
 
 **Remark**<br />
 - we can use **`cd`** Command or **`$env:`** (environment variables) to change Client working dir ..<br />
-- Client and meterpeter working directorys depends of were those scripts are executed.<br />
-  But because of post-exploitation automation, dropper.bat sets the Client default workind dir to **`$env:tmp`**<br />
+- Client default working dir is: **`$env:tmp`** and meterpeter working dir depends of were its executed.<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - How To Display|Change 'Client' Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
