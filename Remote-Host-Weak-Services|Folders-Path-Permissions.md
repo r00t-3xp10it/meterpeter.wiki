@@ -7,7 +7,7 @@ This Module allows attackers to Remote search for weak **'`Service|Folder`'** Pa
 **Remark**<br />
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
 - Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br />
-- This Module uses **'[icacls.exe](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/icacls)'** windows native signed binary to retrieve permissions<br /><br />
+- This Module uses **'[icacls.exe](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/icacls)'** windows native signed binary to retrieve **'Folder|Files'** permissions<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#retrieve-user-sellected-folder-permissions)
