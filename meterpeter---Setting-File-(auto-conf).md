@@ -14,7 +14,7 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 <br />
 
-### How To Change Values Inside Settings File
+### How `Enable` Settings File
 
 ![set1](https://user-images.githubusercontent.com/23490060/75512221-9c6e9900-59e8-11ea-9144-fbe5cf9433db.png)
 
@@ -39,7 +39,7 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 <br />
 
-### How to Enable|Disable Settings File
+### How to `Disable` Settings File
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf)#description)**<br />
