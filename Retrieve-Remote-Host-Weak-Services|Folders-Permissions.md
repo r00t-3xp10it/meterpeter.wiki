@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to .<br />[url] [File System Permissions Weakness - Mitre ATT&CK technique T1044](https://attack.mitre.org/techniques/T1044/)<br />
+This Module allows attackers to Remote search for weak Service|Folder Path Permissions. This type of vulnerability in windows filesystem allows attackers to hijack original binary execution to be abble to elevate privileges or to simple run our binary everytime the service its started (persistence). [url] [File System Permissions Weakness - Mitre ATT&CK technique T1044](https://attack.mitre.org/techniques/T1044/)<br />
 
 
 **Remark**<br />
