@@ -35,6 +35,20 @@ This Module allows attacker to **manualy** input one directory to be scaned.
 
 ### Search for weak Folder Permissions recursive
 
+1º - Sellect meterpeter **'`AdvInfo`'** Module
+![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
+
+2º - Sellect meterpeter **'`ListPriv`'** Module
+![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
+
+3º - Sellect meterpeter **'`WeakDir`'** Module<br />
+This Module will start scanning from the User Input directory recursive for **'Everyone (I) (F) (W)'** Weak Permissions in Folders|Files and presents a list of found directorys (IF any) .. 
+![priv3](https://user-images.githubusercontent.com/23490060/75509246-d63aa200-59de-11ea-8b2a-2794a1125b59.png)
+
+---
+
+<br />
+
 ### Search for Unquoted Service Folder Paths 
 
 
