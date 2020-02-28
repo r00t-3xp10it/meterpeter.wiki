@@ -1,6 +1,6 @@
 Welcome to the meterpeter wiki!
 
-![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)<br /><br />
+![trdl](https://user-images.githubusercontent.com/23490060/75587705-fb76f100-5a6e-11ea-9e6f-a3ae15c68dac.png)<br /><br />
 
 
 [1] [meterpeter - Settings File (auto-conf)](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf))<br />
