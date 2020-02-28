@@ -16,8 +16,10 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 
 ### How To Change Values Inside Settings File
 
+```
+Edit SettingZZZ.txt File in your fav editor, change the values to suite your needs and save the file as Settings.txt
+```
 ![set1](https://user-images.githubusercontent.com/23490060/75512221-9c6e9900-59e8-11ea-9144-fbe5cf9433db.png)
-
 
 |Value|Default|Description|Remark|
 |---|---|---|---|
