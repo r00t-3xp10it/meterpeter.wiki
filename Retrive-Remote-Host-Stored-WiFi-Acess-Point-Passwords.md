@@ -8,7 +8,7 @@ This Module allows attackers to .<br />[url] [File System Permissions Weakness -
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Retrieve remote Wifi Profile Information](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-weak-folder-permissions-recursive)
+- [meterpeter - Retrieve remote Wifi Profile Information](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Acess-Point-Passwords#retrieve-remote-wifi-profile-information)
 - [meterpeter - Retrive Remote Host Stored WiFi Acess Point Passwords](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#retrieve-user-sellected-folder-permissions)
 
 ---
