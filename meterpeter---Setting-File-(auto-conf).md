@@ -1,18 +1,24 @@
 <br />
 
 ### Description
-This Wiki explains How To Display|Change meterpeter remote **'Client'** Working Directory.<br />
-**Client** Remote Working directory its located in **`$env:tmp`** (IF the dropper.bat its executed), But meterpeter gives us access to one **'Interactive powershell console',** That means that all powershell commands executed in **`:meterpeter>`** prompt will be executed remotely sutch as: **`cd <DirName>`**<br /><br />
+This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration File (under meterpeter Working Dir)<br />To automate the creation of **'`Client|AttackVector`'** tasks on meterpeter startup.<br /><br />
 
 **Remark**<br />
-- we can use **`cd`** Command or **`$env:`** (environment variables) to change the Client working dir ..<br />
-- Client default working dir is: **`$env:tmp`** and meterpeter working dir depends of were its executed.<br /><br />
+- To Automate the **Creation|Deliver** of payloads, we must rename  **'`SettingsZZZ.txt`'** to **'`Settings.txt`'**.<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - How To Display|Change 'Client' Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
+- [meterpeter - How To Change Values Inside Settings File](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
+- [meterpeter - How to Enable|Disable Settings File](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
 
 ---
 
 <br />
 
-#### How To Display|Change meterpeter 'Client' Working Directory
+#### How To Change Values Inside Settings File
+
+
+---
+
+<br />
+
+### How to Enable|Disable Settings File
