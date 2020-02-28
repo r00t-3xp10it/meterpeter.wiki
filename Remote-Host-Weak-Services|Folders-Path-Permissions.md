@@ -43,7 +43,7 @@ This Module allows attacker to **manualy** input one directory to be scaned.
 ![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
 
 3º - Sellect meterpeter **'`WeakDir`'** Module<br />
-This Module will start scanning from the User Input directory recursive for **'Everyone (I) (F) (W)'** Weak Permissions in Folders|Files and presents a list of found directorys (IF any) .. Those Directorys can be then used to Elevate Privileges like described in the follow [article](https://www.greyhathacker.net/?p=738) or to Execute your Binary|Application with SYSTEM Privileges..
+This Module will start scanning from the User Input directory recursive for **'Everyone (I) (F) (W)'** Weak Permissions in Folders|Files Paths and presents a list of found directorys (IF any) .. Those Directorys can be then used to Elevate Privileges like described in the follow Article: [greyhathacker](https://www.greyhathacker.net/?p=738) or to Execute your Binary|Application with SYSTEM Privileges..
 ![priv3](https://user-images.githubusercontent.com/23490060/75509246-d63aa200-59de-11ea-8b2a-2794a1125b59.png)
 
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#description)
