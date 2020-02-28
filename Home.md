@@ -14,4 +14,10 @@ Welcome to the meterpeter wiki!
 
 ---
 
+<br />
+
+### Terminal Personalization (optional)
+
+
+
 ### ☠ Suspicious Shell Activity (RedTeam @2020) ☠
