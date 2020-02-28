@@ -4,9 +4,7 @@ Welcome to the meterpeter wiki!
 
 
 [1] [meterpeter - Settings File (auto-conf)](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf))<br />
-
-[2] [meterpeter - Retrieve Client Shell Path|Privileges]()<br />
-
+[2] [meterpeter - Retrieve Client Shell Path|Privileges](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges)<br />
 [3] [meterpeter - How To Display|Change Client Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
 [4] [meterpeter - SetMace - Change Remote-Host Files|Appl TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
 [5] [meterpeter - Persist Remote Client - Using Schtasks Native Appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
