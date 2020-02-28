@@ -7,7 +7,7 @@ This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration F
 - To Automate the **Creation|Deliver** of payloads, rename  **'`SettingsZZZ.txt`'** to **'`Settings.txt`'**.<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - How To Change Values Inside Settings File](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
+- [meterpeter - How To Change Values Inside Settings File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf)#how-to-change-values-inside-settings-file)<br />
 - [meterpeter - How to Enable|Disable Settings File](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory#how-to-displaychange-meterpeter-client-working-directory)<br />
 
 ---
