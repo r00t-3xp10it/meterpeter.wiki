@@ -8,7 +8,7 @@ This Module allows attackers to retrieve Client **'running privileges'**, **'wor
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges#retrieve-client-shell-pathprivileges)
+- [meterpeter - Retrieve Client Shell Path|Privileges](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges#retrieve-client-shell-pathprivileges)
 
 ---
 
