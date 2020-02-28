@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Remote search for weak Service|Folder Path Permissions. This type of vulnerability in windows file system allows attackers to hijack an original binary execution to be abble to elevate privileges or to simple run our binary everytime the service its started (persistence).<br />[url] [File System Permissions Weakness - Mitre ATT&CK technique T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
+This Module allows attackers to Remote search for weak **'`Service|Folder Path`'** Permissions. This type of vulnerability in windows file system allows attackers to hijack an original binary execution to be abble to **'elevate privileges'** or to simple run our binary everytime the **service its started** (persistence).<br />[url] [File System Permissions Weakness - Mitre ATT&CK technique T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
 
 
 **Remark**<br />
@@ -26,7 +26,7 @@ This Module allows attackers to Remote search for weak Service|Folder Path Permi
 ![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
 
 3º - Sellect meterpeter **'`Check`'** Module<br />
-This Module allows attacker to **manualy** input one directory to be scaned.
+This Module allows attacker to **manualy** input one directory to be scaned for **'`Mitre T1044`'**.
 ![priv2](https://user-images.githubusercontent.com/23490060/75508694-e2256480-59dc-11ea-89ba-efd81b697c41.png)
 
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
@@ -43,7 +43,7 @@ This Module allows attacker to **manualy** input one directory to be scaned.
 ![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
 
 3º - Sellect meterpeter **'`WeakDir`'** Module<br />
-This Module will start scanning from the User Input directory recursive for **'Everyone (I) (F) (W)'** Weak Permissions in Folders|Files Paths and presents a list of found directorys (IF any) .. Those Directorys can be then used to Elevate Privileges like described in the follow Article: ['greyhathacker.net'](https://www.greyhathacker.net/?p=738) or to Execute your Binary|Application with SYSTEM Privileges..
+This Module will start scanning from the User Input directory recursive for **'Everyone (I) (F) (W)'** Weak Permissions in Folders|Files Paths and presents a list of found directorys (IF any) .. Those Directorys can be then used to **'Elevate Privileges'** like described in the follow Article: ['greyhathacker.net'](https://www.greyhathacker.net/?p=738) or to Execute your Binary|Application with **'SYSTEM'** Privileges..
 ![priv3](https://user-images.githubusercontent.com/23490060/75509246-d63aa200-59de-11ea-8b2a-2794a1125b59.png)
 
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
@@ -60,7 +60,7 @@ This Module will start scanning from the User Input directory recursive for **'E
 ![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
 
 3º - Sellect meterpeter **'`Service`'** Module<br />
-This Module will Search in Services.msc for any binary paths containing empty spaces in folder name and Unquoted.) This Directorys can be then used to Elevate Privileges like described in the follow Article: ['greyhathacker.net'](https://www.greyhathacker.net/?p=738) or to Execute your Binary|Application with SYSTEM Privileges..
+This Module will Search in **'`Services.msc`'** for any binary paths containing empty spaces in folder name and Unquoted.) This Directorys can then be used to **'Elevate Privileges'** like described in the follow Article: ['greyhathacker.net'](https://www.greyhathacker.net/?p=738) or to Execute your Binary|Application with **'SYSTEM'** Privileges or even **'persiste'** your Client at service start..
 ![priv4](https://user-images.githubusercontent.com/23490060/75509767-a8565d00-59e0-11ea-9ec3-295ae02966f3.png)
 
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
