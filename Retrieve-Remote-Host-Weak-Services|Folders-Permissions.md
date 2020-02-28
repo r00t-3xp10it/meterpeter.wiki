@@ -19,6 +19,19 @@ This Module allows attackers to . [url] [Scheduled Task - Mitre ATT&CK technique
 
 ### Retrieve User Sellected Folder Permissions
 
+1º - Sellect meterpeter **'`AdvInfo`'** Module
+![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
+
+2º - Sellect meterpeter **'`ListPriv`'** Module
+![priv1](https://user-images.githubusercontent.com/23490060/75508251-624aca80-59db-11ea-9496-9300b1c41b47.png)
+
+3º - Sellect meterpeter **'`Check`'** Module
+![priv2](https://user-images.githubusercontent.com/23490060/75508694-e2256480-59dc-11ea-89ba-efd81b697c41.png)
+
+---
+
+<br />
+
 ### search for weak Folder Permissions recursive (Everyone)
 
 ### Search for Unquoted Service Folder Paths 
