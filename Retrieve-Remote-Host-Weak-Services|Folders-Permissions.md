@@ -9,7 +9,7 @@ This Module allows attackers to .<br />[url] [File System Permissions Weakness -
 - Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br /><br />
 
 **Article Quick Jump List**<br />
-- [Schtasks - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
+- [Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#retrieve-user-sellected-folder-permissions)
 - [meterpeter - Manipulate Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
 - [meterpeter - Delete Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
 
