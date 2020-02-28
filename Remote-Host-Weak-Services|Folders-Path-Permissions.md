@@ -9,9 +9,9 @@ This Module allows attackers to Remote search for weak Service|Folder Path Permi
 - Attakers can Use all Modules described in this article even if the Client its executed in UserLand.<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#retrieve-user-sellected-folder-permissions)
-- [meterpeter - Search for weak Folder Permissions recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#search-for-weak-folder-permissions-recursive)
-- [meterpeter - Search for Unquoted Service Folder Paths](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Remote-Host-Weak-Services%7CFolders-Permissions#search-for-unquoted-service-folder-paths)
+- [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#retrieve-user-sellected-folder-permissions)
+- [meterpeter - Search for weak Folder Permissions recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-weak-folder-permissions-recursive)
+- [meterpeter - Search for Unquoted Service Folder Paths](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-unquoted-service-folder-paths)
 
 ---
 
