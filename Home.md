@@ -19,6 +19,8 @@ Welcome to the meterpeter wiki!
 [14] [meterpeter - Dump **`SAM/SYSTEM`** Creds to remote location](http://not-done-yet)<br /><br />
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
+- **[Video Tutorial - Working Under Linux Flavor](https://www.youtube.com/watch?v=CmMbWmN246E)**<br />
+- **[Video Tutorial - Working Under Windows System](https://www.youtube.com/watch?v=5_VLBWYUuJ8&feature=youtu.be)**<br />
 ---
 
 <br />
