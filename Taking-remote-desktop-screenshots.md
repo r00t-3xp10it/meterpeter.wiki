@@ -1,1 +1,17 @@
+<br />
+
+### Description
+This Wiki explains How To take a Desktop screenshot from Remote-Host to Local-Host<br /><br />
+
+**Remark**<br />
+- To Automate the **Creation|Deliver** of payloads, rename  **'`SettingsZZZ.txt`'** to **'`Settings.txt`'**.<br /><br />
+
+**Article Quick Jump List**<br />
+- [meterpeter - Taking remote desktop screenshots](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf)#how-enable-settings-file)<br />
+
+---
+
+<br />
+
+### Taking remote desktop screenshots
 ![screenshot](https://user-images.githubusercontent.com/23490060/74612209-22423880-50fb-11ea-8c1d-66a9a14e18f7.png)
