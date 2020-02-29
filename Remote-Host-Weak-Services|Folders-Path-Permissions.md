@@ -1,12 +1,12 @@
 <br />
 
 ### Description
-This Module allows attackers to Remote search for weak **'`Service|Folder`'** Path Permissions. This type of vulnerability in windows file system allows attackers to hijack an original binary execution to be abble to **'elevate privileges'** or to simple run our binary everytime the **service its started** (persistence).<br />[url] [File System Permissions Weakness - Mitre ATT&CK technic T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
+This Module allows attackers to Remote search for weak **'`Service|Folder`'** Path Permissions (Everyone OR Unquoted vulns). This type of vulnerability in windows file system allows attackers to hijack an original binary execution to be abble to **'elevate privileges'** or to simple run our binary everytime the **service its started** (persistence).<br />[url] [File System Permissions Weakness - Mitre ATT&CK technic T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
 
 
 **Remark**<br />
-- All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
-- This Module uses **'[icacls.exe](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/icacls)'** windows native signed binary to retrieve **'Folder|Files'** permissions<br /><br />
+- This Module uses **'[icacls.exe](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/icacls)'** windows native signed binary to retrieve **'Folder|Files'** permissions<br />
+- All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Retrieve User Sellected Folder Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#retrieve-user-sellected-folder-permissions)
