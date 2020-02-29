@@ -3,7 +3,7 @@
 ### Description
 Task Scheduler is an essential part of Microsoft Windows that is designed to schedule the launch of scripts or programs at specific time intervals or predefined times. This Windows service was first known as System Agent, but was renamed to Task Scheduler in Internet Explorer 4.0 and Windows 98. SchTasks.exe allows administrators to create, delete, query, change, run, and end scheduled tasks on a local or remote computer. [url] [Scheduled Task - https://docs.microsoft.com](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)<br />
 
-This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutch as:<br />
+This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks such as:<br />
 **`Create tasks, Retrieve active tasks, Retrieve task verbose information, Delete remote task`**<br /><br />
 
 **Remark**<br />
