@@ -30,10 +30,16 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 ![task1](https://user-images.githubusercontent.com/23490060/75597550-f83f2d80-5a8d-11ea-91bf-14c2a695ef1a.png)
 
 **Remark**<br />
-- This application (schtasks) allows attackers to execute Binarys|Applications in diferent ways.
-  meterpeter asks attackers to input the Binary Absoluct Path or Command Line (oneliner) to be executed.
+- This application (schtasks) allows attackers to execute **'`Binarys|Commands`'** in diferent ways.
+  meterpeter will ask attacker to input the **'`TaskName`'** to be created, the execution **'`Interval`'** (in minutes), the Task **'`Max Duration`'** Time (in Hours) and the **'`Binary Absoluct Path`'** or the **'`Command to be executed`'**.<br /><br />
+
+- Executing **'`notepad`'** with **'`2 minutes`'** of Interval and **'`Task Duration`'** of **'`4 Hours`'**.
+![task2](https://user-images.githubusercontent.com/23490060/75597891-f24a4c00-5a8f-11ea-830d-7b95d7a39db8.png)
+- Retrieving Remote **'`created`'** Task Verbose Information..
+![task3](https://user-images.githubusercontent.com/23490060/75597900-fe360e00-5a8f-11ea-8c8f-ec1a275cf5c4.png)
 
 
+<br /><br />
 
 - [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
 ---
