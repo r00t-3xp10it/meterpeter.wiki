@@ -29,8 +29,9 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 3º - Sellect meterpeter **'`Create`'** Module<br />
 ![task1](https://user-images.githubusercontent.com/23490060/75597550-f83f2d80-5a8d-11ea-91bf-14c2a695ef1a.png)
 
-**Remark**
-This application (schtasks) allows attackers to execute Binarys|Applications in diferent ways like:
+**Remark**<br />
+- This application (schtasks) allows attackers to execute Binarys|Applications in diferent ways.
+  meterpeter asks attackers to input the Binary Absoluct Path or Command Line (oneliner) to be executed.
 
 
 
