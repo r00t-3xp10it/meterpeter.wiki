@@ -23,5 +23,9 @@ This Module allows attackers to retrieve Client **'running privileges'**, **'wor
 This Module allows attackers to retrieve Client **'running privileges'**, **'working directory'** and if **'Powershell -version 2 downgrade attack'** its available in remote target machine..
 ![adm](https://user-images.githubusercontent.com/23490060/75578256-6a4a4f00-5a5b-11ea-9aa7-c1b3a9674248.png)
 
+**UserLand Privileges Output**
+![adm](https://user-images.githubusercontent.com/23490060/75615272-93d9a800-5b39-11ea-91b6-720f1488eba9.png)
+
+
 - [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges#description)
 ---
