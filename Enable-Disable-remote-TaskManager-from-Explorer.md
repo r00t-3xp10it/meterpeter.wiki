@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attacker to. [url] [Clear Windows Event Logs - Mitre ATT&CK technique T1070](https://attack.mitre.org/techniques/T1070/)<br /><br />
+This Module allows attacker to **'`Disable|Enable`'** Remote-Host Task Manager application access from **'explorer'** .<br /><br />
 
 **Remark**<br />
 - All the Modules Used in this article require the Client to be executed with Admin Priviveleges<br /><br />
