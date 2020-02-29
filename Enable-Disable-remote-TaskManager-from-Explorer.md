@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attacker to **'`Disable|Enable`'** Remote-Host Task Manager application access from **'explorer'** .<br /><br />
+This Module allows attacker to **'`Disable|Enable`'** Remote Task Manager application access from **'explorer'** .<br /><br />
 
 **Remark**<br />
 - All the Modules Used in this article require the Client to be executed with Admin Priviveleges<br /><br />
