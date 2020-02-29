@@ -11,7 +11,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 
 **Article Quick Jump List**<br />
 - [meterpeter - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#schtasks---create-remote-task)
-- [meterpeter - Retrieve Remote Task Verbose Information](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
+- [meterpeter - Retrieve Remote Task Verbose Information](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#meterpeter---retrieve-remote-task-verbose-information)
 - [meterpeter - Delete Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
 
 ---
