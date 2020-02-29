@@ -22,6 +22,7 @@ This Module allows attacker to **'`capture remote keystrokes`'** .<br /><br />
 ![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
 
 2º - Sellect meterpeter **'`Install`'** Module<br />
+This Module will **'`Upload keylooger.ps1`'** from meterpeter\mimiRatz Local Folder to target machine **'`$env:tmp`'** trusted location, with the intent of evading Windows Defender Exploit Guard, It also Builds in **'`$env:tmp`'** the script **'`KB4524147.vbs`'** thats going to silent execute keylooger.ps1 in background.
 ![key2](https://user-images.githubusercontent.com/23490060/75616738-1750c480-5b4d-11ea-9cf0-63b38507e850.png)
 
 
