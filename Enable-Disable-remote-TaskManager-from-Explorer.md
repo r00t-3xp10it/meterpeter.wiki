@@ -35,4 +35,7 @@ This Module allows attacker to. [url] [Clear Windows Event Logs - Mitre ATT&CK t
 1º - Sellect meterpeter **'`PostExploit`'** Module
 ![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
 
+2º - Sellect meterpeter **'`TaskMan`'** Module
+![work6](https://user-images.githubusercontent.com/23490060/75614414-650b0400-5b30-11ea-8c61-5974538c5d6c.png)
+
 ---
