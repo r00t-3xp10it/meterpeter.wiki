@@ -11,8 +11,9 @@ Welcome to the meterpeter wiki!
 [6] [meterpeter - Working with Remote Tasks - Using schtasks native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
 [7] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts`** File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
 [8] [meterpeter - Retrive Remote-Host Stored WiFi Access Point Passwords](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
-[9] [meterpeter - Retrieve Remote-Host Weak Services|Folders Paths Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
+[9] [meterpeter - Retrieve Remote-Host Weak Services|Folders Paths Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br /><br />
 
+- **The full List of Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 ---
 
 <br />
