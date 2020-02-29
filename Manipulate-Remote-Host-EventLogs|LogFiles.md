@@ -58,6 +58,16 @@ This Module allows attackers to Delete **'`ALL`'** EventLogs from Eventvwr.exe a
 
 ### Delete All Log Files From Disk
 
+1º - Sellect meterpeter **'`PostExploit`'** Module
+![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+
+2º - Sellect meterpeter **'`LitsLog`'** Module
+![work1](https://user-images.githubusercontent.com/23490060/75613901-a0a2cf80-5b2a-11ea-9021-5a97c049e5ff.png)
+
+3º - Sellect meterpeter **'`DelFull`'** Module<br />
+This Module Deletes all **'`log|tmp`'** Files Recursive (Dangerouse Function for windows search appl)
+![work5](https://user-images.githubusercontent.com/23490060/75614361-d0a0a180-5b2f-11ea-997d-c0d82558952d.png)
+
 
 - **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
 ---
