@@ -31,7 +31,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 
 **Remark**<br />
 - This application (schtasks) allows attackers to execute **'`Binarys|Commands`'** in diferent ways.
-  meterpeter will ask attacker to input the **'`TaskName`'** to be created, the execution **'`Interval`'** (in minutes), the Task **'`Max Duration`'** Time (in Hours) and the **'`Binary Absoluct Path`'** or the **'`Command to be executed`'**.<br /><br />
+  meterpeter will ask attacker to input the **'`TaskName`'** to be created, the execution **'`Interval`'**<br />(in minutes), the Task **'`Max Duration`'** Time (in Hours) and the **'`Binary Absoluct Path`'** or the **'`Command to be executed`'**.<br /><br />
 
 - Executing **'`notepad`'** with **'`2 minutes`'** of Interval and **'`Task Duration`'** of **'`4 Hours`'**.
 ![task2](https://user-images.githubusercontent.com/23490060/75597891-f24a4c00-5a8f-11ea-830d-7b95d7a39db8.png)
