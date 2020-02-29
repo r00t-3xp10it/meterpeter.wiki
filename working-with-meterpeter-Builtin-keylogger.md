@@ -5,7 +5,7 @@ This Module allows attacker to **'`capture remote keystrokes`'** .<br /><br />
 
 **Remark**<br />
 - All the Modules Used in this article require **'`Client:Administrator`'** Priviveleges to run.<br />
-- IF the Client its executed with administrator privs, then **'`PS -v2`'** will be used to trigger exec<br /><br />
+- IF the Client its executed with administrator privs, then **'`PS -v2`'** will be used to trigger exec.<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Install remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#install-remote-keylogger)
@@ -26,5 +26,8 @@ This Module allows attacker to **'`capture remote keystrokes`'** .<br /><br />
 This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** Local Folder to target machine **'`$env:tmp`'** trusted location, with the intent of evading Windows Defender Exploit Guard, It also Builds in **'`$env:tmp`'** the script **'`KB4524147.vbs`'** thats going to silent execute keylooger.ps1 in background.
 ![key2](https://user-images.githubusercontent.com/23490060/75616738-1750c480-5b4d-11ea-9cf0-63b38507e850.png)
 
+**Remark**<br />
+- Its **'recomended'** to execute the **'`Client`'** as Administrator to enable **'`amsistream bypass`'** function.
 
+- **[Jump To Top]()**<br />
 ---
