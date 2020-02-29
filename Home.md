@@ -6,14 +6,14 @@ Welcome to the meterpeter wiki!
 [1] [meterpeter - Settings File (auto-startup-conf)](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf))<br />
 [2] [meterpeter - Retrieve Client Shell Path|Privileges](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges)<br />
 [3] [meterpeter - How To Display|Change Client Working Directory](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
-[4] [meterpeter - SetMace - Change Remote-Host Files|Appl TimeStomp](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
-[5] [meterpeter - Persist Remote Client - Using schtasks native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
-[6] [meterpeter - Working with Remote Tasks - Using schtasks native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
-[7] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts`** File](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
-[8] [meterpeter - Retrive Remote-Host Stored WiFi Access Point Passwords](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
-[9] [meterpeter - Retrieve Remote-Host Weak Services|Folders Paths Permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
-[10] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (eventvwr and disk)](http://not-done-yet)<br />
-[11] [meterpeter - working with meterpeter Builtin keylogger](http://not-done-yet)<br /><br />
+[4] [meterpeter - SetMace - Change Remote-Host Files|Appl **`TimeStomp`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
+[5] [meterpeter - Persist Remote Client - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
+[6] [meterpeter - Working with Remote Tasks - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
+[7] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts File`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
+[8] [meterpeter - Retrive Remote-Host Stored WiFi **`Access Point Passwords`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
+[9] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
+[10] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](http://not-done-yet)<br />
+[11] [meterpeter - working with meterpeter Builtin **`keylogger`**](http://not-done-yet)<br /><br />
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 ---
@@ -23,10 +23,10 @@ Welcome to the meterpeter wiki!
 ### Windows Terminal Personalization (optional)
 
 [1] [new windows terminal (GITHUB)](https://github.com/microsoft/terminal)<br />
-[2] [Install windows terminal (Under Windows Distros)](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701?ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&epi=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&irgwc=1&OCID=AID681541_aff_7593_1243925&tduid=%28ir__zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00%29%287593%29%281243925%29%28TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw%29%28%29&irclickid=_zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00&activetab=pivot%3Aoverviewtab)<br />
-[3] [my profile.json file (Configuration example)](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793)<br />
-[4] [my background animated GIF](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793#gistcomment-3193365)<br />
-[5] [my meterpeter terminal tab icon](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793#gistcomment-3193792)<br />
+[2] [Install windows terminal (**`Under Windows Distros`**)](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701?ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&epi=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&irgwc=1&OCID=AID681541_aff_7593_1243925&tduid=%28ir__zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00%29%287593%29%281243925%29%28TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw%29%28%29&irclickid=_zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00&activetab=pivot%3Aoverviewtab)<br />
+[3] [my profile.json file (**`Configuration example`**)](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793)<br />
+[4] [my background animated **`GIF`**](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793#gistcomment-3193365)<br />
+[5] [my meterpeter terminal **`tab icon`**](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793#gistcomment-3193792)<br />
 
 ---
 
