@@ -4,7 +4,7 @@ Welcome to the meterpeter wiki!
 
 ## meterpeter C2 
 [1] [meterpeter - Settings File (**`auto-startup-conf`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf))<br />
-[2] [meterpeter - Taking remote desktop **`screenshots`**](https://not-done-yet)<br />
+[2] [meterpeter - Taking remote desktop **`screenshots`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Taking-remote-desktop-screenshots)<br />
 [3] [meterpeter - Retrieve Remote Client Shell **`Path|Privileges`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges)<br />
 [4] [meterpeter - How To Display|Change Client **`Working Directory`**](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
 [5] [meterpeter - SetMace - Change Remote-Host Files|Appl **`TimeStomp`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
