@@ -38,6 +38,17 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 - Retrieving Remote **'`created`'** Task Verbose Information..
 ![task3](https://user-images.githubusercontent.com/23490060/75597900-fe360e00-5a8f-11ea-8c8f-ec1a275cf5c4.png)
 
+<br />
+
+- Executing **'`powershell command`'** with **'`1 minute`'** of Interval and **'`Task Duration`'** of **'`1 Hour`'**.
+![task4](https://user-images.githubusercontent.com/23490060/75598236-245cad80-5a92-11ea-82d1-2039386878ef.png)
+- Retrieving Remote **'`created`'** Task Verbose Information..
+![task5](https://user-images.githubusercontent.com/23490060/75598247-34748d00-5a92-11ea-88ee-e619d6b1c29a.png)
+![task6](https://user-images.githubusercontent.com/23490060/75598275-7a315580-5a92-11ea-90a0-dd07c6a5b321.png)
+
+<br />
+
+
 
 <br /><br />
 
