@@ -26,15 +26,15 @@ Welcome to the meterpeter wiki!
 [2] [Install windows terminal (**`Under Windows Distros`**)](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701?ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&epi=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&irgwc=1&OCID=AID681541_aff_7593_1243925&tduid=%28ir__zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00%29%287593%29%281243925%29%28TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw%29%28%29&irclickid=_zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00&activetab=pivot%3Aoverviewtab)<br />
 [3] [my profile.json file (**`Configuration example`**)](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793)<br />
 
-**Add meterpeter to new terminal tab list**<br />
+### Add meterpeter to new terminal tab list<br />
 ```
 1º - Create a new GUID for meterpeter tool
      To Creat new GUID visit: http://new-guid.com/
 
-2º - press **'settings'** in terminal and copy paste the follow code under
+2º - press <'settings'> in new terminal and copy paste the follow code under
      "profiles": -> "list":
 
-            },  // <-- REMMENBER TO ADD , IN PREVIOUS FUNCTION ...
+            },  // <-- REMMENBER TO ADD , IN PREVIOUS CLOSE BRACKLETS FUNCTION ...
 
             {
                 // Make changes here to the meterpeter profile
@@ -43,7 +43,7 @@ Welcome to the meterpeter wiki!
                 "backgroundImageStretchMode" : "uniformToFill",
                 "backgroundImage" : "%USERPROFILE%\\Pictures\\Saved Pictures\\darkside.gif",  // <-- Terminal animated background gif Path
                 "commandline": "powershell.exe -ExecutionPolicy Bypass -NoLogo -NoExit -File \"%USERPROFILE%\\Desktop\\meterpeter\\meterpeter.ps1\"",    // <-- meterpeter.ps1 script Path
-                "startingDirectory" : "%USERPROFILE%\\Desktop\\meterpeter",      // <-- meterpeter folder Path
+                "startingDirectory" : "%USERPROFILE%\\Desktop\\meterpeter",          // <-- meterpeter folder Path
                 "icon" : "%USERPROFILE%\\Pictures\\Saved Pictures\\Alien-icon.png",  // <-- Terminal tab icon Path
                 "hidden": false
             }
