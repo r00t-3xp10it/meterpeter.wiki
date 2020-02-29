@@ -10,7 +10,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
+- [meterpeter - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#schtasks---create-remote-task)
 - [meterpeter - Retrieve Remote Task Verbose Information](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
 - [meterpeter - Delete Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
 
