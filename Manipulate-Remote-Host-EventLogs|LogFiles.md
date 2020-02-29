@@ -11,8 +11,8 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks such
 
 **Article Quick Jump List**<br />
 - [meterpeter - Review most recent EventLogs](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#review-most-recent-eventlogs)
-- [meterpeter - Delete All EventLogs from eventvwr](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
-- [meterpeter - Delete All Log Files From Disk](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
+- [meterpeter - Delete All EventLogs from eventvwr](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#Delete-All-EventLogs-from-eventvwr)
+- [meterpeter - Delete All Log Files From Disk](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#review-most-recent-eventlogs)
 
 ---
 
