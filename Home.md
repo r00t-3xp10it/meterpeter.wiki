@@ -21,7 +21,6 @@ Welcome to the meterpeter wiki!
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 - **[Video Tutorial - Working Under Linux Flavor](https://www.youtube.com/watch?v=CmMbWmN246E) <@codings9>**<br />
 - **[Video Tutorial - Working Under Windows System](https://www.youtube.com/watch?v=5_VLBWYUuJ8&feature=youtu.be) <@codings9>**<br />
-- **[Video Tutorial - Install|Config new windows terminal](http://not-done-yet) <@codings9>**<br />
 ---
 
 <br />
@@ -64,7 +63,7 @@ Welcome to the meterpeter wiki!
 ![tt](https://user-images.githubusercontent.com/23490060/75600633-7eb53880-5aa9-11ea-8c36-c5599213a0ff.png)<br />
 ![banner2](https://user-images.githubusercontent.com/23490060/75587718-00d43b80-5a6f-11ea-9e56-69f99eb8fc1d.png)<br /><br />
 
-
+- **[Video Tutorial - Install|Config new windows terminal](http://not-done-yet) <@codings9>**<br />
 ---
 
 ### ☠ Suspicious Shell Activity (RedTeam @2020) ☠
