@@ -5,7 +5,7 @@ This Module allows attackers to Retrieve Remote-Host **'`SSID`'** remote entrys 
 
 
 **Remark**<br />
-- This Module will **Only** retrieve passwords allready stored in the database.<br />
+- This Module will **Only** retrieve passwords allready stored in target machine database.<br />
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
