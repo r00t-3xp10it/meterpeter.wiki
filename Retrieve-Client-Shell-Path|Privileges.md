@@ -6,7 +6,7 @@ This Module allows attackers to retrieve Client **'running privileges'**, **'wor
 
 **Remark**<br />
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
-- Powershell Downgrade attack check requires Client:Admin Privileges to be abble to retrieve info<br /><br />
+- Powershell Downgrade attack check requires **'`Client:Admin`'** Privileges to be abble to retrieve info<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Retrieve Client Shell Path|Privileges](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges#retrieve-client-shell-pathprivileges)
