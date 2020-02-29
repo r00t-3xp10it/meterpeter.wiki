@@ -1,10 +1,9 @@
 <br />
 
 ### Description
-This Module allows attackers to. [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
+Windows event logs are a record of a computer's alerts and notifications. Microsoft defines an event as "any significant occurrence in the system or in a program that requires users to be notified or an entry added to a log." There are three system-defined sources of Events: System, Application, and Security.<br />
 
-This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks such as:<br />
-**`review EventLog(s), delete EventLog(s), delete LogFiles from Disk`**<br /><br />
+Adversaries performing actions related to account management, account logon and directory service access, etc. may choose to clear the events in order to hide their activities.. [url] [Clear Windows Event Logs - Mitre ATT&CK technique T1070](https://attack.mitre.org/techniques/T1070/)<br /><br />
 
 **Remark**<br />
 - All the Modules Used in this article require the Client to be executed with Admin Priviveleges<br /><br />
