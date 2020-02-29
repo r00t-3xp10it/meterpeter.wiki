@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes the Client with **'xx'** minutes of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minutes Until the Task its manually Stoped|Deleted .. 'This Persistence mechanism its ussefull when the Client faces network connection issues (Remote Client frequently disconnects)'. [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
+This Module allows attackers to . [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
 
 This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutch as:<br />
 **`retrieve task(s) Name(s), retrieve task(s) verbose information, delete remote task(s)`**<br /><br />
@@ -11,7 +11,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 
 **Article Quick Jump List**<br />
 - [meterpeter - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
-- [meterpeter - Manipulate Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
+- [meterpeter - Retrieve Remote Task Verbose Information](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
 - [meterpeter - Delete Remote Tasks](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
 
 ---
