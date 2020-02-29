@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to .<br />[url] [File System Permissions Weakness - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
+This Module allows attackers to Review Remote-Host SSID remote entrys List and retrieves Stored Wifi (SSID) Passwords in clear text. (This Module will **not** Crack passwords, it will **Dump** them)[url] [How To Reveal your saved wifi passwords](https://lifehacker.com/how-to-reveal-your-saved-wifi-passwords-in-windows-or-m-1838220756)<br /><br />
 
 
 **Remark**<br />
