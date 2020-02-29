@@ -4,7 +4,7 @@
 This Module allows attacker to **'`Disable|Enable`'** Remote Task Manager appl access from **'explorer'** .<br /><br />
 
 **Remark**<br />
-- All the Modules Used in this article require the Client to be executed with Admin Priviveleges<br /><br />
+- All the Modules Used in this article require **'`Client:Administrator`'** Priviveleges to run.<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Disable Remote Task Manager from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#disable-remote-task-manager-from-explorer)
