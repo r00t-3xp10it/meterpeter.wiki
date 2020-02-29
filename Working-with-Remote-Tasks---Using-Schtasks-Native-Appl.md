@@ -20,14 +20,13 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 
 ### Schtasks - Create Remote Task
 
-1º - Sellect meterpeter **'`PostExploit`'** Module
-![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+1º - Sellect meterpeter **'`AdvInfo`'** Module
+![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
 
-2º - Sellect  meterpeter **'`Persist`'** Module
-![gf](https://user-images.githubusercontent.com/23490060/75204255-48558180-5768-11ea-95f9-6c88c6274c5e.png)
+2º - Sellect meterpeter **'`ListTask`'** Module
+![adv12](https://user-images.githubusercontent.com/23490060/75204799-cebe9300-5769-11ea-8932-2b0823e0969f.png)
 
-3º - Sellect meterpeter **'`Schtasks`'** Module<br />
-In this Module attacker needs to Input the full path were the Client its remote stored and the Interval in minutes for the Client Beacons Home (meterpeter Server). This Module will Create a Task that remote executes the Client in an Interval of **'xx'** Minutes defined by attacker.
+3º - Sellect meterpeter **'`Create`'** Module<br />
 ![fr](https://user-images.githubusercontent.com/23490060/75204561-1c86cb80-5769-11ea-9bd5-ea47c96fc038.png)
 
 
