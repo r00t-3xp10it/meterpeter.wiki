@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to . [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
+Task Scheduler is an essential part of Microsoft Windows that is designed to schedule the launch of scripts or programs at specific time intervals or predefined times. This Windows service was first known as System Agent, but was renamed to Task Scheduler in Internet Explorer 4.0 and Windows 98. SchTasks.exe allows administrators to create, delete, query, change, run, and end scheduled tasks on a local or remote computer. [url] [Scheduled Task - https://docs.microsoft.com](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)<br />
 
 This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutch as:<br />
 **`retrieve task(s) Name(s), retrieve task(s) verbose information, delete remote task(s)`**<br /><br />
