@@ -1,1 +1,1 @@
-## TODO: add to Settings.txt file one option to use a diferent script.ps1 to take the screenshot ..
+![screenshot](https://user-images.githubusercontent.com/23490060/74612209-22423880-50fb-11ea-8c1d-66a9a14e18f7.png)
