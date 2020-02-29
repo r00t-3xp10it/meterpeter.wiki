@@ -1,0 +1,1 @@
+## TODO: add to Settings.txt file one option to use a diferent script.ps1 to take the screenshot ..
