@@ -9,7 +9,7 @@ This Module allows attackers to .<br />[url] [File System Permissions Weakness -
 
 **Article Quick Jump List**<br />
 - [meterpeter - Retrieve remote Wifi Profile Information](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords#retrieve-remote-wifi-profile-information)
-- [meterpeter - Retrive Remote Host Stored WiFi Acess Point Passwords](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Acess-Point-Passwords#retrive-remote-host-stored-wifi-acess-point-passwords)
+- [meterpeter - Retrive Remote Host Stored WiFi Acess Point Passwords](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords#retrive-remote-host-stored-wifi-acess-point-passwords)
 
 ---
 
