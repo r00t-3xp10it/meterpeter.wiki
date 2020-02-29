@@ -14,7 +14,7 @@ Welcome to the meterpeter wiki!
 [9] [meterpeter - Retrive Remote-Host Stored WiFi **`Access Point Passwords`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
 [10] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
 [11] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](http://not-done-yet)<br />
-[12] [meterpeter - Enable/Disable remote **`TaskManager`** from Explorer](http://not-done-yet)<br />
+[12] [meterpeter - Enable/Disable remote **`TaskManager`** from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer)<br />
 [13] [meterpeter - working with meterpeter Builtin **`keylogger`**](http://not-done-yet)<br />
 [14] [meterpeter - Dump **`SAM/SYSTEM`** Creds to remote location](http://not-done-yet)<br /><br />
 
