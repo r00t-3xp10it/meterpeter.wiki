@@ -19,3 +19,10 @@ This Module allows attacker to **'`capture remote keystrokes`'** .<br /><br />
 ### Install remote keylogger
 
 1º - Sellect meterpeter **'`keylogger`'** Module
+![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
+
+2º - Sellect meterpeter **'`Install`'** Module<br />
+![key2](https://user-images.githubusercontent.com/23490060/75616738-1750c480-5b4d-11ea-9cf0-63b38507e850.png)
+
+
+---
