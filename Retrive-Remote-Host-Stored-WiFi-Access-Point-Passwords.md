@@ -1,10 +1,11 @@
 <br />
 
 ### Description
-This Module allows attackers to Review Remote-Host SSID remote entrys List and retrieves Stored Wifi (SSID) Passwords in clear text. (This Module will **not** Crack passwords, it will **Dump** them)[url] [How To Reveal your saved wifi passwords](https://lifehacker.com/how-to-reveal-your-saved-wifi-passwords-in-windows-or-m-1838220756)<br /><br />
+This Module allows attackers to Review Remote-Host SSID remote entrys List and retrieves Stored<br />Wifi (SSID) Passwords in clear text. (This Module will **not** Crack passwords, it will **Dump** them).<br />[url] [How To Reveal your saved wifi passwords](https://lifehacker.com/how-to-reveal-your-saved-wifi-passwords-in-windows-or-m-1838220756)<br /><br />
 
 
 **Remark**<br />
+- This Module will **Only** retrieve passwords allready stored in the database.<br />
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
