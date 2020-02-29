@@ -8,7 +8,7 @@ This Module allows attackers to .<br />[url] [File System Permissions Weakness -
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Retrieve remote Wifi Profile Information](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Acess-Point-Passwords#retrieve-remote-wifi-profile-information)
+- [meterpeter - Retrieve remote Wifi Profile Information](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords#retrieve-remote-wifi-profile-information)
 - [meterpeter - Retrive Remote Host Stored WiFi Acess Point Passwords](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Acess-Point-Passwords#retrive-remote-host-stored-wifi-acess-point-passwords)
 
 ---
@@ -28,7 +28,7 @@ This Module allows attackers to .<br />[url] [File System Permissions Weakness -
 This Module Retrieves remote wifi profile information..
 ![wifi4](https://user-images.githubusercontent.com/23490060/75576627-3de10380-5a58-11ea-8b6e-b909cb4bf944.png)
 
-- [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Acess-Point-Passwords#description)
+- [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords#retrieve-remote-wifi-profile-information)
 ---
 
 
@@ -51,5 +51,5 @@ This Module allows attackers to List all stored SSID Profiles.
 This Module allows attackers to Retrieve Sellected SSID profile access point passwords
 ![wifi3](https://user-images.githubusercontent.com/23490060/75574850-eee69e80-5a56-11ea-9e7d-85a4ce8079b5.png)
 
-- [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Acess-Point-Passwords#description)
+- [Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords#retrieve-remote-wifi-profile-information)
 ---
