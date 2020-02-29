@@ -52,7 +52,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 
 <br /><br />
 
-- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
+- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#description)
 ---
 
 <br />
@@ -69,7 +69,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 In this Module we can Review the **'`created`'** Task (or any other tasks) verbose information.
 ![inform](https://user-images.githubusercontent.com/23490060/75204913-278e2b80-576a-11ea-9940-509411fe633a.png)
 
-- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
+- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#description)
 ---
 
 <br />
@@ -90,5 +90,5 @@ In this Module attacker can retrieve remote **'`TaskName`'**, thats going to be 
 In this Module Attacker needs to Input the **'`TaskName`'** to be remote Deleted.
 ![del](https://user-images.githubusercontent.com/23490060/75205006-7e940080-576a-11ea-85ca-df7dbdddd80b.png)
 
-- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#description)
+- [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#description)
 ---
