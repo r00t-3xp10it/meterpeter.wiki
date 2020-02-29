@@ -24,5 +24,5 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks such
 ![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
 
 
-- **[JUmp To Top]()**<br />
+- **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
 ---
