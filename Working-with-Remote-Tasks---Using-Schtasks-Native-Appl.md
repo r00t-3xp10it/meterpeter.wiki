@@ -57,7 +57,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 
 <br />
 
-### meterpeter - Manipulate Remote Tasks
+### meterpeter - Retrieve Remote Task Verbose Information
 
 1º - Sellect meterpeter **'`AdvInfo`'** Module
 ![adv](https://user-images.githubusercontent.com/23490060/75204680-6ff91980-5769-11ea-93c0-7b2da7c2bde9.png)
