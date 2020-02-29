@@ -7,8 +7,8 @@ This Module allows attacker to. [url] [Clear Windows Event Logs - Mitre ATT&CK t
 - All the Modules Used in this article require the Client to be executed with Admin Priviveleges<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Disable Remote Task Manager from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#review-most-recent-eventlogs)
-- [meterpeter - Enable Remote Task Manager from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#delete-all-eventlogs-from-eventvwr)
+- [meterpeter - Disable Remote Task Manager from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#disable-remote-task-manager-from-explorer)
+- [meterpeter - Enable Remote Task Manager from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#enable-remote-task-manager-from-explorer)
 
 ---
 
@@ -25,7 +25,7 @@ This Module allows attacker to. [url] [Clear Windows Event Logs - Mitre ATT&CK t
 3º Sellect meterpeter **'`Disable`'** Module<br />
 ![scc](https://user-images.githubusercontent.com/23490060/74618345-3b61de00-5129-11ea-8e78-4834107a01a3.png)
 
-
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#description)**<br />
 ---
 
 <br />
@@ -38,4 +38,6 @@ This Module allows attacker to. [url] [Clear Windows Event Logs - Mitre ATT&CK t
 2º - Sellect meterpeter **'`TaskMan`'** Module
 ![work6](https://user-images.githubusercontent.com/23490060/75614414-650b0400-5b30-11ea-8c61-5974538c5d6c.png)
 
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#description)**<br />
 ---
