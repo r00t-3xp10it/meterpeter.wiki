@@ -4,7 +4,8 @@
 This Module allows attacker to **'`capture remote keystrokes`'** .<br /><br />
 
 **Remark**<br />
-- All the Modules Used in this article require **'`Client:Administrator`'** Priviveleges to run.<br /><br />
+- All the Modules Used in this article require **'`Client:Administrator`'** Priviveleges to run.<br />
+- IF the Client its executed with administrator privs, then **'`powershell -v2`'** will be used to trigger exec<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Install remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#install-remote-keylogger)
