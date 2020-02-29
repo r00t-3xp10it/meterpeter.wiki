@@ -45,8 +45,11 @@ This Module allows attackers to review the most recent EventLogs of Eventvwr..
 ![work1](https://user-images.githubusercontent.com/23490060/75613901-a0a2cf80-5b2a-11ea-9021-5a97c049e5ff.png)
 
 3º - Sellect meterpeter **'`DelLogs`'** Module<br />
-This Module allows attackers to Delete **'`ALL`'** EventLogs of Eventvwr..
+This Module allows attackers to Delete **'`ALL`'** EventLogs from Eventvwr.exe and from **'`ConsoleHost_history.txt`'** that contains all Powershell commands executed using console (powershell console history file).
 ![work3](https://user-images.githubusercontent.com/23490060/75614122-625adf80-5b2d-11ea-9391-d6a497e57175.png)
+
+**Review EventLogs**
+![work4](https://user-images.githubusercontent.com/23490060/75614169-e3b27200-5b2d-11ea-946e-1e6a0e4125a2.png)
 
 
 - **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
