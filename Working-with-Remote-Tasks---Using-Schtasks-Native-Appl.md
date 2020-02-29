@@ -49,6 +49,10 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks sutc
 <br />
 
 
+- Executing **'`powershell script`'** with **'`30 minutes`'** of Interval and **'`Task Duration`'** of **'`8 Hours`'**.
+![task7](https://user-images.githubusercontent.com/23490060/75598571-861e1700-5a94-11ea-941b-4a017ee4fa90.png)
+- Retrieving Remote **'`created`'** Task Verbose Information..
+![task8](https://user-images.githubusercontent.com/23490060/75598576-946c3300-5a94-11ea-997c-8f7d696eea9c.png)
 
 <br /><br />
 
@@ -88,7 +92,7 @@ In this Module attacker can retrieve remote **'`TaskName`'**, thats going to be 
 
 4º - Sellect meterpeter **'`AdvInfo`'** -> **'`ListTask`'** -> **'`Delete`'** Module<br />
 In this Module Attacker needs to Input the **'`TaskName`'** to be remote Deleted.
-![del](https://user-images.githubusercontent.com/23490060/75205006-7e940080-576a-11ea-85ca-df7dbdddd80b.png)
+![task9](https://user-images.githubusercontent.com/23490060/75598586-a057f500-5a94-11ea-9d08-a642d30b3ad1.png)
 
 - [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#description)
 ---
