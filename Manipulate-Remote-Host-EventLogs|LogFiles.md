@@ -38,6 +38,16 @@ This Module allows attackers to review the most recent EventLogs of Eventvwr..
 
 ###  Delete All EventLogs from eventvwr
 
+1º - Sellect meterpeter **'`PostExploit`'** Module
+![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+
+2º - Sellect meterpeter **'`LitsLog`'** Module
+![work1](https://user-images.githubusercontent.com/23490060/75613901-a0a2cf80-5b2a-11ea-9021-5a97c049e5ff.png)
+
+3º - Sellect meterpeter **'`DelLogs`'** Module<br />
+This Module allows attackers to Delete **'`ALL`'** EventLogs of Eventvwr..
+![work3](https://user-images.githubusercontent.com/23490060/75614122-625adf80-5b2d-11ea-9391-d6a497e57175.png)
+
 
 - **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
 ---
