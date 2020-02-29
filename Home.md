@@ -21,6 +21,7 @@ Welcome to the meterpeter wiki!
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 - **[Video Tutorial - Working Under Linux Flavor](https://www.youtube.com/watch?v=CmMbWmN246E) <@codings9>**<br />
 - **[Video Tutorial - Working Under Windows System](https://www.youtube.com/watch?v=5_VLBWYUuJ8&feature=youtu.be) <@codings9>**<br />
+- **[Video Tutorial - Install|Config new windows terminal](http://not-done-yet) <@codings9>**<br />
 ---
 
 <br />
