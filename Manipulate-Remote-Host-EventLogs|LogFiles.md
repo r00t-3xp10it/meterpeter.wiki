@@ -10,7 +10,7 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks such
 - All the Modules Used in this article require the Client to be executed with Admin Priviveleges<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Review most recent EventLogs](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
+- [meterpeter - Review most recent EventLogs](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#review-most-recent-eventlogs)
 - [meterpeter - Delete All EventLogs from eventvwr](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---manipulate-remote-tasks)
 - [meterpeter - Delete All Log Files From Disk](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#meterpeter---delete-remote-tasks)
 
@@ -22,6 +22,21 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks such
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
 ![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+
+2º - Sellect meterpeter **'`LitsLog`'** Module
+![work1](https://user-images.githubusercontent.com/23490060/75613901-a0a2cf80-5b2a-11ea-9021-5a97c049e5ff.png)
+
+3º - Sellect meterpeter **'`Check`'** Module<br />
+This Module allows attackers to review the most recent EventLogs of Eventvwr..
+![work2](https://user-images.githubusercontent.com/23490060/75613941-042cfd00-5b2b-11ea-9af2-fe787a7fd570.png)
+
+
+- **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
+---
+
+<br />
+
+###  Delete All EventLogs from eventvwr
 
 
 - **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
