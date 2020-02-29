@@ -55,7 +55,7 @@ Welcome to the meterpeter wiki!
 [5] [my meterpeter terminal **`tab icon`**](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793#gistcomment-3193792)<br />
 
 ![tt](https://user-images.githubusercontent.com/23490060/75600633-7eb53880-5aa9-11ea-8c36-c5599213a0ff.png)<br />
-![trdl](https://user-images.githubusercontent.com/23490060/75587705-fb76f100-5a6e-11ea-9e6f-a3ae15c68dac.png)<br /><br />
+![banner2](https://user-images.githubusercontent.com/23490060/75587718-00d43b80-5a6f-11ea-9e56-69f99eb8fc1d.png)<br /><br />
 
 
 ---
