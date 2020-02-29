@@ -15,5 +15,5 @@ This Wiki explains How To take a Desktop screenshot from **'`Remote-Host`'** to 
 
 ### Taking remote desktop screenshots
 1º - Sellect **'`Screenshot`'** Module<br />
-This Module allows attackers to take remote desktop screenshots and download it from remote-host to local-host (meterpeter working dir)
+This Module allows attackers to take remote desktop screenshots and download it from remote-host to local-host (meterpeter working dir) Sillently without target machine notest anything.
 ![screenshot](https://user-images.githubusercontent.com/23490060/74612209-22423880-50fb-11ea-8c1d-66a9a14e18f7.png)
