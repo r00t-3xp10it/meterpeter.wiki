@@ -32,6 +32,7 @@ Welcome to the meterpeter wiki!
 [3] [my profile.json file (**`Configuration example`**)](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793)<br />
 
 ### Add meterpeter to new terminal tab list<br />
+**Remenber to change the PATHs to point to your installation**<br />
 ```
 1º - Create a new GUID for meterpeter tool
      To Creat new GUID visit: http://new-guid.com/
