@@ -41,3 +41,11 @@ This Module allows attackers to review the most recent EventLogs of Eventvwr..
 
 - **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
 ---
+
+<br />
+
+### Delete All Log Files From Disk
+
+
+- **[JUmp To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#description)**<br />
+---
