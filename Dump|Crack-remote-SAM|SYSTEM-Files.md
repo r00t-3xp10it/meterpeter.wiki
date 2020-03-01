@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry entrys to a text file ($env:tmp) to be then manualy downloaded (using meterpeter download module) and Cracked using **'`samdump2`'** and **'`John the Ripper`'** kali native applications.  [url] [Credential Dumping  - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1003/)<br /><br />
+This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry entrys to a text file ($env:tmp\sam | $env:tmp\system) to be then manualy downloaded (using meterpeter download module) and Cracked using **'`samdump2`'** and **'`John the Ripper`'** kali native applications.  [url] [Credential Dumping  - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1003/)<br /><br />
 
 
 **Remark**<br />
