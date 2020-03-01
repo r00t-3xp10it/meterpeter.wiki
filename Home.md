@@ -56,7 +56,7 @@ Welcome to the meterpeter wiki!
 ```
 ![tt](https://user-images.githubusercontent.com/23490060/75600633-7eb53880-5aa9-11ea-8c36-c5599213a0ff.png)<br /><br />
 
-- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Home/)**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki)**<br />
 ---
 
 ### ☠ Suspicious Shell Activity (RedTeam @2020) ☠
