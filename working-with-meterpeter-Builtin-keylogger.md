@@ -29,7 +29,7 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 ![key2](https://user-images.githubusercontent.com/23490060/75616738-1750c480-5b4d-11ea-9cf0-63b38507e850.png)
 
 **Remark**<br />
-- Its **'recomended'** to execute the **'`Client`'** as Admin to trigger **'`amsistream bypass`'**.
+- Its **'recomended'** to exec the **'`Client`'** as Admin to trigger **'`amsistream bypass`'** (if available).
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
@@ -45,6 +45,7 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 This Module will execute Remote-Host **'`$env:tmp\KB4524147.vbs`'** thats going to silent execute our keylogger in background child proccess (PSv2 if available) to start recording remote keystrokes.
 ![key3](https://user-images.githubusercontent.com/23490060/75617115-91d01300-5b52-11ea-87b7-432bd1489cd0.png)
 
+- **[i] [Remark About Windows Defender AmsiStream M$ suspicious](https://github.com/r00t-3xp10it/meterpeter#remark-about-windows-defender)**<br />
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
 
