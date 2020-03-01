@@ -6,7 +6,8 @@ or offline (disconnected from Client) because this keylogger will work on **'`ra
 
 **Remark**<br />
 - All the Modules Used in this article require **'`Client:Administrator`'** Priviveleges to run.<br />
-- IF the Client its executed with administrator privs, then **'`PS -v2`'** will be used to trigger exec.<br /><br />
+- IF the Client its executed with administrator privs, then **'`PS -v2`'** will be used to trigger exec.<br />
+- This keylogger will **'not'** send the LogFile to any **'online services'** because its for demos only<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Install remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#install-remote-keylogger)
