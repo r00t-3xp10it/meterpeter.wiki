@@ -23,7 +23,8 @@ Welcome to the meterpeter wiki!
 ---
 
 <br />
-New Windows Terminal (M$) Personalization (optional)
+
+## New Windows Terminal (M$) Personalization (optional)
 ![tt](https://user-images.githubusercontent.com/23490060/75600633-7eb53880-5aa9-11ea-8c36-c5599213a0ff.png)<br /><br />
 
 [1] [new windows terminal (**`GitHub`**)](https://github.com/microsoft/terminal)<br />
