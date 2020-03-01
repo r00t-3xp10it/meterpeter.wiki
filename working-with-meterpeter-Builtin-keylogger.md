@@ -59,6 +59,9 @@ This Module will execute Remote-Host **'`$env:tmp\KB4524147.vbs`'** thats going 
 This Module will Read the contents of Remote-Host **'`$env:tmp\KBLogger.txt`'** (keystrokes).
 ![key4](https://user-images.githubusercontent.com/23490060/75617118-9a284e00-5b52-11ea-9681-37788e26b788.png)
 
+**Remark**<br />
+- If keylogger its **'stoped'** or we **'lose the connection'** the logfile still remains and can be review in any point in time.
+- If the contents of remote **'`$env:tmp`'** folder are deleted, keylogger will build a new LogFile with **'recent'** captures.
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
