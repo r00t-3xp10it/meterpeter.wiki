@@ -42,7 +42,7 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 ![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
 
 2º - Sellect meterpeter **'`StartK`'** Module<br />
-This Module will execute Remote-Host **'`$env:tmp\KB4524147.vbs`'** thats going to silent exec our keylogger.
+This Module will execute Remote-Host **'`$env:tmp\KB4524147.vbs`'** thats going to silent exec our keylogger on background to start recording keystrokes.
 ![key3](https://user-images.githubusercontent.com/23490060/75617115-91d01300-5b52-11ea-87b7-432bd1489cd0.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
