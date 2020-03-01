@@ -61,7 +61,7 @@ This Module will Read the contents of Remote-Host **'`$env:tmp\KBLogger.txt`'** 
 
 **Remark**<br />
 - If keylogger its **'stoped'** or we **'lose the connection'** the logfile still remains and it can be review in any point in time (another day, another week, another month).
-- If the contents of remote **'`$env:tmp`'** folder are deleted, keylogger will build a new LogFile with **'recent'** captures.
+- If the contents of remote **'`$env:tmp`'** folder are deleted, keylogger will build a new LogFile with **'recent'** captures (while working).
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
