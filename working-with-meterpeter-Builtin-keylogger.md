@@ -41,6 +41,9 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 1º - Sellect meterpeter **'`keylogger`'** Module
 ![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
 
+2º - Sellect meterpeter **'`StartK`'** Module<br />
+This Module will execute Remote-Host **'`$env:tmp\KB4524147.vbs`'** thats going to silent exec our keylogger.
+![key3](https://user-images.githubusercontent.com/23490060/75617115-91d01300-5b52-11ea-87b7-432bd1489cd0.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
@@ -52,6 +55,11 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 1º - Sellect meterpeter **'`keylogger`'** Module
 ![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
 
+2º - Sellect meterpeter **'`ReadLog`'** Module<br />
+This Module will Read the contents of Remote-Host **'`$env:tmp\KBLogger.txt`'** (keystrokes).
+![key4](https://user-images.githubusercontent.com/23490060/75617118-9a284e00-5b52-11ea-9681-37788e26b788.png)
+
+
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
 
@@ -61,6 +69,10 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 
 1º - Sellect meterpeter **'`keylogger`'** Module
 ![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
+
+2º - Sellect meterpeter **'`StopKp`'** Module<br />
+This Module will Restart ALL PS Processes of Remote-Host (**'`Stoping keylogger and Client processes`'**).
+![key5](https://user-images.githubusercontent.com/23490060/75617120-a3191f80-5b52-11ea-9c73-0937bcd1e2b5.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
