@@ -33,3 +33,22 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
+
+<br />
+
+### Start remote keylogger
+
+1º - Sellect meterpeter **'`keylogger`'** Module
+![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
+
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
+---
+
+<br />
+
+### Stop keylogger proccesses
+
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
+---
