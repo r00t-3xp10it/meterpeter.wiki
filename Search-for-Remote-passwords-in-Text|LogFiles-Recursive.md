@@ -6,7 +6,7 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 
 **Remark**<br />
 - The Module Used in this article requires the Client to be executed with Administrator Privs<br />
-- This article its written using **'new windows terminal'**, Skip **'`step 1`'** if your not planning to use it.<br /><br />
+- This article its written using **'[new windows terminal](https://github.com/microsoft/terminal)'**, Skip **'`step 1`'** if your not planning to use it.<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Config new terminal windows to use meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#config-new-terminal-windows-to-use-meterpeter)
@@ -16,7 +16,7 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 
 <br />
 
-### Config new terminal windows to use meterpeter
+### Config new terminal windows to use meterpeter (**'`step 1`'**)
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#description)**<br />
