@@ -9,7 +9,7 @@ Welcome to the meterpeter wiki!
 [4] [meterpeter - working with meterpeter Builtin **`keylogger`** (remote)](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger)<br />
 [5] [meterpeter - How To Display|Change Client Shell **`Working Directory`**](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
 [6] [meterpeter - SetMace - Change Remote-Host Files|Appl **`TimeStomp`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
-[7] [meterpeter - Persist Remote Client - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
+[7] [meterpeter - Persist Remote Client script - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
 [8] [meterpeter - Working with Remote Tasks - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
 [9] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts File`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
 [10] [meterpeter - Retrive Remote-Host Stored WiFi **`Access Point Passwords`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
