@@ -34,10 +34,17 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 ### Search for password strings in text|logfiles
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
-![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+![post1](https://user-images.githubusercontent.com/23490060/75635172-ca7ff300-5c0b-11ea-938e-c62b989d5fce.png)
 
-2º - Sellect meterpeter **'`DumpSAM`'** Module<br />
+2º - Sellect meterpeter **'`ListPas`'** Module<br />
+This module will ask attacker to input the starting directory were to start searching recursive.
+![post2](https://user-images.githubusercontent.com/23490060/75635191-eb484880-5c0b-11ea-9c72-2b46dd1afb99.png)
+
+3º - Press **'`CTRL+F`'** in your keyboard to use the **'`Search`'** Function.<br />
+This new terminal keyboard shortcut allow us to fast identify strings in large files.
+![post3](https://user-images.githubusercontent.com/23490060/75635248-6c074480-5c0c-11ea-83b7-4c5c94425de7.png)
 
 
+- Instructions how to Install meterpeter under new terminal can be review **[here](https://github.com/r00t-3xp10it/meterpeter/wiki#new-windows-terminal-m-personalization-optional)**
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#description)**<br />
 ---
