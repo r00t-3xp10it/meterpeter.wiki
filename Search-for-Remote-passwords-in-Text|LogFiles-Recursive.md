@@ -37,7 +37,7 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 ![post1](https://user-images.githubusercontent.com/23490060/75635172-ca7ff300-5c0b-11ea-938e-c62b989d5fce.png)
 
 2º - Sellect meterpeter **'`ListPas`'** Module<br />
-This module will ask attacker to **'`input the starting directory`'** were to start searching inside text files **'Recursive'**.
+This module will ask attacker to **'`input the starting directory`'** were to start searching inside **'`Text|Logs`'** files **'Recursive'** for the strings: **'`pass`'**, **'`passwd`'**, **'`password`'**.
 ![post2](https://user-images.githubusercontent.com/23490060/75635191-eb484880-5c0b-11ea-9c72-2b46dd1afb99.png)
 
 3º - Press **'`CTRL+F`'** in your keyboard to use the **'`Search`'** Function.<br />
