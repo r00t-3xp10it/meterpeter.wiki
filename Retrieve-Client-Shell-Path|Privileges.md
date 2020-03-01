@@ -23,7 +23,7 @@ This Module allows attackers to retrieve Client **'running privileges'**, **'wor
 2º - Sellect meterpeter **'`ListAdm`'** Module<br />
 This Module allows attackers to retrieve Client **'running privileges'**, **'working directory'** and if **'Powershell -version 2 downgrade attack'** its available in remote target machine..
 
-**Administrator Privileges Output**
+**Administrator Privileges Output (with PSv2 available)**
 ![adm](https://user-images.githubusercontent.com/23490060/75578256-6a4a4f00-5a5b-11ea-9aa7-c1b3a9674248.png)
 
 **UserLand Privileges Output**
