@@ -9,8 +9,8 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 - This article its written using **'new windows terminal'**, Skip **'`step 1`'** if your not planning to use it.<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Config new terminal windows to use meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#dump-samsystem-reg-files)
-- [meterpeter - Search for password strings in text|logfiles](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#download-samsystem-backup-files)
+- [meterpeter - Config new terminal windows to use meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#config-new-terminal-windows-to-use-meterpeter)
+- [meterpeter - Search for password strings in text|logfiles](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#search-for-password-strings-in-textlogfiles)
 
 ---
 
@@ -19,7 +19,7 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 ### Config new terminal windows to use meterpeter
 
 
-- **[Jump To Top]()**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#description)**<br />
 ---
 
 <br />
@@ -32,5 +32,5 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 2º - Sellect meterpeter **'`DumpSAM`'** Module<br />
 
 
-- **[Jump To Top]()**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#description)**<br />
 ---
