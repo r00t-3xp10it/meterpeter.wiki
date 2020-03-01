@@ -15,7 +15,8 @@ Welcome to the meterpeter wiki!
 [10] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
 [11] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles)<br />
 [12] [meterpeter - Enable/Disable remote **`Task Manager`** access from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer)<br />
-[13] [meterpeter - How To Display|Change Client Shell **`Working Directory`**](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
+[13] [Dump|Crack remote **'`SAM|SYSTEM`'** Files](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files)<br />
+[14] [meterpeter - How To Display|Change Client Shell **`Working Directory`**](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 - **[Video Tutorial - Working Under Linux Flavor](https://www.youtube.com/watch?v=CmMbWmN246E) <@codings9>**<br />
