@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for password strings (**pass, passwd, password**) starting in User Input Directory recursive (sub-directorys are also scanned for creds. [url] [Credential Dumping  - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1003/)<br /><br />
+This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for password strings (**pass, passwd, password**) starting in User Input Directory recursive (sub-directorys are also scanned for creds.<br />[url] [Credential Dumping  - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1003/)<br /><br />
 
 
 **Remark**<br />
