@@ -16,8 +16,8 @@ Welcome to the meterpeter wiki!
 [11] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
 [12] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles)<br />
 [13] [meterpeter - Enable/Disable Remote-Host **`Task Manager`** access from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer)<br />
-[14] [meterpeter - Search for Remote-Host passords in Text|LogFiles Recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passords-in-Text%7CLogFiles-Recursive)<br />
-[15] [meterpeter - Dump|Crack Remote **`SAM|SYSTEM`** Reg Backup Files (hash passwords)](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files)<br />
+[14] [meterpeter - Dump|Crack Remote **`SAM|SYSTEM`** Reg Backup Files (hash passwords)](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files)<br />
+[15] [meterpeter - Search for Remote-Host passwords in **'`Text|LogFiles`'** Recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passords-in-Text%7CLogFiles-Recursive)<br />
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 - **[Video Tutorial - Working Under Linux Flavor](https://www.youtube.com/watch?v=CmMbWmN246E) <@codings9>**<br />
