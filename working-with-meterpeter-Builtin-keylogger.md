@@ -71,7 +71,7 @@ This Module will Read the contents of Remote-Host **'`$env:tmp\KBLogger.txt`'** 
 ![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
 
 2º - Sellect meterpeter **'`StopKp`'** Module<br />
-This Module will Restart ALL PS Processes of Remote-Host (**'`Stoping keylogger and Client processes`'**).
+This Module will Restart **'ALL'** PowerShell Processes (and child) of Remote-Host (**'`Stoping keylogger and Client processes`'**). But those **not** delete the keylogger logfile for obvious reasons ...
 ![key5](https://user-images.githubusercontent.com/23490060/75617120-a3191f80-5b52-11ea-9c73-0937bcd1e2b5.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
