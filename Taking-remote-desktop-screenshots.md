@@ -4,7 +4,8 @@
 This Wiki explains How To take a Desktop screenshot from **'`Remote-Host`'** to **'`Local-Host`'**<br /><br />
 
 **Remark**<br />
-- The Module Used in this article does not require the Client to be executed with Admin Privileges.<br /><br />
+- The Module Used in this article does not require the Client to be executed with Admin Privileges.<br />
+- meterpeter (Server) **'`working directory`'** its located wherever user have decided to execute it.<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Taking remote desktop screenshots](https://github.com/r00t-3xp10it/meterpeter/wiki/Taking-remote-desktop-screenshots#taking-remote-desktop-screenshots)<br />
