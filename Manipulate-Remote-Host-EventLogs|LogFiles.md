@@ -6,7 +6,8 @@ Windows event logs are a record of a computer's alerts and notifications. Micros
 Adversaries performing actions related to account management, account logon and directory service access, etc. may choose to clear the events in order to hide their activities.. [url] [Clear Windows Event Logs - Mitre ATT&CK technique T1070](https://attack.mitre.org/techniques/T1070/)<br /><br />
 
 **Remark**<br />
-- All the Modules Used in this article require the Client to be executed with Admin privileges<br /><br />
+- All the Modules Used in this article require the Client to be executed with Admin privileges<br />
+- Warning: Only use **'`DelFull`'** Module if neccessary because it interferes with windows search<br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Review most recent EventLogs](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles#review-most-recent-eventlogs)
