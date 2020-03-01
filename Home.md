@@ -32,8 +32,7 @@ Welcome to the meterpeter wiki!
 [1] [new windows terminal (**`GitHub`**)](https://github.com/microsoft/terminal)<br />
 [2] [Install windows terminal (**`Under Windows Distros`**)](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701?ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&epi=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&irgwc=1&OCID=AID681541_aff_7593_1243925&tduid=%28ir__zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00%29%287593%29%281243925%29%28TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw%29%28%29&irclickid=_zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00&activetab=pivot%3Aoverviewtab)<br />
 [3] [install cascadia code Microsoft Font (**'`cascadia.ttf`'**)](https://github.com/microsoft/cascadia-code/releases)<br />
-**Remark: execute cascadia.ttf and press the 'install' button**<br />
-[4] [my profile.json file (**`Configuration example`**)](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793)<br />
+**Remark: execute cascadia.ttf and press the 'install' button**<br /><br />
 
 ### Add meterpeter to new terminal tab list<br />
 - **Remenber to change the `PATHs` to point to your Local meterpeter installation**<br />
@@ -61,6 +60,7 @@ Welcome to the meterpeter wiki!
 
 ```
 
+- [my profile.json file (**`Configuration example`**)](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793)<br />
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki)**<br />
 ---
 
