@@ -66,7 +66,7 @@ This Module allows attackers to Delete **'`ALL`'** EventLogs from Eventvwr.exe a
 ![work1](https://user-images.githubusercontent.com/23490060/75613901-a0a2cf80-5b2a-11ea-9021-5a97c049e5ff.png)
 
 3º - Sellect meterpeter **'`DelFull`'** Module<br />
-This Module Deletes all **'`log|tmp`'** Files Recursive (Dangerouse Function for windows search appl)
+This Module Deletes all **'`log|tmp`'** Files Recursive (Dangerouse module for windows search Function)
 ![work5](https://user-images.githubusercontent.com/23490060/75614361-d0a0a180-5b2f-11ea-997d-c0d82558952d.png)
 
 
