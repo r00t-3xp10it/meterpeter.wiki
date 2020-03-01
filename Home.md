@@ -54,14 +54,9 @@ Welcome to the meterpeter wiki!
             }
 
 ```
-
-
-[4] [my background animated **`GIF`**](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793#gistcomment-3193365)<br />
-[5] [my meterpeter terminal **`tab icon`**](https://gist.github.com/r00t-3xp10it/1c75b3c20a8ce1d55399e412f7e7f793#gistcomment-3193792)<br />
-
 ![tt](https://user-images.githubusercontent.com/23490060/75600633-7eb53880-5aa9-11ea-8c36-c5599213a0ff.png)<br /><br />
 
-- **[Video Tutorial - Install|Config new windows terminal](http://not-done-yet) <@codings9>**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Home/)**<br />
 ---
 
 ### ☠ Suspicious Shell Activity (RedTeam @2020) ☠
