@@ -11,9 +11,9 @@ or offline (disconnected from Client) because this keylogger will work on **'`ra
 
 **Article Quick Jump List**<br />
 - [meterpeter - Install remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#install-remote-keylogger)
-- [meterpeter - start remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#start-remote-keylogger)
-- [meterpeter - Read keylogger logfile](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#enable-remote-task-manager-from-explorer)
-- [meterpeter - stop keylogger proccesses](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#enable-remote-task-manager-from-explorer)
+- [meterpeter - Start remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#Start-remote-keylogger)
+- [meterpeter - Read keylogger logfile](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#read-keylogger-logfile)
+- [meterpeter - Stop keylogger proccesses](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#Stop-remote-keylogger)
 
 ---
 
