@@ -5,8 +5,8 @@ Welcome to the meterpeter wiki!
 ## meterpeter C2 
 [1] [meterpeter - Settings File (**`auto-startup-conf`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf))<br />
 [2] [meterpeter - Taking remote desktop **`screenshots`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Taking-remote-desktop-screenshots)<br />
-[3] [meterpeter - working with meterpeter Builtin **`keylogger`**](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger)<br />
-[4] [meterpeter - Retrieve Remote Client Shell **`Path|Privileges`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges)<br />
+[3] [meterpeter - Retrieve Remote Client Shell **`Path|Privileges`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges)<br />
+[4] [meterpeter - working with meterpeter Builtin **`keylogger`** Functions](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger)<br />
 [5] [meterpeter - How To Display|Change Client **`Working Directory`**](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
 [6] [meterpeter - SetMace - Change Remote-Host Files|Appl **`TimeStomp`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
 [7] [meterpeter - Persist Remote Client - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
