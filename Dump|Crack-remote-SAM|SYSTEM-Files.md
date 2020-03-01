@@ -19,8 +19,23 @@ This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry ent
 ### Dump SAM|SYSTEM reg Files
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
+![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+
+2º - Sellect meterpeter **'`DumpSAM`'** Module<br />
 
 
 
 https://computersecuritystudent.com/SECURITY_TOOLS/PASSWORD_CRACKING/lesson2/index.html
+---
+
+<br />
+
+### Download SAM|SYSTEM backup files
+
+---
+
+<br />
+
+### Crack hashes using samdump2 and John the Ripper
+
 ---
