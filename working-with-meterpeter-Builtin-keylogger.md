@@ -11,7 +11,7 @@ or offline (disconnected from Client) because this keylogger will work on **'`ra
 
 **Article Quick Jump List**<br />
 - [meterpeter - Install remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#install-remote-keylogger)
-- [meterpeter - start remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#enable-remote-task-manager-from-explorer)
+- [meterpeter - start remote keylogger](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#start-remote-keylogger)
 - [meterpeter - Read keylogger logfile](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#enable-remote-task-manager-from-explorer)
 - [meterpeter - stop keylogger proccesses](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer#enable-remote-task-manager-from-explorer)
 
@@ -47,8 +47,20 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 
 <br />
 
+### Read keylogger logfile
+
+1º - Sellect meterpeter **'`keylogger`'** Module
+![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
+---
+
+<br />
+
 ### Stop keylogger proccesses
 
+1º - Sellect meterpeter **'`keylogger`'** Module
+![key1](https://user-images.githubusercontent.com/23490060/75616716-b0cba680-5b4c-11ea-8851-3caac30ada48.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
