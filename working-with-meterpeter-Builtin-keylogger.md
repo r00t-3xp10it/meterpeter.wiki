@@ -29,8 +29,8 @@ This Module will **'`Upload keylooger.ps1`'** from **'`meterpeter\mimiRatz`'** L
 ![key2](https://user-images.githubusercontent.com/23490060/75616738-1750c480-5b4d-11ea-9cf0-63b38507e850.png)
 
 **Remark**<br />
-- Its **'recomended'** to exec the **'`Client`'** as Admin to trigger **'`amsistream bypass`'** (if available).
-- AmsiStream Bypass its written inside **'`$env:tmp\KB4524147.vbs`'** if Available on target machine.
+- Its **'recomended'** to exec the **'`Client`'** as Admin to trigger **'`amsistream bypass`'** (if available).<br />
+- AmsiStream Bypass its written inside **'`$env:tmp\KB4524147.vbs`'** if Available on target machine.<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
