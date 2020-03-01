@@ -5,17 +5,17 @@ Welcome to the meterpeter wiki!
 ## meterpeter C2 
 [1] [meterpeter - Settings File (**`auto-startup-conf`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Setting-File-(auto-conf))<br />
 [2] [meterpeter - Taking remote desktop **`screenshots`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Taking-remote-desktop-screenshots)<br />
-[3] [meterpeter - Retrieve Remote Client Shell **`Path|Privileges`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges)<br />
-[4] [meterpeter - How To Display|Change Client **`Working Directory`**](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
-[5] [meterpeter - SetMace - Change Remote-Host Files|Appl **`TimeStomp`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
-[6] [meterpeter - Persist Remote Client - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
-[7] [meterpeter - Working with Remote Tasks - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
-[8] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts File`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
-[9] [meterpeter - Retrive Remote-Host Stored WiFi **`Access Point Passwords`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
-[10] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
-[11] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles)<br />
-[12] [meterpeter - Enable/Disable remote **`TaskManager`** from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer)<br />
-[13] [meterpeter - working with meterpeter Builtin **`keylogger`**](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger)<br />
+[3] [meterpeter - working with meterpeter Builtin **`keylogger`**](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger)<br />
+[4] [meterpeter - Retrieve Remote Client Shell **`Path|Privileges`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrieve-Client-Shell-Path%7CPrivileges)<br />
+[5] [meterpeter - How To Display|Change Client **`Working Directory`**](https://github.com/r00t-3xp10it/meterpeter/wiki/How-To-Display%7CChange-'Client'-Working-Directory)<br />
+[6] [meterpeter - SetMace - Change Remote-Host Files|Appl **`TimeStomp`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
+[7] [meterpeter - Persist Remote Client - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
+[8] [meterpeter - Working with Remote Tasks - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
+[9] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts File`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
+[10] [meterpeter - Retrive Remote-Host Stored WiFi **`Access Point Passwords`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
+[11] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
+[12] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles)<br />
+[13] [meterpeter - Enable/Disable remote **`TaskManager`** from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer)<br />
 [14] [meterpeter - Dump **`SAM/SYSTEM`** Creds to remote location](http://not-done-yet)<br /><br />
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
