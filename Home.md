@@ -25,6 +25,7 @@ Welcome to the meterpeter wiki!
 <br />
 
 ### Windows Terminal Personalization (optional)
+![tt](https://user-images.githubusercontent.com/23490060/75600633-7eb53880-5aa9-11ea-8c36-c5599213a0ff.png)<br /><br />
 
 [1] [new windows terminal (**`GitHub`**)](https://github.com/microsoft/terminal)<br />
 [2] [Install windows terminal (**`Under Windows Distros`**)](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701?ranMID=24542&ranEAID=TnL5HPStwNw&ranSiteID=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&epi=TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw&irgwc=1&OCID=AID681541_aff_7593_1243925&tduid=%28ir__zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00%29%287593%29%281243925%29%28TnL5HPStwNw-UDWMLG8.vwB2U4dqg2Flhw%29%28%29&irclickid=_zlyl9dwgqkkfr3dlkk0sohzx0m2xj1uvbfrd6e0v00&activetab=pivot%3Aoverviewtab)<br />
@@ -54,7 +55,6 @@ Welcome to the meterpeter wiki!
             }
 
 ```
-![tt](https://user-images.githubusercontent.com/23490060/75600633-7eb53880-5aa9-11ea-8c36-c5599213a0ff.png)<br /><br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki)**<br />
 ---
