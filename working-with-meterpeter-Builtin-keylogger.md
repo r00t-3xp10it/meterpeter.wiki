@@ -1,7 +1,8 @@
 <br />
 
 ### Description
-This Module allows attacker to **'`capture remote keystrokes`'** beeing online (connected to Client) or offline (disconnected from Client) because this keylogger will work on **'`ram`'** until reboot or if is **'`child proccess`'** its stoped .<br /><br />
+This Module allows attacker to **'`capture remote keystrokes`'** beeing online (connected to Client)<br />
+or offline (disconnected from Client) because this keylogger will work on **'`ram`'** until reboot or if is **'`child proccess`'** its stoped (using meterpeter to stop keylogger).<br /><br />
 
 **Remark**<br />
 - All the Modules Used in this article require **'`Client:Administrator`'** Priviveleges to run.<br />
