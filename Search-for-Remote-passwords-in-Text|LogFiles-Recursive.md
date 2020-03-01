@@ -22,7 +22,7 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 1º - Press **'`Settings`'** in new terminal console
 ![sd](https://user-images.githubusercontent.com/23490060/75634924-c94dc680-5c09-11ea-97ac-90f01a2a4d1b.png)
 
-2º - add the follow line to your **'`profile.json`'** file
+2º - add the follow line to your **'`profiles.json`'** file
 ![shortcut](https://user-images.githubusercontent.com/23490060/75634872-593f4080-5c09-11ea-8809-4627e5cc399b.png)
 
 - Instructions how to Install meterpeter under new terminal can be review **[here](https://github.com/r00t-3xp10it/meterpeter/wiki#new-windows-terminal-m-personalization-optional)**
