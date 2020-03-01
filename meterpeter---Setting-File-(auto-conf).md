@@ -3,7 +3,7 @@
 ### Description
 This Wiki explains How To Use **'`SettingsZZZ.txt`'** meterpeter Configuration File (under meterpeter Working Dir). To automate the creation of **'`Client|Attack-Vector`'** tasks on meterpeter startup.<br />
 
-This Module allows attackers to **'`bypass meterpeter User input`'** functions and build everything automated<br /><br />
+This Module allows attackers to **'`bypass meterpeter User input`'** functions such as: **'Input LHOST'**, **'Input LPORT'**, **'Sellect Obfuscation Technic'** (Windows: **'python http.server port'**) and build everything automated<br /><br />
 
 **Remark**<br />
 - To Automate the **Creation|Deliver** of payloads, rename  **'`SettingsZZZ.txt`'** to **'`Settings.txt`'**.<br /><br />
