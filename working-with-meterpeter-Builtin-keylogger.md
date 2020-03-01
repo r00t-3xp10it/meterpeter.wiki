@@ -2,7 +2,7 @@
 
 ### Description
 This Module allows attacker to **'`capture remote keystrokes`'** beeing online (connected to Client)<br />
-or offline (disconnected from Client) because this keylogger will work on **'`ram`'** until reboot or if is **'`child proccess`'** its stoped (using meterpeter to stop keylogger).<br /><br />
+or offline (disconnected from Client) because this keylogger will work on **'`ram`'** until reboot or if is **'`child proccess`'** its stoped (using meterpeter to stop keylogger). The keylogger will record all keystrokes into remote-host **'`$env:tmp\KBlogger.txt`'** folder for later review ..<br /><br />
 
 **Remark**<br />
 - All the Modules Used in this article require **'`Client:Administrator`'** Priviveleges to run.<br />
