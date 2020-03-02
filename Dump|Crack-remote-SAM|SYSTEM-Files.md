@@ -12,7 +12,7 @@ This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry ent
 **Article Quick Jump List**<br />
 - [meterpeter - Dump SAM|SYSTEM reg Files](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#dump-samsystem-reg-files)
 - [meterpeter - Download SAM|SYSTEM backup files](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#download-samsystem-backup-files)
-- [meterpeter - Crack hashes using samdump2 and John the Ripper](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#crack-hashes-using-samdump2-and-john-the-ripper)
+- [meterpeter - Crack hashes using samdump2 and John the Ripper](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#crack-hashes-using-samdump2-and-john-the-ripper-linux-distros)
 
 ---
 
