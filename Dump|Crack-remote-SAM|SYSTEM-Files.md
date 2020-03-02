@@ -42,7 +42,7 @@ This Module will Retrieve target machine regedit **'sam'** and **'system'** keys
 
 <br />
 
-### Crack hashes using samdump2 and John the Ripper
+### Crack hashes using samdump2 and John the Ripper (**'`Linux Distros`'**)
 
 - **[Use this article to crack sam and system reg backup files downloaded from remote-host](https://computersecuritystudent.com/SECURITY_TOOLS/PASSWORD_CRACKING/lesson2/index.html)**<br />
 
