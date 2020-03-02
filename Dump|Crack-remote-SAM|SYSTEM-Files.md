@@ -44,8 +44,7 @@ This Module will Retrieve target machine regedit **'sam'** and **'system'** keys
 
 ### Crack hashes using samdump2 and John the Ripper
 
+- **[Use this article to crack sam and system reg becakup files downloaded from remote-host](https://computersecuritystudent.com/SECURITY_TOOLS/PASSWORD_CRACKING/lesson2/index.html)**<br />
+
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#description)**<br />
 ---
-
-
-https://computersecuritystudent.com/SECURITY_TOOLS/PASSWORD_CRACKING/lesson2/index.html
