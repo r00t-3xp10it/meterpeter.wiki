@@ -6,9 +6,7 @@ This Module allows attackers to Remote Search in **'`Text|LogFiles`'** for passw
 **Remark**<br />
 - The Module Used in this article requires the Client to be executed with Administrator Privs<br />
 - This article its written using **'[new windows terminal](https://github.com/microsoft/terminal)'**, Skip **'`step 1`'** if your not planning to use it.<br />
-- Instructions how to Install **'meterpeter'** under new windows terminal can be review **[`<here>`](https://github.com/r00t-3xp10it/meterpeter/wiki#new-windows-terminal-m-personalization-optional)**<br />
-
-- [ ] TODO: Add option to allow users to input a string to search<br /><br />
+- Instructions how to Install **'meterpeter'** under new windows terminal can be review **[`<here>`](https://github.com/r00t-3xp10it/meterpeter/wiki#new-windows-terminal-m-personalization-optional)**<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Config new terminal windows to use meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#config-new-terminal-windows-to-use-meterpeter-step-1)
@@ -49,3 +47,5 @@ This **'new windows terminal'** keyboard shortcut allow us to fast identify stri
 - Instructions how to Install meterpeter under new terminal can be review **[here](https://github.com/r00t-3xp10it/meterpeter/wiki#new-windows-terminal-m-personalization-optional)**
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive#description)**<br />
 ---
+
+- [ ] TODO: Add option to allow users to input a string to search<br />
