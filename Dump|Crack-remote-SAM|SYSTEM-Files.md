@@ -24,9 +24,10 @@ This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry ent
 ![post1](https://user-images.githubusercontent.com/23490060/75635172-ca7ff300-5c0b-11ea-938e-c62b989d5fce.png)
 
 2º - Sellect meterpeter **'`DumpSAM`'** Module<br />
+This Module will Retrieve target machine regedit **'sam'** and **'system'** keys into **'`$env:tmp`'** dir.
 ![work1](https://user-images.githubusercontent.com/23490060/75636806-cbb81c80-5c19-11ea-9628-1db714f08772.png)
 
-3º - Use meterpeter **'`Download`'** module to download **'SAM'** file to meterpeter working dir.<br />
+3º - Use meterpeter **'`Download`'** module to download **'sam'** file to meterpeter working dir.<br />
 ![work2](https://user-images.githubusercontent.com/23490060/75636876-78929980-5c1a-11ea-81f8-22c42440eb45.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#description)**<br />
