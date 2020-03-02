@@ -5,7 +5,10 @@ This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry ent
 
 
 **Remark**<br />
-- The Module Used in this article requires the Client to be executed with Administrator Privs<br /><br />
+- The Module Used in this article requires the Client to be executed with Administrator Privs<br />
+- This article its written using **'[new windows terminal](https://github.com/microsoft/terminal)'**, Skip **'`step 1`'** if your not planning to use it.<br />
+- Instructions how to Install **'meterpeter'** under new windows terminal can be review **[`<here>`](https://github.com/r00t-3xp10it/meterpeter/wiki#new-windows-terminal-m-personalization-optional)**<br /><br />
+
 
 **Article Quick Jump List**<br />
 - [meterpeter - Dump SAM|SYSTEM reg Files](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files#dump-samsystem-reg-files)
@@ -19,23 +22,30 @@ This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry ent
 ### Dump SAM|SYSTEM reg Files
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
-![two](https://user-images.githubusercontent.com/23490060/75202956-c879e800-5764-11ea-9e03-c635d56dc821.png)
+![post1](https://user-images.githubusercontent.com/23490060/75635172-ca7ff300-5c0b-11ea-938e-c62b989d5fce.png)
 
 2º - Sellect meterpeter **'`DumpSAM`'** Module<br />
+![work1](https://user-images.githubusercontent.com/23490060/75636806-cbb81c80-5c19-11ea-9628-1db714f08772.png)
+
+![work2](https://user-images.githubusercontent.com/23490060/75636876-78929980-5c1a-11ea-81f8-22c42440eb45.png)
 
 
-
-https://computersecuritystudent.com/SECURITY_TOOLS/PASSWORD_CRACKING/lesson2/index.html
+- **[Jump To Top]()**<br />
 ---
 
 <br />
 
 ### Download SAM|SYSTEM backup files
 
+- **[Jump To Top]()**<br />
 ---
 
 <br />
 
 ### Crack hashes using samdump2 and John the Ripper
 
+- **[Jump To Top]()**<br />
 ---
+
+
+https://computersecuritystudent.com/SECURITY_TOOLS/PASSWORD_CRACKING/lesson2/index.html
