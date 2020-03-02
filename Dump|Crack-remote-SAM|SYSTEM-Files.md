@@ -6,7 +6,6 @@ This Module allows attackers to Dump Remote-Host **'`SAM|SYSTEM`'** registry ent
 
 **Remark**<br />
 - The Module Used in this article requires the Client to be executed with Administrator Privs<br />
-- This article its written using **'[new windows terminal](https://github.com/microsoft/terminal)'**, Skip **'`step 1`'** if your not planning to use it.<br />
 - Instructions how to Install **'meterpeter'** under new windows terminal can be review **[`<here>`](https://github.com/r00t-3xp10it/meterpeter/wiki#new-windows-terminal-m-personalization-optional)**<br /><br />
 
 
