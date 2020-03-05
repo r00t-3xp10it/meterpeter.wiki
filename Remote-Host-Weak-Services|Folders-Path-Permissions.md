@@ -65,6 +65,7 @@ This Module will start scanning from the User Input directory recursive for **'E
 This Module will Search in **'`Services.msc`'** for any binary paths containing empty spaces in folder name and Unquoted.) This Directorys can then be used to **'Elevate Privileges'** like described in the follow Article: ['ired.team'](https://ired.team/offensive-security/privilege-escalation/unquoted-service-paths) or to Execute your Binary|Application with **'SYSTEM'** Privileges or even **'persiste'** your Client at service Start|StartUp..
 ![priv4](https://user-images.githubusercontent.com/23490060/75509767-a8565d00-59e0-11ea-9ec3-295ae02966f3.png)
 
+- **[Further Reading](https://medium.com/@orhan_yildirim/windows-privilege-escalation-unquoted-service-paths-61d19a9a1a6a)**<br />
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
 ---
 
@@ -81,5 +82,6 @@ This Module will Search in **'`Services.msc`'** for any binary paths containing 
 3º - Sellect meterpeter **'`RottenP`'** Module<br />
 ![rotten](https://user-images.githubusercontent.com/23490060/75925039-e5e33c00-5e5f-11ea-96f3-0a0b752d2e68.png)
 
+- **[Further Reading](https://areyou1or0.blogspot.com/2019/06/rotten-potato-privilege-escalation-by.html)**<br />
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
 ---
