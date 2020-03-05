@@ -79,9 +79,20 @@ This Module will Search in **'`Services.msc`'** for any binary paths containing 
 2º - Sellect meterpeter **'`ListPriv`'** Module
 ![fd](https://user-images.githubusercontent.com/23490060/75925434-994c3080-5e60-11ea-970d-fab0fbcb94d1.png)
 
+- **Remark**<br />
+```
+Client must be executed without ADMINISTRATOR privileges for correct report Information.
+```
 3º - Sellect meterpeter **'`RottenP`'** Module<br />
-![rotten](https://user-images.githubusercontent.com/23490060/75925039-e5e33c00-5e5f-11ea-96f3-0a0b752d2e68.png)
+In the 1º screenshot we have executed the **'Client with Admin privileges'** = meterpeter reports that one vulnerable setting has found (**'`SeImpersonatePrivilege`'**), but this setting its normal under one elevated process (elevated console = elevated privileges = Normal behavior) ..
 
+![rotten](https://user-images.githubusercontent.com/23490060/75945571-88b4ae00-5e92-11ea-8f1d-a3e099dfac21.png)
+
+In the 2º screenshot we have executed the **'Client without Admin Privileges'** = meterpeter reports that none vulnerable settings as found (Normal behavior for a 'NON VULN' target system)
+![rotten2](https://user-images.githubusercontent.com/23490060/75945590-9a965100-5e92-11ea-8a1b-2b83a160f574.png)
+
+- **Remark:**<br />
+The **'`real`'** vulnerablility its trigger when under **'`USER`'** privileges (For attacker to be able to elevate privs)
 
 - **[Further Reading](https://areyou1or0.blogspot.com/2019/06/rotten-potato-privilege-escalation-by.html)**<br />
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
