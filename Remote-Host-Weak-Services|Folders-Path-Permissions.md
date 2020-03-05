@@ -88,7 +88,7 @@ In the 1º screenshot we have executed the **'Client with Admin privileges'** = 
 
 ![rotten](https://user-images.githubusercontent.com/23490060/75945571-88b4ae00-5e92-11ea-8f1d-a3e099dfac21.png)
 
-In the 2º screenshot we have executed the **'Client without Admin Privileges'** = meterpeter reports that none vulnerable settings as found (Normal behavior for a **'`NON VULN`'** target system, the presence of any setting under USER privs reveal us that in fact we are in the presence of one vulnarable system)
+In the 2º screenshot we have executed the **'Client without Admin Privileges'** = meterpeter reports that none vulnerable settings as found (Normal behavior for a **'`NON VULN`'** target system. The presence of any settings under **'USER'** privs reveal us that in fact we are in the presence of one vulnerable system)
 ![rotten2](https://user-images.githubusercontent.com/23490060/75945590-9a965100-5e92-11ea-8a1b-2b83a160f574.png)
 
 - **Remark:**<br />
