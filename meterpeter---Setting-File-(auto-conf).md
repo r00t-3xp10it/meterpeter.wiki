@@ -28,12 +28,12 @@ This Module allows attackers to **'`bypass meterpeter User inputs`'** functions 
 <br />
 
 **Step-By-Step**<br />
-```
-1º - Edit SettingZZZ.txt Conf File using your fav text editor
-2º - Change the Values To Suite your needs
-3º - Save file (rename it from SettingsZZZ.txt to Settings.txt)
-4º - Run meterpeter Script (powershell -File meterpeter.ps1)
-```
+
+- 1º - Edit SettingZZZ.txt Conf File using your fav text editor<br />
+- 2º - Change the Values To Suite your needs<br />
+- 3º - Save file (rename it from SettingsZZZ.txt to Settings.txt)<br />
+- 4º - Run meterpeter Script (powershell -File meterpeter.ps1)<br />
+
 
 <br />
 
