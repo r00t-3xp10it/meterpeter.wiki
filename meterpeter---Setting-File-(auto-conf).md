@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to **'`bypass meterpeter User inputs`'** functions such as: **'Input LHOST'**, **'Input LPORT'**, **'Sellect Obfuscation Technic'** (Windows: **'python http.server port'**) and builds everything automated by reading the Local **'`Setting.txt`'** File.<br /><br />
+This Module allows attackers to **'`bypass meterpeter User inputs`'** functions such as: **'Input LHOST'**, **'Input LPORT'**, **'Sellect Obfuscation Technic'** (Windows: **'python http.server port'**) and builds everything automated by reading the Local **'`Settings.txt`'** File.<br /><br />
 
 **Remark**<br />
 - To Automate the **Creation|Deliver** of payloads, rename  **'`SettingsZZZ.txt`'** to **'`Settings.txt`'**.<br /><br />
