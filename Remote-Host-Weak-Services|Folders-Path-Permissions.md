@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Remote search for weak **'`Service|Folder`'** Path Permissions (Everyone OR Unquoted vulns). This type of vulnerability in windows file system allows attackers to hijack an original binary execution to be abble to **'elevate privileges'** or to simple run our binary everytime the **service its started** (persistence).  [url] [File System Permissions Weakness - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
+This Module allows attackers to Remote search for weak **'`Service|Folder`'** Path Permissions [Everyone:(F) OR Unquoted service path vulns]. And **'`Rotten Potato`'** vul settings scans. This type of vulnerability in windows file system allows attackers to hijack an original binary execution to be abble to **'elevate privileges'** or to simple run our binary everytime the **service its started** (persistence).  [url] [File System Permissions Weakness - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
 
 
 **Remark**<br />
