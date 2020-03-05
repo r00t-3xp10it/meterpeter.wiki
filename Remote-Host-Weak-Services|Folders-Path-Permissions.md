@@ -81,7 +81,6 @@ This Module will Search in **'`Services.msc`'** for any binary paths containing 
 
 3º - Sellect meterpeter **'`RottenP`'** Module<br />
 ![rotten](https://user-images.githubusercontent.com/23490060/75925039-e5e33c00-5e5f-11ea-96f3-0a0b752d2e68.png)
-**Remark: 'SeImpersonatePrivilege' its NOT a rotten vulnerable setting (it has been used for demo.)**<br />
 
 
 - **[Further Reading](https://areyou1or0.blogspot.com/2019/06/rotten-potato-privilege-escalation-by.html)**<br />
