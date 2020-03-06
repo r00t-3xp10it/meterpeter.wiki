@@ -92,7 +92,7 @@ In the 2º screenshot we have executed the **'Client without Admin Privileges'**
 ![rotten2](https://user-images.githubusercontent.com/23490060/75945590-9a965100-5e92-11ea-8a1b-2b83a160f574.png)
 
 - **Remark:**<br />
-The **'`real`'** vuln its trigger when under **'`USER`'** privileges (For attacker to be able to elevate privs)
+The **'`real`'** vuln its trigger when under **'`USER-Level`'** privs (For attacker to be able to elevate session)
 
 - **[Further Reading](https://areyou1or0.blogspot.com/2019/06/rotten-potato-privilege-escalation-by.html)**<br />
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
