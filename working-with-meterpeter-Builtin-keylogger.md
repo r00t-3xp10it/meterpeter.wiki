@@ -5,7 +5,7 @@ This Module allows attackers to **'`capture remote keystrokes`'** beeing online 
 or offline (disconnected from Client) because this keylogger will work on **'`ram`'** until reboot or if is **'`child proccess`'** (PSv2) its stoped (using meterpeter to stop keylogger). The keylogger will record<br />all keystrokes into remote-host **'`$env:tmp\KBlogger.txt`'** folder for later review ..<br /><br />
 
 **Remark**<br />
-- For keylogger perfect working its necessary to execute the Client in **'`$env:tmp`'** Remote-Host folder<br />
+- For keylogger perfect working its necessary to execute Client in **'`$env:tmp`'** Remote-Host folder<br />
 - IF the Client its executed with administrator privs, then **'`PS -v2`'** will be used to trigger exec.<br />
 - This keylogger will **'not'** send the LogFile to any **'online services'** because its for demos only<br /><br />
 
@@ -82,6 +82,7 @@ This Module will Restart **'ALL'** PowerShell Processes (and child) of Remote-Ho
 **Remark**<br />
 - This Module will **'not'** Delete from Remote-Host the follow files: **'`$env:tmp\keylooger.ps1`'**,**'`$env:tmp\KBlogger.txt`'**,**'`$env:tmp\KB4524147.vbs`'** keylogger related scripts .. so.. If we want to be paranoic (clean tracks) we need to manualy delete them..
 - The Client **'`$env:tmp working dir`'** its not an inocent choise, its to prevent things from becaming 'very persistence' because system cleaners tend to clean this locations.
+- Recent Windows Defender update flags **'stopkp'** attempt to stop powershell process as malicious code.
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
