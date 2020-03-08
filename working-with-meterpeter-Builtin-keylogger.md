@@ -82,7 +82,6 @@ This Module will Restart **'ALL'** PowerShell Processes (and child) of Remote-Ho
 **Remark**<br />
 - This Module will **'not'** Delete from Remote-Host the follow files: **'`$env:tmp\keylooger.ps1`'**,**'`$env:tmp\KBlogger.txt`'**,**'`$env:tmp\KB4524147.vbs`'** keylogger related scripts .. so.. If we want to be paranoic (clean tracks) we need to manualy delete them..
 - The Client **'`$env:tmp working dir`'** its not an inocent choise, its to prevent things from becaming 'very persistence' because system cleaners tend to clean this locations.
-- Recent Windows Defender update flags **'stopkp'** attempt to stop powershell process as malicious code.
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger#description)**<br />
 ---
