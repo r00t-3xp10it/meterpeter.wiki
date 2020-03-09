@@ -19,6 +19,13 @@ This Module allows attackers Remote Control Target WebCam to take a screenshot o
 ### List All Remote-Host Webcams (devices) Available
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
+![1](https://user-images.githubusercontent.com/23490060/76253234-38e33780-6242-11ea-930c-590c5bf86487.png)
+
+2º - Sellect meterpeter **'`CamSnap`'** Module
+![2](https://user-images.githubusercontent.com/23490060/76253325-64feb880-6242-11ea-8f64-bd1962e65f0a.png)
+
+3º - Sellect meterpeter **'`Device`'** Module
+![3](https://user-images.githubusercontent.com/23490060/76253458-a68f6380-6242-11ea-9136-89fcb706dc53.png)
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#description)**<br />
@@ -29,6 +36,20 @@ This Module allows attackers Remote Control Target WebCam to take a screenshot o
 ### Use Target WebCam to take a screenshot
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
+![1](https://user-images.githubusercontent.com/23490060/76253234-38e33780-6242-11ea-930c-590c5bf86487.png)
+
+2º - Sellect meterpeter **'`CamSnap`'** Module
+![2](https://user-images.githubusercontent.com/23490060/76253325-64feb880-6242-11ea-8f64-bd1962e65f0a.png)
+
+3º - Sellect meterpeter **'`Snap`'** Module<br />
+This Module will take target screenshot using default webcam and store it on **'`$env:tmp`'** remote directory.
+![4](https://user-images.githubusercontent.com/23490060/76253580-db031f80-6242-11ea-8e61-55abedc5b463.png)
+
+4º - Sellect meterpeter **'`Download`'** Module<br />
+Use meterpeter **'Download'** Module to download remote-host screenshot
+![5](https://user-images.githubusercontent.com/23490060/76253739-21f11500-6243-11ea-9a5d-cd42ecf64ac7.png)
+
+
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#description)**<br />
