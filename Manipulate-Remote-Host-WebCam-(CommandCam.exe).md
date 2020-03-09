@@ -3,7 +3,7 @@
 ### Description
 This Module allows attackers to Remote Control Target WebCam (Laptop|PC|Pads) to take a screenshot OR to list all webcam devices Available. This module will upload **[@tedburke/CommandCam.exe](https://github.com/tedburke/CommandCam)** binary to target **'`$env:tmp`'** folder, before silent execute it in background.<br />
 
-**'CommandCam'** is a simple and easy to use command line webcam image grabber for Windows. It captures a single image from a webcam and stores it in a bitmap file (bmp).<br /><br />
+**'CommandCam'** is a simple and easy to use command line webcam image grabber for Windows. It captures a single image from a webcam and stores it in a bitmap file (bmp). CommandCam uses Microsoft’s DirectShow API to access webcams, so it should work with most USB cameras.<br /><br />
 
 
 **Remark**<br />
