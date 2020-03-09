@@ -8,8 +8,9 @@ This Module allows attackers Remote Control Target WebCam to take a screenshot o
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - List All Remote-Host Webcams (devices) Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#retrieve-user-sellected-folder-permissions)
-- [meterpeter - Use Target WebCam to take a screenshot](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-weak-folder-permissions-recursive)
+- [meterpeter - List All Remote-Host Webcams (devices) Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#list-all-remote-host-webcams-devices-available)
+- [meterpeter - Use Target WebCam to take a screenshot](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#use-target-webcam-to-take-a-screenshot
+)
 
 ---
 
@@ -20,7 +21,7 @@ This Module allows attackers Remote Control Target WebCam to take a screenshot o
 1º - Sellect meterpeter **'`PostExploit`'** Module
 
 
-- **[Jump To Top]()**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#description)**<br />
 ---
 
 <br />
@@ -29,5 +30,6 @@ This Module allows attackers Remote Control Target WebCam to take a screenshot o
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
 
-- **[Jump To Top]()**<br />
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#description)**<br />
 ---
