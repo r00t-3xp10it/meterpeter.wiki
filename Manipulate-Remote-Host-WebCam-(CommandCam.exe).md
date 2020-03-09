@@ -5,6 +5,7 @@ This Module allows attackers Remote Control Target WebCam to take a screenshot o
 
 
 **Remark**<br />
+- Remote-Host WebCam will turn on the **'green'** ligth while taking screenshots<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
