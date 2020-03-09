@@ -43,7 +43,7 @@ This Module allows attackers Remote Control Target WebCam to take a screenshot o
 ![2](https://user-images.githubusercontent.com/23490060/76253325-64feb880-6242-11ea-8f64-bd1962e65f0a.png)
 
 3º - Sellect meterpeter **'`Snap`'** Module<br />
-This Module will take target screenshot using default webcam and store it on **'`$env:tmp`'** remote directory.
+This Module will take target screenshot using default webcam and store it on remote **'`$env:tmp`'** dir.
 ![4](https://user-images.githubusercontent.com/23490060/76253580-db031f80-6242-11ea-8e61-55abedc5b463.png)
 
 4º - Sellect meterpeter **'`Download`'** Module<br />
