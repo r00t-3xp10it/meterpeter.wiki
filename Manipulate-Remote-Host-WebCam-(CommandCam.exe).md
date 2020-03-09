@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers Remote Control Target WebCam to take a screenshot or to list all availables webcam devices<br />  [url] [File System Permissions Weakness - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
+This Module allows attackers Remote Control Target WebCam to take a screenshot or to list all availables webcam devices. [url] [File System Permissions Weakness - Mitre ATT&CK T1044](https://attack.mitre.org/techniques/T1044/)<br /><br />
 
 
 **Remark**<br />
