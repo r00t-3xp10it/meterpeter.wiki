@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Remote Control Target WebCam to take a screenshot or to list all availables webcam devices. [url] [tedburke/CommandCam](https://github.com/tedburke/CommandCam)<br /><br />
+This Module allows attackers to Remote Control Target WebCam (Laptop|PC|Pads) to take a screenshot OR to list all webcam devices Available. This module will upload **[@tedburke/CommandCam](https://github.com/tedburke/CommandCam)** binary.exe to target **'`$env:tmp`'** before silent execute it in background.<br /><br />
 
 
 **Remark**<br />
