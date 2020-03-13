@@ -36,5 +36,8 @@ Using this module we can 'review' Remote Client Shell Current Running Privileges
 5º - Sellect meterpeter **'`Escalate`'** Module
 ![5](https://user-images.githubusercontent.com/23490060/76659162-91ca0d00-656d-11ea-8da0-5736f44bc883.png)
 
+6º - Sellect meterpeter **'`Escal`'** Module<br />
+This Module Uploads **'`meterpeter\mimiRatz\trigger.bat`'** to Target **'$env:tmp'** Folder and Hijacks WSReset.exe HKCR Registry Hive Key (DelegateExecute) to Execute our Client with **'NT AUTHORITY/SYSTEM'** Privileges.
+
 
 
