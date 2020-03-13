@@ -7,7 +7,7 @@ This Module allows attackers to Elevate **'Client'** Privileges from **'User-Lan
 
 
 **Remark**<br />
-- Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir`'**<br />
+- Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\system32`'**<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
