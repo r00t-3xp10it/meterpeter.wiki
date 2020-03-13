@@ -43,6 +43,7 @@ This Module Uploads **'`meterpeter\mimiRatz\trigger.bat`'** to Target **'$env:tm
 7º - Exit|Restart **'meterpeter'** (use the same IP|port|Obfuscation) to recive connection.
 ![7](https://user-images.githubusercontent.com/23490060/76660372-ad82e280-6570-11ea-829f-6927f4bb2ac1.png)
 ![10](https://user-images.githubusercontent.com/23490060/76660426-d1462880-6570-11ea-9a46-f82d5309edaa.png)
+![11](https://user-images.githubusercontent.com/23490060/76660470-eae77000-6570-11ea-9ae2-a83d4e62477d.png)
 
 8º - Exit|Restart **'meterpeter'** (use the same IP|port|Obfuscation) to recive connection.
 
