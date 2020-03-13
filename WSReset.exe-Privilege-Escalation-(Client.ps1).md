@@ -19,8 +19,8 @@ This Module allows attackers to Elevate **'Client'** Privileges from **'User-Lan
 
 ### Elevate Client Privileges
 
-1º - Edit **'`meterpeter\mimiRatz\trigger.bat`'** to set the **'Delay'** Time (Optional).
-![delay](https://user-images.githubusercontent.com/23490060/76658357-de144d80-656b-11ea-8c33-04c9e48f098a.png)
+1º - Edit **'`meterpeter\mimiRatz\trigger.vbs`'** to set the **'Delay'** Time (Optional).
+![ee](https://user-images.githubusercontent.com/23490060/76664836-8c74be80-657d-11ea-8deb-b33ca810a485.png)
 
 2º - Sellect meterpeter **'`AdvInfo`'** Module
 ![2](https://user-images.githubusercontent.com/23490060/76658650-7f030880-656c-11ea-9019-18882b643a81.png)
