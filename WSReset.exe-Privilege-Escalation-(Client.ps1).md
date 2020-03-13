@@ -10,7 +10,7 @@ This Module allows attackers to Elevate **'Client'** Privileges from **'User-Lan
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Elevate Client Privileges](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#list-all-remote-host-webcams-devices-available)
+- [meterpeter - Elevate Client Privileges](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#elevate-client-privileges)
 - [meterpeter - Delete Old Priv Escal Configurations](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#use-target-webcam-to-take-a-screenshot
 )
 
