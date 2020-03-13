@@ -52,6 +52,6 @@ Attacker needs to Abort meterpeter execution (CTRL+C) and start meterpeter again
 Using this Module we can 'review' if we current Are running as NT AUTHORITY/SYSTEM.
 ![11](https://user-images.githubusercontent.com/23490060/76660470-eae77000-6570-11ea-9ae2-a83d4e62477d.png)
 - **Remark:**<br />
-  - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir`'**<br />
+  - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\System32`'**<br />
 
 
