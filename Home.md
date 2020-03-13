@@ -56,7 +56,7 @@ Welcome to the meterpeter wiki!
                 "backgroundImage" : "%USERPROFILE%\\Desktop\\meterpeter\\mimiRatz\\sphere.gif",  // <-- Terminal animated background gif Path
                 "commandline": "powershell.exe -ExecutionPolicy Bypass -NoLogo -NoExit -File \"%USERPROFILE%\\Desktop\\meterpeter\\meterpeter.ps1\"",    // <-- meterpeter.ps1 script Path
                 "startingDirectory" : "%USERPROFILE%\\Desktop\\meterpeter",               // <-- meterpeter folder Path
-                "icon" : "%USERPROFILE%\\Desktop\\meterpeter\\mimiRatz\\icons\\Alien-icon.png",  // <-- Terminal tab icon Path
+                "icon" : "%USERPROFILE%\\Desktop\\meterpeter\\mimiRatz\\Alien-icon.png",  // <-- Terminal tab icon Path
                 "hidden": false
             }
 
