@@ -38,6 +38,9 @@ Using this module we can 'review' Remote Client Shell Current Running Privileges
 
 6º - Sellect meterpeter **'`Escal`'** Module<br />
 This Module Uploads **'`meterpeter\mimiRatz\trigger.bat`'** to Target **'$env:tmp'** and Hijacks WSReset.exe HKCU Registry Key **[DelegateExecute](https://user-images.githubusercontent.com/23490060/76660015-dbb3f280-656f-11ea-9718-ac8847997c22.png)** to Exec our Client as **'NT AUTHORITY/SYSTEM'**.
+![6](https://user-images.githubusercontent.com/23490060/76660136-203f8e00-6570-11ea-9a4d-3614c70e3a8b.png)
+
+7º - Sellect meterpeter **'`Escal`'** Module<br />
 
 
 
