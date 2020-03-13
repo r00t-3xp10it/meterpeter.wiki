@@ -20,5 +20,21 @@ This Module allows attackers to Elevate **'Client'** Privileges from **'User-Lan
 
 ### Elevate Client Privileges
 
-1º - Sellect meterpeter **'`PostExploit`'** Module
-![1](https://user-images.githubusercontent.com/23490060/76253234-38e33780-6242-11ea-930c-590c5bf86487.png)
+1º - Edit **'`meterpeter\mimiRatz\trigger.bat`'** to set the **'Delay'** Time (Optional).
+![delay](https://user-images.githubusercontent.com/23490060/76658357-de144d80-656b-11ea-8c33-04c9e48f098a.png)
+
+2º - Sellect meterpeter **'`AdvInfo`'** Module
+![2](https://user-images.githubusercontent.com/23490060/76658650-7f030880-656c-11ea-9019-18882b643a81.png)
+
+3º - Sellect meterpeter **'`ListAdm`'** Module<br />
+Using this module we can 'review' Remote Client Shell Current Running Privileges.
+![3](https://user-images.githubusercontent.com/23490060/76658792-c2f60d80-656c-11ea-948a-851fd50d693d.png)
+
+4º - Sellect meterpeter **'`PostExploit`'** Module
+![4](https://user-images.githubusercontent.com/23490060/76659023-50d1f880-656d-11ea-8139-59577c6b8588.png)
+
+5º - Sellect meterpeter **'`Escalate`'** Module
+![5](https://user-images.githubusercontent.com/23490060/76659162-91ca0d00-656d-11ea-8da0-5736f44bc883.png)
+
+
+
