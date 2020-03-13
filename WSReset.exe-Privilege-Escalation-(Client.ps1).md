@@ -54,5 +54,5 @@ Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/
   - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\System32`'**<br />
 
 
-- **[Jump To Top]()**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
 ---
