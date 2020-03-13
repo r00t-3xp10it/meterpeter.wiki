@@ -68,7 +68,7 @@ Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/
 ![5](https://user-images.githubusercontent.com/23490060/76659162-91ca0d00-656d-11ea-8da0-5736f44bc883.png)
 
 3º - Sellect meterpeter **'`Delete`'** Module<br />
-This Module allow attacker to Delete Old privilege escalation configurations|files left behind.
+This Module allow attacker to Delete Old privilege escalation **'`configurations|files`'** left behind.
 ![12](https://user-images.githubusercontent.com/23490060/76665315-3274f880-657f-11ea-8ba9-d8de7cfa9765.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
