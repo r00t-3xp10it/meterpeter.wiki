@@ -5,7 +5,8 @@ This Wiki explains How To take a Desktop screenshot from **'`Remote-Host`'** to 
 
 **Remark**<br />
 - The Module Used in this article does not require the Client to be executed with Admin Privileges.<br />
-- meterpeter (Server) **'`working directory`'** its located wherever attacker have decided to execute it.<br /><br />
+- meterpeter (Server) **'`working directory`'** its located wherever attacker have decided to execute it.<br />
+- By Default The Downloaded screenshot will be saved in Server (meterpeter.ps1) working directory (pwd).<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Taking remote desktop screenshots](https://github.com/r00t-3xp10it/meterpeter/wiki/Taking-remote-desktop-screenshots#taking-remote-desktop-screenshots)<br />
