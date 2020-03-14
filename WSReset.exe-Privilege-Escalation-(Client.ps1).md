@@ -20,37 +20,39 @@ This exploits a flaw in the **'WSReset.exe'** file associated with the Windows S
 
 ### Elevate Client Privileges
 
-1º - Edit **'`meterpeter\mimiRatz\trigger.vbs`'** to set the **'Delay'** Time (Optional).
-![ee](https://user-images.githubusercontent.com/23490060/76664836-8c74be80-657d-11ea-8deb-b33ca810a485.png)
+1º - Send Client to target user (execute as User-Level - non-admin)
+![1](https://user-images.githubusercontent.com/23490060/76691759-6ebf5c00-6646-11ea-9756-c8e36943db17.png)
 
 2º - Sellect meterpeter **'`AdvInfo`'** Module
-![2](https://user-images.githubusercontent.com/23490060/76658650-7f030880-656c-11ea-9019-18882b643a81.png)
+![2](https://user-images.githubusercontent.com/23490060/76691807-d1185c80-6646-11ea-9ec2-d1d65064db52.png)
 
 3º - Sellect meterpeter **'`ListAdm`'** Module<br />
-Using this module we can 'review' Remote Client Shell Current Running Privileges.
-![3](https://user-images.githubusercontent.com/23490060/76658792-c2f60d80-656c-11ea-948a-851fd50d693d.png)
+Using this module we can 'review' Remote Client Shell Running Privileges.
+![3](https://user-images.githubusercontent.com/23490060/76691810-e1c8d280-6646-11ea-9ac5-c66396e748af.png)
 
 4º - Sellect meterpeter **'`PostExploit`'** Module
-![4](https://user-images.githubusercontent.com/23490060/76659023-50d1f880-656d-11ea-8139-59577c6b8588.png)
+![4](https://user-images.githubusercontent.com/23490060/76691822-02912800-6647-11ea-9f2e-ac554ecbe740.png)
 
 5º - Sellect meterpeter **'`Escalate`'** Module
-![5](https://user-images.githubusercontent.com/23490060/76659162-91ca0d00-656d-11ea-8da0-5736f44bc883.png)
+![5](https://user-images.githubusercontent.com/23490060/76691830-1dfc3300-6647-11ea-8d1b-a54f07c3a225.png)
 
-6º - Sellect meterpeter **'`Escal`'** Module<br />
+6º - Sellect meterpeter **'`getsystem`'** Module<br />
 This Module Uploads **'`meterpeter\mimiRatz\trigger.vbs`'** to Target **'$env:tmp'** and Hijacks WSReset.exe HKCU Registry Key **[DelegateExecute](https://user-images.githubusercontent.com/23490060/76660015-dbb3f280-656f-11ea-9718-ac8847997c22.png)** to Exec our Client as **'NT AUTHORITY/SYSTEM'**.
-![6](https://user-images.githubusercontent.com/23490060/76660136-203f8e00-6570-11ea-9a4d-3614c70e3a8b.png)
+![6](https://user-images.githubusercontent.com/23490060/76691841-2f453f80-6647-11ea-8641-b92fba940a1f.png)
+
+<br />
 
 7º - Exit|Restart **'meterpeter'** (use the same IP|port|Obfuscation) to recive the connection.<br />
 Attacker needs to Exit meterpeter Console Prompt and Restart meterpeter again before the 2 minutes end time (thats the time attacker have to start a new handler to recive the elevated session back).
-![7](https://user-images.githubusercontent.com/23490060/76660372-ad82e280-6570-11ea-829f-6927f4bb2ac1.png)
+![7](https://user-images.githubusercontent.com/23490060/76691852-5bf95700-6647-11ea-9f75-7f6ba34f8218.png)
 **After 2 minutes of waiting..**
-![10](https://user-images.githubusercontent.com/23490060/76660426-d1462880-6570-11ea-9a46-f82d5309edaa.png)
+![1](https://user-images.githubusercontent.com/23490060/76691759-6ebf5c00-6646-11ea-9756-c8e36943db17.png)
 
 <br />
 
 8º - Sellect meterpeter **'`AdvInfo`'** -> **'`ListAdm`'** Module<br />
 Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/SYSTEM`'**.
-![11](https://user-images.githubusercontent.com/23490060/76660470-eae77000-6570-11ea-9ae2-a83d4e62477d.png)
+![8](https://user-images.githubusercontent.com/23490060/76691876-8ea34f80-6647-11ea-8669-4b8f75acbc21.png)
 - **Remark:**<br />
   - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\System32`'**<br />
   - Its Recomended to change Client working dir to **'`$env:tmp`'** for Server correct exec After escal<br />
