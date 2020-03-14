@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to Elevate **'Client'** Privileges from **'User-Land'** to **'NT SYSTEM'**.<br />
+This Module allows attackers to Elevate **'Client'** Privs from **'User-Land'** to **'NT AUTHORITY/SYSTEM'**.<br />
 This exploits a flaw in the **'WSReset.exe'** file associated with the Windows Store. This binary has **'`autoelevate`'** privs, and it will run a binary file contained in a **'`low-privilege`'** registry location. By placing a link to the binary in the registry location, WSReset.exe will launch the binary|script as a privileged user (**'`NT AUTHORITY/SYSTEM`'**).  **[url] [Fileless UAC Bypass in Windows Store Binary](https://www.activecyber.us/activelabs/windows-uac-bypass)**<br /><br />
 
 
