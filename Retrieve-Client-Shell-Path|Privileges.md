@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to retrieve Client **'running privileges'**, **'working directory'**<br />and if **'Powershell -version 2 downgrade attack'** its available in remote target machine.. This Module its super usseful because sometimes attacker dosent know if target have executed the dropper with Administrator privileges or if we are running in User-Land<br /><br />
+This Module allows attackers to retrieve Client **'running privileges'**, **'working directory'**<br />and if **'Powershell -version 2 downgrade attack'** its available in remote target machine.. This Module its super usseful because sometimes attacker dosent know if target have executed the dropper with Administrator privileges or if we are running in User-Land, It also shows current Client Working Directory<br /><br />
 
 
 **Remark**<br />
