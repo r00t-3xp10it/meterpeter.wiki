@@ -79,3 +79,6 @@ This Module allow attacker to Delete Old privilege escalation **'`configurations
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
 ---
 
+#### TODO-List
+- [ ] read delay time of trigger.vbs to correct display it on meterpeter prompt (GetSystem)
+- [ ] delete trigger.vbs (Delete)
