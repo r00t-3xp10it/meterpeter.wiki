@@ -23,7 +23,7 @@ This Module allows attackers to **'`bypass meterpeter User inputs`'** functions 
 |HTTPSERVER|8087|Python http.server Number Port|Only Available in windows Distros|
 |IP|192.168.1.72|Local Ip Address to use in Handler\|Client Reverse Shell|Only LAN accepted|
 |PORT|666|Local Port Number to use in Handler\|Client Reverse Shell|Any range accepted|
-|OBFUS|2 (BXOR)|Obfuscation Sellection to use in Client (1=ANCII \| 2=BXOR)|1 or 2 options available|
+|OBFUS|2 (BXOR)|Obfuscation Sellection to use in Client (1=ASCII \| 2=BXOR)|1 or 2 options available|
 
 <br />
 
