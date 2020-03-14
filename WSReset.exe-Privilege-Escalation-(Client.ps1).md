@@ -75,7 +75,7 @@ This Module allow attacker to Delete Old privilege escalation **'`configurations
 
 - **Remark:**<br />
   - Deleting old priv escal confs, will **'not'** downgrade our session (Client still runs as Admin)<br />
-  - Running this one **'`2º time`'** will reveal us if the registry keys have been correct deleted.<br />
+  - Running **Del** the **'`2º time`'** will reveal us if the registry keys have been correct deleted.<br />
 ![9](https://user-images.githubusercontent.com/23490060/76691946-1ee19480-6648-11ea-91d9-a3f762d47c16.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
