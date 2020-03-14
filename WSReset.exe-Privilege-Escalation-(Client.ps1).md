@@ -39,6 +39,7 @@ Using this module we can 'review' Remote Client Shell Running Privileges.
 6º - Sellect meterpeter **'`getsystem`'** Module<br />
 This Module Uploads **'`meterpeter\mimiRatz\trigger.vbs`'** to Target **'$env:tmp'** and Hijacks WSReset.exe HKCU Registry Key **[DelegateExecute](https://user-images.githubusercontent.com/23490060/76660015-dbb3f280-656f-11ea-9718-ac8847997c22.png)** to Exec our Client as **'NT AUTHORITY/SYSTEM'**.
 ![6](https://user-images.githubusercontent.com/23490060/76691841-2f453f80-6647-11ea-8641-b92fba940a1f.png)
+- This Module will ask attacker to input the **'`Delay Time`'** (seconds) to execute the vulnerable binary.<br />
 
 <br />
 
