@@ -52,7 +52,7 @@ Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/
 ![11](https://user-images.githubusercontent.com/23490060/76660470-eae77000-6570-11ea-9ae2-a83d4e62477d.png)
 - **Remark:**<br />
   - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\System32`'**<br />
-  - Its Recomended to change Client working directory to **'`$env:tmp`'** for correct meterpeter modules exec<br />
+  - Its Recomended to change Client working dir to **'`$env:tmp`'** after for correct modules exec<br />
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
