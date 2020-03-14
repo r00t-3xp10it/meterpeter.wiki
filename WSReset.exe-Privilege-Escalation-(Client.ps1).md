@@ -73,6 +73,9 @@ Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/
 This Module allow attacker to Delete Old privilege escalation **'`configurations|files`'** left behind.
 ![12](https://user-images.githubusercontent.com/23490060/76665315-3274f880-657f-11ea-8ba9-d8de7cfa9765.png)
 
+- **Remark:**<br />
+  - Deleting old priv escal configurations, will **'not'** downgrade our session (Client still runs as Admin)
+
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
 ---
 
