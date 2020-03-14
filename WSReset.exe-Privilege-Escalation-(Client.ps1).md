@@ -1,7 +1,8 @@
 <br />
 
 ### Description
-This Module allows attackers to Elevate **'Client'** Privileges from **'User-Land'** to **'SYSTEM'**.<br />**[url] [UAC Bypass in Windows 10 Store Binary](https://0x1.gitlab.io/exploit/UAC-Bypass-in-Windows-10-Store-Binary/)**<br /><br />
+This Module allows attackers to Elevate **'Client'** Privileges from **'User-Land'** to **'NT SYSTEM'**.<br />
+This exploits a flaw in the WSReset.exe file associated with the WindowsStore. This binary has **'`autoelevate`'** privs, and it will run a binary file contained in a **'`low-privilege´'** registry location. By placing a link to the binary in the registry location, WSReset.exe will launch the binary as a privileged user. **[url] [UAC Bypass in Windows 10 Store Binary](https://0x1.gitlab.io/exploit/UAC-Bypass-in-Windows-10-Store-Binary/)**<br /><br />
 
 
 **Remark**<br />
