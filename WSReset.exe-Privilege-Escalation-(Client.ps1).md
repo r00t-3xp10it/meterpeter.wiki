@@ -48,8 +48,6 @@ Attacker needs to Exit meterpeter Console Prompt and Restart meterpeter again be
 **After 2 minutes of waiting..**
 ![1](https://user-images.githubusercontent.com/23490060/76691759-6ebf5c00-6646-11ea-9756-c8e36943db17.png)
 
-<br />
-
 8º - Sellect meterpeter **'`AdvInfo`'** -> **'`ListAdm`'** Module<br />
 Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/SYSTEM`'**.
 ![8](https://user-images.githubusercontent.com/23490060/76691876-8ea34f80-6647-11ea-8669-4b8f75acbc21.png)
@@ -66,10 +64,10 @@ Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/
 ### Delete Old Priv Escal Configurations
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
-![4](https://user-images.githubusercontent.com/23490060/76659023-50d1f880-656d-11ea-8139-59577c6b8588.png)
+![4](https://user-images.githubusercontent.com/23490060/76691822-02912800-6647-11ea-9f2e-ac554ecbe740.png)
 
 2º - Sellect meterpeter **'`Escalate`'** Module
-![5](https://user-images.githubusercontent.com/23490060/76659162-91ca0d00-656d-11ea-8da0-5736f44bc883.png)
+![5](https://user-images.githubusercontent.com/23490060/76691830-1dfc3300-6647-11ea-8d1b-a54f07c3a225.png)
 
 3º - Sellect meterpeter **'`Delete`'** Module<br />
 This Module allow attacker to Delete Old privilege escalation **'`configurations|files`'** left behind.
@@ -78,6 +76,7 @@ This Module allow attacker to Delete Old privilege escalation **'`configurations
 - **Remark:**<br />
   - Deleting old priv escal confs, will **'not'** downgrade our session (Client still runs as Admin)<br />
   - Running this one **'`2º time`'** will reveal us if the registry keys have been correct deleted.<br />
+![9](https://user-images.githubusercontent.com/23490060/76691946-1ee19480-6648-11ea-91d9-a3f762d47c16.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
 ---
