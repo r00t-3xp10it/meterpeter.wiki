@@ -20,7 +20,7 @@ This exploits a flaw in the **'WSReset.exe'** file associated with the Windows S
 
 ### Elevate Client Privileges
 
-1º - Send Client to target user (execute as User-Level - non-admin)
+1º - Send Client to target user (execute the Client as User-Level - non-admin)
 ![1](https://user-images.githubusercontent.com/23490060/76691759-6ebf5c00-6646-11ea-9756-c8e36943db17.png)
 
 2º - Sellect meterpeter **'`AdvInfo`'** Module
