@@ -7,7 +7,8 @@ This Article will also Teachs Attackers how to Manipulate Remote-Host Tasks such
 **`Create tasks, Retrieve active tasks, Retrieve task verbose information, Delete remote task`**<br /><br />
 
 **Remark**<br />
-- All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
+- All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
+- Remote Tasks only execute if target its connected to the **'plug'** it does **'not'** run under baterie mode<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Create Remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl#schtasks---create-remote-task)
