@@ -113,4 +113,5 @@ The vuln its trigger when under **'`USER-Level`'** privileges (For attacker to b
 This Module allow us to List all service permitions contained in HKLM Hive ..
 ![o2](https://user-images.githubusercontent.com/23490060/76777191-bc031100-679f-11ea-8358-06dfb3dccd06.png)
 
+- [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
 ---
