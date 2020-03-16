@@ -97,3 +97,18 @@ The vuln its trigger when under **'`USER-Level`'** privileges (For attacker to b
 - **[Further Reading](https://areyou1or0.blogspot.com/2019/06/rotten-potato-privilege-escalation-by.html)**<br />
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
 ---
+
+<br />
+
+### Search in Services registry permissions
+
+1º - Sellect meterpeter **'`AdvInfo`'** Module
+![adv](https://user-images.githubusercontent.com/23490060/75925636-eb8d5180-5e60-11ea-9cba-1c2ab781cc35.png)
+
+2º - Sellect meterpeter **'`ListPriv`'** Module
+![fd](https://user-images.githubusercontent.com/23490060/75925434-994c3080-5e60-11ea-970d-fab0fbcb94d1.png)
+
+3º - Sellect meterpeter **'`RegPerm`'** Module
+![o2](https://user-images.githubusercontent.com/23490060/76777191-bc031100-679f-11ea-8358-06dfb3dccd06.png)
+
+---
