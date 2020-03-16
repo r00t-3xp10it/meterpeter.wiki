@@ -14,7 +14,7 @@ This Module allows attackers to Remote search for weak **'`Service|Folder`'** Pa
 - [meterpeter - Search for weak Folder Permissions recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-weak-folder-permissions-recursive)
 - [meterpeter - Search for Unquoted Service Folder Paths](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-unquoted-service-folder-paths)
 - [meterpeter - Search for Rotten Potato Vulnerability](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-rotten-potato-vulnerability)
-- [meterpeter - search in registry Services permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-in-registry-services-permissions)
+- [meterpeter - search in registry for Services permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-in-registry-for-services-permissions)
 
 ---
 
@@ -101,7 +101,7 @@ The vuln its trigger when under **'`USER-Level`'** privileges (For attacker to b
 
 <br />
 
-### Search in registry Services permissions
+### Search in registry for Services permissions
 
 1º - Sellect meterpeter **'`AdvInfo`'** Module
 ![adv](https://user-images.githubusercontent.com/23490060/75925636-eb8d5180-5e60-11ea-9cba-1c2ab781cc35.png)
