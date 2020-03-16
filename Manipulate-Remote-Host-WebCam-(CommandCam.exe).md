@@ -51,7 +51,7 @@ This Module will take target screenshot using default webcam and store it on rem
 ![4](https://user-images.githubusercontent.com/23490060/76253580-db031f80-6242-11ea-8e61-55abedc5b463.png)
 
 - **Remark:**<br />
-- **'`PS Downgrade attack`'** its used to exec **'`CommandCam.exe`'** If the Client was run as **'`Administrator`'**<br /><br />
+- Take a remote screenshot using target webcam updated to use PSV2 (**'`PS downgrade attack`'**) to evade AMSI string suspicious (amsistream), This setting its only available if target user have executed the Client with **'`Administrator`'** Privileges or if meterpeter **'`Privilege Escalation`'** Module its used to elevate session Privileges before running the CamSnap Module ..<br /><br />
 
 4º - Sellect meterpeter **'`Download`'** Module<br />
 Use meterpeter **'Download'** Module to download remote-host screenshot
