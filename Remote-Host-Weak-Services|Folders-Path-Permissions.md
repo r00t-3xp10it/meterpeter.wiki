@@ -109,7 +109,8 @@ The vuln its trigger when under **'`USER-Level`'** privileges (For attacker to b
 2º - Sellect meterpeter **'`ListPriv`'** Module
 ![fd](https://user-images.githubusercontent.com/23490060/75925434-994c3080-5e60-11ea-970d-fab0fbcb94d1.png)
 
-3º - Sellect meterpeter **'`RegPerm`'** Module
+3º - Sellect meterpeter **'`RegPerm`'** Module<br />
+This Module allow us to List all service permitions contained in HKLM Hive ..
 ![o2](https://user-images.githubusercontent.com/23490060/76777191-bc031100-679f-11ea-8358-06dfb3dccd06.png)
 
 ---
