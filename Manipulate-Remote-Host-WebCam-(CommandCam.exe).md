@@ -9,7 +9,7 @@ This Module allows attackers to Remote Control Target WebCam (Laptop|PC|Pads) to
 **Remark**<br />
 - Remote-Host WebCam will turn **'on'** the **'green'** ligth while taking screenshots<br />
 - CommandCam.exe binary (Manipulate WebCam) will be **'`auto-deleted`'** after each action<br />
-- **'`PS Downgrade attack`'** its used to exec CommandCam.exe If the Client was exec as Administrator<br />
+- **'`PS Downgrade attack`'** its used to exec CommandCam.exe If the Client its exec as Administrator<br />
 - ALL the Modules in this article does **'not'** require the Client to be executed with **'Admin Privs'**<br /><br />
 
 **Article Quick Jump List**<br />
@@ -51,7 +51,7 @@ This Module will take target screenshot using default webcam and store it on rem
 ![4](https://user-images.githubusercontent.com/23490060/76253580-db031f80-6242-11ea-8e61-55abedc5b463.png)
 
 - **Remark:**<br />
-- **'`PS Downgrade attack`'** (PSv2) its used to execute **'`CommandCam.exe`'** If the Client was run as **'`Administrator`'**<br /><br />
+- **'`PS Downgrade attack`'** (PSv2) its used to execute **'`CommandCam.exe`'** If the Client its exec as **'`Administrator`'**<br /><br />
 
 4º - Sellect meterpeter **'`Download`'** Module<br />
 Use meterpeter **'Download'** Module to download remote-host screenshot
