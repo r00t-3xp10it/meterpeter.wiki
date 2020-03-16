@@ -101,7 +101,7 @@ The vuln its trigger when under **'`USER-Level`'** privileges (For attacker to b
 
 <br />
 
-### Search in Services registry permissions
+### Search in registry Services permissions
 
 1º - Sellect meterpeter **'`AdvInfo`'** Module
 ![adv](https://user-images.githubusercontent.com/23490060/75925636-eb8d5180-5e60-11ea-9cba-1c2ab781cc35.png)
