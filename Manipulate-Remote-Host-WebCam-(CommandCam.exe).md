@@ -50,6 +50,9 @@ This Module allows attackers to Remote Control Target WebCam (Laptop|PC|Pads) to
 This Module will take target screenshot using default webcam and store it on remote **'`$env:tmp`'** dir.
 ![4](https://user-images.githubusercontent.com/23490060/76253580-db031f80-6242-11ea-8e61-55abedc5b463.png)
 
+- **Remark:**<br />
+  - **'`PS Downgrade attack`'** its used to exec CommandCam.exe If the Client was exec as **'Administrator'**
+
 4º - Sellect meterpeter **'`Download`'** Module<br />
 Use meterpeter **'Download'** Module to download remote-host screenshot
 ![5](https://user-images.githubusercontent.com/23490060/76253739-21f11500-6243-11ea-9a5d-cd42ecf64ac7.png)
