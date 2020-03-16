@@ -9,6 +9,7 @@ This Module allows attackers to Remote Control Target WebCam (Laptop|PC|Pads) to
 **Remark**<br />
 - Remote-Host WebCam will turn **'on'** the **'green'** ligth while taking screenshots<br />
 - CommandCam.exe binary (Manipulate WebCam) will be auto-deleted after each action<br />
+- **'`PS Downgrade attack`'** its used to exec CommandCam.exe If the Client was exec as Administrator<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
