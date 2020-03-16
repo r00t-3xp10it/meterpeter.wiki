@@ -14,6 +14,7 @@ This Module allows attackers to Remote search for weak **'`Service|Folder`'** Pa
 - [meterpeter - Search for weak Folder Permissions recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-weak-folder-permissions-recursive)
 - [meterpeter - Search for Unquoted Service Folder Paths](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-unquoted-service-folder-paths)
 - [meterpeter - Search for Rotten Potato Vulnerability](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-for-rotten-potato-vulnerability)
+- [meterpeter - search in services registry permissions](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#search-in-services-registry-permissions)
 
 ---
 
