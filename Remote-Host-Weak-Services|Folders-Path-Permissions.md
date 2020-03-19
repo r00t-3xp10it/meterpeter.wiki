@@ -7,7 +7,7 @@ This Module allows attackers to Remote search for weak **'`Service|Folder`'** Pa
 **Remark**<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
 - Some Modules uses **'[icacls.exe](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/icacls)'** windows native binary to retrieve **'`Folder|Files`'** permissions<br />
-- This Module Helps attacker to Identify **'`Privilege Escalation or UAC bypasses`'** vulnerability's<br />
+- This Module Helps attackers to Identify **'`Privilege Escalation or UAC bypasses`'** vulnerability's<br />
 - None of the Modules described in this article will **'`exploit`'** any vulnerability found (only report).<br /><br />
 
 **Article Quick Jump List**<br />
