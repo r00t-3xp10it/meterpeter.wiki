@@ -107,11 +107,18 @@ The vuln its trigger when under **'`USER-Level`'** privileges (For attacker to b
 ![adv](https://user-images.githubusercontent.com/23490060/75925636-eb8d5180-5e60-11ea-9cba-1c2ab781cc35.png)
 
 2º - Sellect meterpeter **'`ListPriv`'** Module
-![fd](https://user-images.githubusercontent.com/23490060/75925434-994c3080-5e60-11ea-970d-fab0fbcb94d1.png)
+![listpriv](https://user-images.githubusercontent.com/23490060/77021587-0c849500-697f-11ea-9eb4-2cd5593f14cb.png)
 
 3º - Sellect meterpeter **'`RegACL`'** Module<br />
-This Module allow us to List all service permitions contained in HKLM Hive ..
-![o2](https://user-images.githubusercontent.com/23490060/76777191-bc031100-679f-11ea-8358-06dfb3dccd06.png)
+This Module will ask attacker to input the User/Group (**'Owner of the process'**) and List all HKLM Registry service permitions that contains the flag **'`FullControl`'** ON if found any ..
+![2](https://user-images.githubusercontent.com/23490060/77021638-2e7e1780-697f-11ea-9d20-74801ddadf13.png)
+
+**Example searching in NT AUTHORITY/SYSTEM User/Group**<br />
+![3](https://user-images.githubusercontent.com/23490060/77021895-fa572680-697f-11ea-8b29-543b30421908.png)
+
+**Example searching in NT BUILTIN/Users User/Group**<br />
+![4](https://user-images.githubusercontent.com/23490060/77022182-d8aa6f00-6980-11ea-806f-c35ee5f56582.png)
+
 
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
 ---
