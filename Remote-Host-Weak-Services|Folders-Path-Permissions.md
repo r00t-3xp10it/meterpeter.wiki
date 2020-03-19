@@ -123,3 +123,7 @@ Example searching in **'`BUILTIN\Users`'** User\Group<br />
 
 - [Jump To the Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions#description)
 ---
+
+- [ ] TODO:
+  - **rOTTEN pOTATO**: ask User if he wants to downgrade session { SYSTEM -> USERLAND } to scan for vuln ????
+![2](https://user-images.githubusercontent.com/23490060/77033121-47e28c00-699e-11ea-9a0b-e6ebbd852c82.png)
