@@ -6,6 +6,7 @@ This exploits a flaw in the **'WSReset.exe'** file associated with the Windows S
 
 
 **Remark**<br />
+- WSReset.exe native binary its only available in Windows 8|8.1|10 versions.<br />
 - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\system32`'**<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
