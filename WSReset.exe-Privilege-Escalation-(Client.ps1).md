@@ -48,7 +48,7 @@ Attacker needs to Exit meterpeter Console Prompt and Restart meterpeter again be
 ```
 :meterpeter> exit
 PS C:\Users\pedro> powershell -File meterpeter.ps1
-(use the same IP|port|Obfuscation) for stored Client to be abble to connect back again (elevated).
+(Use the same IP|Port|Obfuscation) for stored Client to be abble to connect back again.
 ```
 ![7](https://user-images.githubusercontent.com/23490060/76691852-5bf95700-6647-11ea-9f75-7f6ba34f8218.png)
 **After 2 minutes of waiting..**
