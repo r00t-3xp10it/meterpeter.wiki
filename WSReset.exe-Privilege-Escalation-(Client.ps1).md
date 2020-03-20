@@ -40,14 +40,14 @@ Using this module we can 'review' Remote Client Shell Running Privileges.
 This Module Uploads **'`meterpeter\mimiRatz\trigger.vbs`'** to Target **'$env:tmp'** and Hijacks WSReset.exe HKCU Registry Key **[DelegateExecute](https://user-images.githubusercontent.com/23490060/76660015-dbb3f280-656f-11ea-9718-ac8847997c22.png)** to Exec our Client as **'`NT AUTHORITY/SYSTEM`'**.<br />
 **This Module will ask attacker to input the **'`Delay Time`'** (in seconds) to exec the vulnerable binary**.<br />
 ![6](https://user-images.githubusercontent.com/23490060/76691841-2f453f80-6647-11ea-8641-b92fba940a1f.png)
-```
-:meterpeter> exit
-```
 
 <br />
 
 7º - Exit|Restart **'meterpeter'** (use the same IP|port|Obfuscation) to recive the connection back.<br />
-Attacker needs to Exit meterpeter Console Prompt and Restart meterpeter again before the 2 minutes end time (thats the time attacker have to start a new handler to recive the elevated session back).
+Attacker needs to Exit meterpeter Console Prompt and Restart meterpeter again before the 2 minutes end time (thats the time attacker have to start a new handler to recive the elevated session back).<br />
+```
+:meterpeter> exit
+```
 ![7](https://user-images.githubusercontent.com/23490060/76691852-5bf95700-6647-11ea-9f75-7f6ba34f8218.png)
 **After 2 minutes of waiting..**
 ![1](https://user-images.githubusercontent.com/23490060/76691759-6ebf5c00-6646-11ea-9756-c8e36943db17.png)
