@@ -48,7 +48,7 @@ This Module Uploads **'`meterpeter\mimiRatz\trigger.vbs`'** to Target **'$env:tm
 Attacker needs to Exit meterpeter Console Prompt and Restart meterpeter again before the 2 minutes end time (thats the time attacker have to start a new handler to recive the elevated session back).<br />
 ```
 :meterpeter> exit
-PS C:\Users\pedro> powershell -File meterpeter.ps1
+PS C:\Users\pedro\Desktop\meterpeter> powershell -File meterpeter.ps1
 (Use the same IP|Port|Obfuscation) for stored Client to be abble to connect back again.
 ```
 ![7](https://user-images.githubusercontent.com/23490060/76691852-5bf95700-6647-11ea-9f75-7f6ba34f8218.png)
