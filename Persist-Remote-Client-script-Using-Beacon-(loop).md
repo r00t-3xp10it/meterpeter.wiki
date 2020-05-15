@@ -1,12 +1,12 @@
 <br />
 
 ### Description
-This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes the Client with **'xx'** minutes of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minutes Until the Task its manually Stoped|Deleted (wscript.exe) ..<br />[url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
+This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes the Client with **'xx'** minutes of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minutes Until the Task its manually Stoped (wscript.exe proccess) ..<br />[url] [Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
 
 **Remark**<br />
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
-- **`C:\Windows\System32\wscript.exe`** (vbs script) its the process used to trigger Client execution<br />
-- **REMARK:** persistence by is own does **not** give us **`SYSTEM`** access. (use meterpeter getsystem) <br /><br />
+- **`C:\Windows\System32\wscript.exe`** (vbs) its the process used to trigger the Client (loop) execution.<br />
+- **REMARK:** persistence by is own does **not** give us **`SYSTEM`** access. (use [meterpeter getsystem](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))) <br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Persist Client using beacon technic](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#persist-client-using-beacon-technic)
