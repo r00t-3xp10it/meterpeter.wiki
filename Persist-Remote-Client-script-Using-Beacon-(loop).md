@@ -26,7 +26,7 @@ This Module allows attackers to Persiste (**'run on every StartUp'**) the meterp
 In this Module attacker needs to Input the Interval in Seconds for the Client to Beacon Home (meterpeter Server). This Module will Create a Task that remote executes the Client in an Interval of **'xx'** Seconds defined by attacker after every 'target' startup.
 ![fr](https://user-images.githubusercontent.com/23490060/82079413-bc098980-96da-11ea-8ef0-2c5b73218730.png)
 
-4º - To recibe the connection back we need to **`exit`** meterpeter prompt and **`start it again`** using the same configurations (ip address|port number|obfuscation type) after target machine been restarted ...
+4º - To recibe the connection back we need to **`exit`** meterpeter prompt and **`start it again`** using the same configurations (ip addr|port number|obfuscation type) after target machine been restarted ...
 ![4](https://user-images.githubusercontent.com/23490060/82080283-2c64da80-96dc-11ea-8f1a-d97d63e463e9.png)
 
 After 1 minute of waiting (60000 seconds) we will recibe the connection back ..
