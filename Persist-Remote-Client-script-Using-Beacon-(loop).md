@@ -1,10 +1,11 @@
 <br />
 
 ### Description
-This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes the Client with **'xx'** minutes of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minutes Until the Task its manually Stoped|Deleted .. [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
+This Module allows attackers to Persiste (**'run on every StartUp'**) the meterpeter Client on remote machine by setting a Task that executes the Client with **'xx'** minutes of interval, Making the Client Beacons Home from **'xx'** to **'xx'** minutes Until the Task its manually Stoped|Deleted (wscript.exe) .. [url] [Scheduled Task - Mitre ATT&CK technique T1053](https://attack.mitre.org/techniques/T1053/)<br />
 
 **Remark**<br />
-- All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
+- All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
+- **`C:\Windows\System32\wscript.exe`** (vbs script) its the process used to trigger Client execution<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Persist Client using beacon technic](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#persist-client-using-beacon-technic)
