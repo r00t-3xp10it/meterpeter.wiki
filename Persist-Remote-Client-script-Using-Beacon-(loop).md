@@ -7,7 +7,7 @@ This Module allows attackers to Persiste (**'run on every StartUp'**) the meterp
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Persist Client using beacon technic](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D#schtasks---create-remote-task)
+- [meterpeter - Persist Client using beacon technic](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#persist-client-using-beacon-technic)
 
 ---
 
