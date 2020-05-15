@@ -10,16 +10,19 @@ Welcome to the meterpeter wiki!
 [5] [meterpeter - working with meterpeter Built-in **`keylogger`** (remote)](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-Builtin-keylogger)<br />
 [6] [meterpeter - SetMace - Change Remote-Host Files|Appl **`TimeStomp`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---SetMace-%7B-TimeStomp-%7D)<br />
 [7] [meterpeter - Persist Remote Client script - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
-[8] [meterpeter - Working with Remote Tasks - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
-[9] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts File`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
-[10] [meterpeter - Retrive Remote-Host Stored WiFi **`Access Point Passwords`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
-[11] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
-[12] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles)<br />
-[13] [meterpeter - Enable/Disable Remote-Host **`Task Manager`** access from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer)<br />
-[14] [meterpeter - Dump|Crack Remote **`SAM|SYSTEM`** Reg Backup Files (hash passwords)](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files)<br />
-[15] [meterpeter - Search for Remote-Host passwords in **'`Text|LogFiles`'** Recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive)<br />
-[16] [meterpeter - Manipulate Remote-Host **'`WebCam`'** (CommandCam.exe)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe))<br />
-[17] [meterpeter - WSReset.exe **'Privilege Escalation'** (Client UserLand to NT/System)](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))
+
+[8] [meterpeter - Persist Remote Client script - Using **`Beacon`** (loop)](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---persiste-client-%7B-Schtasks-%7D)<br />
+
+[9] [meterpeter - Working with Remote Tasks - Using **`schtasks`** native appl](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)<br />
+[10] [meterpeter - Dnspoof  - Hijacking DNS entrys in Remote **`hosts File`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---Dnspoof-%7B-Hijacking-DNS-entrys-in-hosts-File-%7D)<br />
+[11] [meterpeter - Retrive Remote-Host Stored WiFi **`Access Point Passwords`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Retrive-Remote-Host-Stored-WiFi-Access-Point-Passwords)<br />
+[12] [meterpeter - Retrieve Remote-Host Weak Services|Folders **`Paths Permissions`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Remote-Host-Weak-Services%7CFolders-Path-Permissions)<br />
+[13] [meterpeter - Manipulate Remote-Host EventLogs|LogFiles (**`Eventvwr & Disk`**)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-EventLogs%7CLogFiles)<br />
+[14] [meterpeter - Enable/Disable Remote-Host **`Task Manager`** access from Explorer](https://github.com/r00t-3xp10it/meterpeter/wiki/Enable-Disable-remote-TaskManager-from-Explorer)<br />
+[15] [meterpeter - Dump|Crack Remote **`SAM|SYSTEM`** Reg Backup Files (hash passwords)](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files)<br />
+[16] [meterpeter - Search for Remote-Host passwords in **'`Text|LogFiles`'** Recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive)<br />
+[17] [meterpeter - Manipulate Remote-Host **'`WebCam`'** (CommandCam.exe)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe))<br />
+[18] [meterpeter - WSReset.exe **'Privilege Escalation'** (Client UserLand to NT/System)](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 - **[Video Tutorial - Working Under Linux Flavor](https://www.youtube.com/watch?v=CmMbWmN246E) <@codings9>**<br />
