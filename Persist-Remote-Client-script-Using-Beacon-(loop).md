@@ -5,7 +5,8 @@ This Module allows attackers to Persiste (**'run on every StartUp'**) the meterp
 
 **Remark**<br />
 - All the Modules Used in this article does not require the Client to be executed with Admin Privs<br />
-- **`C:\Windows\System32\wscript.exe`** (vbs script) its the process used to trigger Client execution<br /><br />
+- **`C:\Windows\System32\wscript.exe`** (vbs script) its the process used to trigger Client execution<br />
+- **REMARK:** persistence by is own does **not** give us **`SYSTEM`** access. (use meterpeter getsystem) <br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Persist Client using beacon technic](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#persist-client-using-beacon-technic)
