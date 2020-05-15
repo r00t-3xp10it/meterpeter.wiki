@@ -31,7 +31,7 @@ In this Module attacker needs to Input the Interval in Seconds for the Client to
 ![4](https://user-images.githubusercontent.com/23490060/82080283-2c64da80-96dc-11ea-8f1a-d97d63e463e9.png)
 
 After 1 minute of waiting (60000 seconds) we will recibe the connection back ..
-![5](https://user-images.githubusercontent.com/23490060/82080337-42729b00-96dc-11ea-8794-e354ac22a37a.png)
+![6](https://user-images.githubusercontent.com/23490060/82082515-0e997480-96e0-11ea-9efd-cd22f5074097.png)
 
 <br />
 
