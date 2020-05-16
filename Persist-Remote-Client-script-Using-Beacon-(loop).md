@@ -43,7 +43,7 @@ After 1 minute of waiting (60000 seconds) we will recibe the connection back ..
 <br />
 
 ### The 'loop' technic (beacon home)
-**`Update-KB4524147.vbs`** Script will be created in target **`startup`** folder that executes our client from 'xx' to 'xx' minutes of interval until the task its stoped (wscript.exe proccess) on every target startup, the next screenshot shows how the 'beacon home from xx to xx' its achieved ..
+**`Update-KB4524147.vbs`** Script will be created in target **`startup`** folder to execute our client from 'xx' to 'xx' minutes of interval until the task its stoped (wscript.exe proccess running).
 ![loop](https://user-images.githubusercontent.com/23490060/82101059-4cf45b00-9703-11ea-9682-d6a20d92a24e.png)
 
 - [Jump to Description](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#description)
