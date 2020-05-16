@@ -68,7 +68,7 @@ Use this module to stop beacon home function from running (after having recived 
 ![4](https://user-images.githubusercontent.com/23490060/82111874-dcb7fa80-973f-11ea-99e1-452bb285334b.png)
 
 - **REMARK:** **'`KillProc`'** Module Requires **'`Client:Admin`'** privileges to run ..<br />
-- Use [meterpeter getsystem](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)) to elevate Client privileges.<br />
+- **REMARK:** Use **[meterpeter getsystem](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))** to elevate Client privileges (**'`SYSTEM`'**).<br />
 
 ---
 
