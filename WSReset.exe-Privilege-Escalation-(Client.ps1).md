@@ -35,7 +35,7 @@ Using this module we can 'review' Remote Client Shell Running Privileges.
 ![4](https://user-images.githubusercontent.com/23490060/76691822-02912800-6647-11ea-9f2e-ac554ecbe740.png)
 
 5º - Sellect meterpeter **'`Escalate`'** Module
-![5](https://user-images.githubusercontent.com/23490060/76691830-1dfc3300-6647-11ea-8d1b-a54f07c3a225.png)
+![2](https://user-images.githubusercontent.com/23490060/82126263-8f6d7480-97a3-11ea-9bb4-d2c695a4b998.png)
 
 6º - Sellect meterpeter **'`getsystem`'** Module<br />
 This Module Uploads **'`meterpeter\mimiRatz\trigger.vbs`'** to Target **'$env:tmp'** and Hijacks WSReset.exe HKCU Registry Key **[DelegateExecute](https://user-images.githubusercontent.com/23490060/76660015-dbb3f280-656f-11ea-9718-ac8847997c22.png)** to Exec our Client as **'`NT AUTHORITY/SYSTEM`'**.<br />
