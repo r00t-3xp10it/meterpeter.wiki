@@ -74,7 +74,7 @@ Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/
 ![4](https://user-images.githubusercontent.com/23490060/76691822-02912800-6647-11ea-9f2e-ac554ecbe740.png)
 
 2º - Sellect meterpeter **'`Escalate`'** Module
-![5](https://user-images.githubusercontent.com/23490060/76691830-1dfc3300-6647-11ea-8d1b-a54f07c3a225.png)
+![2](https://user-images.githubusercontent.com/23490060/82126263-8f6d7480-97a3-11ea-9bb4-d2c695a4b998.png)
 
 3º - Sellect meterpeter **'`Delete`'** Module<br />
 This Module allow attacker to Delete Old privilege escalation **'`configurations|files`'** left behind.
