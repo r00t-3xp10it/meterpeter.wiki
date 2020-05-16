@@ -11,6 +11,7 @@ This Module allows attackers to Persiste (**'run on every StartUp'**) the meterp
 **Article Quick Jump List**<br />
 - [meterpeter - Persist Client using beacon technic](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#persist-client-using-beacon-technic)<br />
 - [meterpeter - The 'loop' technic (beacon home)](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#the-loop-technic-beacon-home)
+- [meterpeter - Stop Beacon Home Function](https://github.com/r00t-3xp10it/meterpeter/wiki/Persist-Remote-Client-script-Using-Beacon-(loop)#stop-beacon-home-script-wscriptexe)
 
 ---
 
