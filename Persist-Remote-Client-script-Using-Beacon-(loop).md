@@ -35,7 +35,7 @@ In this Module attacker needs to Input the Interval in Seconds for the Client to
 After 1 minute of waiting (60000 seconds) we will recibe the connection back ..
 ![6](https://user-images.githubusercontent.com/23490060/82082515-0e997480-96e0-11ea-9efd-cd22f5074097.png)
 
-**REMARK:** Revert Client working dir to **`$env:tmp`** again to prevent **Server output errors** (recommended).
+**REMARK:** Revert Client working dir to **`$env:tmp`** to prevent **Server output errors** (Required).
 ![0](https://user-images.githubusercontent.com/23490060/82111709-f573e080-973e-11ea-9437-03d7c8507831.png)
 
 ---
