@@ -61,6 +61,7 @@ Using this Module we can 'review' if we current Are running as **'`NT AUTHORITY/
 - **Remark:**<br />
   - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\System32`'**<br />
   - Its Recomended to change Client working dir to **'`$env:tmp`'** for Server correct exec After escal<br />
+  - Its Recommended to **'`Delete`'** the privilege escalation **'`registry keys`'** after we have recived the connection.<br />
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
