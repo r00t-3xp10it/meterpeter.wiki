@@ -6,7 +6,7 @@ This exploits a flaw in the **'WSReset.exe'** file associated with the Windows S
 
 
 **Remark**<br />
-- C:\Windows\System32\WSReset.exe binary its only available in Windows **'`8|8.1|10`'** versions.<br />
+- **'`C:\Windows\System32\WSReset.exe`'** binary its only available in Windows **'`8|8.1|10`'** versions.<br />
 - Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\system32`'**<br />
 - Its Recommended to **'`Delete`'** the priv escal **'`registry keys`'** after reciving the connection.<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
