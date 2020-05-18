@@ -31,7 +31,7 @@ In this Module attacker needs to Input the Interval in Seconds for the Client to
 
 <br />
 
-4º - To recibe the connection back when target user have **`restarted`** is machine (lets say 'the next day'). We just need to start meterpeter.ps1 in **`Listener mode`** using the same configurations (ip addr|port number|obfuscation type). That our Client will **'`Beacon home`'** in an Interval of **'xx'** Seconds defined previous by the attacker Until the Task its manually Stoped (wscript.exe Process).
+4º - To recibe the connection back when target user have **`restarted`** is machine (lets say 'the next day'). We just need to start meterpeter.ps1 in **`listening mode`** using the same configurations (ip addr|port number|obfuscation type). That our Client will **'`Beacon home`'** in an Interval of **'xx'** Seconds defined previous by the attacker Until the Task its manually Stoped (wscript.exe Process).
 ![4](https://user-images.githubusercontent.com/23490060/82080283-2c64da80-96dc-11ea-8f1a-d97d63e463e9.png)
 - **Remark:** This behavior (beacon home at startup) will repeat itself (in infinite loop) unless Update-KB4524147.vbs script its manually deleted from target **`startup`** folder, or Update-KB4524147.ps1 its manually deleted from target **`%TEMP%`** folder..
 
@@ -56,7 +56,7 @@ After 1 minute of waiting (60.000 milseconds) we should recibe the connection ba
 <br />
 
 ### Stop Beacon Home Script (Wscript.exe proccess)
-This article explains how to stop **`Wscript.exe`** remote proccess from beacon home.
+This article explains how to stop **`Wscript.exe`** remote proccess from beacon home after having recibed the persistance connection back in meterpeter Server prompt.
 
 1º - Sellect meterpeter **'`AdvInfo`'** Module
 ![1](https://user-images.githubusercontent.com/23490060/82111732-163c3600-973f-11ea-841d-89cb224e79af.png)
@@ -67,7 +67,7 @@ We can use this module to **check** what remote proccess(s) are running..
 ![3](https://user-images.githubusercontent.com/23490060/82111838-a67a7b00-973f-11ea-82f4-4512c3f3e455.png)
 
 4º - Sellect meterpeter **'`KillProc`'** Module<br />
-Use this module to stop beacon home function from running (after having recived the connection).
+Use this module to stop the beacon home function from running (after having recived the connection).
 ![4](https://user-images.githubusercontent.com/23490060/82111874-dcb7fa80-973f-11ea-99e1-452bb285334b.png)
 
 - **REMARK:** **'`KillProc`'** Module Requires **'`Client:Admin`'** privileges to run ..<br />
