@@ -34,7 +34,7 @@ In this Module attacker needs to Input the Interval in Seconds for the Client to
 4º - To recibe the connection back when target user have **`restarted`** is machine (lets say 'the next day'). We just need to start meterpeter.ps1 in **`listening mode`** using the same configurations (ip addr|port number|obfuscation type). That our Client will **'`Beacon home`'** in an Interval of **'xx'** Seconds defined previous by the attacker Until the Task its manually Stoped (wscript.exe Process).
 ![4](https://user-images.githubusercontent.com/23490060/82080283-2c64da80-96dc-11ea-8f1a-d97d63e463e9.png)
 - **Remark:** This behavior (beacon home at startup) will repeat itself (in infinite loop) unless...<br />
-Update-KB4524147.vbs script its manually deleted from target **`startup`** folder, Or if Update-KB4524147.ps1 its manually deleted from target **`%TEMP%`** folder. Or if **`Wscript.exe`** Proccess its manually stoped in target machine.
+Update-KB4524147.vbs script its manually deleted from target **`startup`** folder, Or if **`Wscript.exe`** Proccess its manually stoped in target machine.
 
 After 1 minute of waiting (60.000 milseconds) we should recibe the connection back ..
 ![6](https://user-images.githubusercontent.com/23490060/82082515-0e997480-96e0-11ea-9efd-cd22f5074097.png)
