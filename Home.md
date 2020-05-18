@@ -54,7 +54,7 @@ Welcome to the meterpeter wiki!
                 "name": "meterpeter C2",
                 "fontFace": "Cascadia Code",
                 "backgroundImageStretchMode" : "uniformToFill",
-                "backgroundImage" : "%USERPROFILE%\\Desktop\\meterpeter\\mimiRatz\\theme\\wall8.gif",  // <-- Terminal animated background gif Path
+                "backgroundImage" : "%USERPROFILE%\\Desktop\\meterpeter\\mimiRatz\\theme\\wall15.gif",  // <-- Terminal animated background gif Path
                 "commandline": "powershell.exe -ExecutionPolicy Bypass -NoLogo -NoExit -File \"%USERPROFILE%\\Desktop\\meterpeter\\meterpeter.ps1\"",    // <-- meterpeter.ps1 script Path
                 "startingDirectory" : "%USERPROFILE%\\Desktop\\meterpeter",               // <-- meterpeter folder Path
                 "icon" : "%USERPROFILE%\\Desktop\\meterpeter\\mimiRatz\\theme\\Jack.png",  // <-- Terminal tab icon Path
