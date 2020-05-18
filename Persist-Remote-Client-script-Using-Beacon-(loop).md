@@ -72,7 +72,7 @@ Use this module to stop beacon home function from running (after having recived 
 
 - **REMARK:** **'`KillProc`'** Module Requires **'`Client:Admin`'** privileges to run ..<br />
 - **REMARK:** Use **[meterpeter getsystem](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))** to elevate Client privileges (**'`SYSTEM`'**).<br />
-- **REMARK:** killing Wscript.exe Process will Not stop the script from running again on next startup ..<br />
+- **REMARK:** killing Wscript.exe Process will Not stop the script from running again on next startup, it will only stop the current loop function working after startup ..<br />
 
 ---
 
