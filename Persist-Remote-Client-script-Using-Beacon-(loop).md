@@ -31,7 +31,7 @@ In this Module attacker needs to Input the Interval in Seconds for the Client to
 
 <br />
 
-4º - To recibe the connection back when target user have **`restarted`** is machine (lets say 'the next day'). We just need to start meterpeter.ps1 in **`Listener mode`** using the same configurations (ip addr|port number|obfuscation type). That our Client will 'Beacon' home in an Interval of **'xx'** Seconds defined previous by the attacker.
+4º - To recibe the connection back when target user have **`restarted`** is machine (lets say 'the next day'). We just need to start meterpeter.ps1 in **`Listener mode`** using the same configurations (ip addr|port number|obfuscation type). That our Client will 'Beacon' home in an Interval of **'xx'** Seconds defined previous by the attacker Until the Task its manually Stoped (wscript.exe).
 ![4](https://user-images.githubusercontent.com/23490060/82080283-2c64da80-96dc-11ea-8f1a-d97d63e463e9.png)
 
 After 1 minute of waiting (60000 seconds) we will recibe the connection back ..
