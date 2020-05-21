@@ -20,7 +20,7 @@ Welcome to the meterpeter wiki!
 [15] [meterpeter - Dump|Crack Remote **`SAM|SYSTEM`** Reg Backup Files (hash passwords)](https://github.com/r00t-3xp10it/meterpeter/wiki/Dump%7CCrack-remote-SAM%7CSYSTEM-Files)<br />
 [16] [meterpeter - Search for Remote-Host passwords in **'`Text|LogFiles`'** Recursive](https://github.com/r00t-3xp10it/meterpeter/wiki/Search-for-Remote-passwords-in-Text%7CLogFiles-Recursive)<br />
 [17] [meterpeter - Manipulate Remote-Host **'`WebCam`'** (CommandCam.exe)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe))<br />
-[18] [meterpeter - WSReset.exe **'Privilege Escalation'** (Client UserLand to NT/System)](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))
+[18] [meterpeter - WSReset.exe **'Privilege Escalation'** (Client UserLand to NT/System)](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))<br />
 [19] [meterpeter - Phishing LogOn Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials)
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
