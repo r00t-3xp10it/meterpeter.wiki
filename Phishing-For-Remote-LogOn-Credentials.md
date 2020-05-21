@@ -21,44 +21,38 @@ This Module allows attackers to<br />  **[url] [Fileless UAC Bypass in Windows S
 
 ### Phish for Credentials
 
-4º - Sellect meterpeter **'`PostExploit`'** Module
-![4](https://user-images.githubusercontent.com/23490060/76691822-02912800-6647-11ea-9f2e-ac554ecbe740.png)
+1º - Sellect meterpeter **'`PostExploit`'** Module
+![1](https://user-images.githubusercontent.com/23490060/82614571-14032d00-9bc0-11ea-8ccc-033f08f92028.png)
 
-5º - Sellect meterpeter **'`CredPhi`'** Module
-![2](https://user-images.githubusercontent.com/23490060/82126263-8f6d7480-97a3-11ea-9bb4-d2c695a4b998.png)
+2º - Sellect meterpeter **'`CredPhi`'** Module
+![2](https://user-images.githubusercontent.com/23490060/82614616-2a10ed80-9bc0-11ea-941e-95f8ec6e53bb.png)
 
-6º - Sellect meterpeter **'`exploit`'** Module<br />
+3º - Sellect meterpeter **'`exploit`'** Module<br />
 This Module Uploads **'`meterpeter\mimiRatz\trigger.vbs`'** to Target **'$env:tmp'** and Hijacks WSReset.exe HKCU Registry Key **[DelegateExecute](https://user-images.githubusercontent.com/23490060/76660015-dbb3f280-656f-11ea-9718-ac8847997c22.png)** to Exec our Client as **'`NT AUTHORITY/SYSTEM`'**.<br />
 **This Module will ask attacker to input the **'`Delay Time`'** (in seconds) to exec the vulnerable binary**.<br />
-![6](https://user-images.githubusercontent.com/23490060/76691841-2f453f80-6647-11ea-8641-b92fba940a1f.png)
+![3](https://user-images.githubusercontent.com/23490060/82614648-43199e80-9bc0-11ea-8885-46ca4109e1dc.png)
 
 <br />
 
 blabla bla<br />
 
-![7](https://user-images.githubusercontent.com/23490060/76691852-5bf95700-6647-11ea-9f75-7f6ba34f8218.png)
+![4](https://user-images.githubusercontent.com/23490060/82614682-588ec880-9bc0-11ea-9139-bca59cff8227.png)
 
-- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
 
 <br />
 
 ### Read remote logfile
 
-1º - Sellect meterpeter **'`PostExploit`'** Module
-![4](https://user-images.githubusercontent.com/23490060/76691822-02912800-6647-11ea-9f2e-ac554ecbe740.png)
-
-2º - Sellect meterpeter **'`Escalate`'** Module
-![2](https://user-images.githubusercontent.com/23490060/82126263-8f6d7480-97a3-11ea-9bb4-d2c695a4b998.png)
-
-3º - Sellect meterpeter **'`Delete`'** Module<br />
+1º - Sellect meterpeter **'`ReadLog`'** Module<br />
 This Module allow attacker to Delete Old privilege escalation **'`configurations|files`'** left behind.
-![12](https://user-images.githubusercontent.com/23490060/76665315-3274f880-657f-11ea-8ba9-d8de7cfa9765.png)
+![5](https://user-images.githubusercontent.com/23490060/82614787-92f86580-9bc0-11ea-9209-c1de95d43b50.png)
 
 - **Remark:**<br />
   - Deleting old priv escal confs, will **'not'** downgrade our session (Client still runs as Admin)<br />
   - Running **Del** the **'`2º time`'** will reveal us if the registry keys have been correct deleted.<br />
 ![9](https://user-images.githubusercontent.com/23490060/76691946-1ee19480-6648-11ea-91d9-a3f762d47c16.png)
 
-- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#description)**<br />
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
