@@ -11,8 +11,8 @@ This Module allows attackers to<br />  **[url] [Fileless UAC Bypass in Windows S
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Phish for Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#elevate-client-privileges)
-- [meterpeter - Read remote logfile](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1)#delete-old-priv-escal-configurations)
+- [meterpeter - Phish for Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#phish-for-credentials)
+- [meterpeter - Read remote logfile](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#read-remote-logfile)
 )
 
 ---
@@ -43,7 +43,7 @@ blabla bla<br />
 
 <br />
 
-### Delete Old Priv Escal Configurations
+### Read remote logfile
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
 ![4](https://user-images.githubusercontent.com/23490060/76691822-02912800-6647-11ea-9f2e-ac554ecbe740.png)
