@@ -5,9 +5,7 @@ This Module allows attackers to<br />  **[url] [Fileless UAC Bypass in Windows S
 
 
 **Remark**<br />
-- **'`C:\Windows\System32\WSReset.exe`'** binary its only available in Windows **'`8|8.1|10`'** versions.<br />
-- Privilege Escalation Module Changes the **'Client'** working directory to **'`$env:windir\system32`'**<br />
-- Its Recommended to **'`Delete`'** the priv escal **'`registry keys`'** after reciving the connection.<br />
+- .....<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
@@ -28,14 +26,15 @@ This Module allows attackers to<br />  **[url] [Fileless UAC Bypass in Windows S
 ![2](https://user-images.githubusercontent.com/23490060/82614616-2a10ed80-9bc0-11ea-941e-95f8ec6e53bb.png)
 
 3º - Sellect meterpeter **'`exploit`'** Module<br />
-This Module <br />
 ![3](https://user-images.githubusercontent.com/23490060/82624202-e1662e00-9bd9-11ea-9fa3-bef761166f5e.png)
 
 <br />
 
-blabla bla<br />
-
+CredsPhish.ps1 allow attacker to Lock Target WorkStation and request for a valid UserAccount password to UnLock it While in background it stores the credentials captired to a logfile (remote) under `$env:tmp folder for later review, only then it will UnLock target WorkStation..<br />
 ![4](https://user-images.githubusercontent.com/23490060/82614682-588ec880-9bc0-11ea-9139-bca59cff8227.png)
+
+- **Remark:**<br />
+  - The credentials enter will be validated (or not) against the DomainControler or localmachine.<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
@@ -45,12 +44,11 @@ blabla bla<br />
 ### Read remote logfile
 
 1º - Sellect meterpeter **'`ReadLog`'** Module<br />
-This Module allow attacker to Delete Old privilege escalation **'`configurations|files`'** left behind.
 ![5](https://user-images.githubusercontent.com/23490060/82624233-f04ce080-9bd9-11ea-8e60-d41023ee9c7f.png)
 
 - **Remark:**<br />
-  - Deleting old priv escal confs, will **'not'** downgrade our session (Client still runs as Admin)<br />
-  - Running **Del** the **'`2º time`'** will reveal us if the registry keys have been correct deleted.<br />
+  - ....<br />
+  - ....<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
