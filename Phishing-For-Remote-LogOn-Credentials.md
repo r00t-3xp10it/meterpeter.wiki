@@ -52,3 +52,5 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
+
+### todo: stop takmanager access in registry ???
