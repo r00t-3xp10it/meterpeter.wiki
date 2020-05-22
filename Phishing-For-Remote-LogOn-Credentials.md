@@ -11,7 +11,6 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 **Article Quick Jump List**<br />
 - [meterpeter - Phish for Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#phish-for-credentials)
 - [meterpeter - Read remote logfile](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#read-remote-logfile)
-)
 
 ---
 
