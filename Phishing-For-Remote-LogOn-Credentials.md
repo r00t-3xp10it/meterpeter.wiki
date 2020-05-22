@@ -47,7 +47,7 @@ This Module allows attackers to<br />  **[url] [Fileless UAC Bypass in Windows S
 ![5](https://user-images.githubusercontent.com/23490060/82624233-f04ce080-9bd9-11ea-8e60-d41023ee9c7f.png)
 
 - **Remark:**<br />
-  - meterpeter will try to delete all Scripts/Files left behind after **`ReadLog`** Module execution.<br />
+  - meterpeter will try to delete all related Scripts/Files left behind after **`ReadLog`** execution.<br />
   - ....<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
