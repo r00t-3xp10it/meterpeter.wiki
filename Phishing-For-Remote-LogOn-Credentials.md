@@ -47,7 +47,6 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 - **Remark:**<br />
   - meterpeter will try to delete all **`related`** Scripts/Files left behind after **`ReadLog`** execution.<br />
-  - ....<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
