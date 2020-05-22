@@ -5,7 +5,6 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 
 **Remark**<br />
-- .....<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
@@ -34,7 +33,7 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 - **Remark:**<br />
   - The credentials enter will be validated (or not) against the **`DomainControler`** or **`LocalMachine`**.<br />
-  - The meterpeter (Server) will remain **`frosen`** While a valid credential its not enter remotely.<br />
+  - The meterpeter (Server) will remain **`frozen`** While a valid credential its not enter remotely.<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
@@ -47,15 +46,8 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 ![5](https://user-images.githubusercontent.com/23490060/82624233-f04ce080-9bd9-11ea-8e60-d41023ee9c7f.png)
 
 - **Remark:**<br />
-  - meterpeter will try to delete all related Scripts/Files left behind after **`ReadLog`** execution.<br />
+  - meterpeter will try to delete all **`related`** Scripts/Files left behind after **`ReadLog`** execution.<br />
   - ....<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
-
-### todo: stop takmanager access in registry ???
-```
-cmd /c REG ADD HKCU\Software\Microsoft\Windows\CurrentVersion\policies\system /v DisableTaskMgr /t REG_DWORD /d 1 /f
-taskkill /f /im explorer.exe
-Start-Process -FilePath $env:windir\explorer.exe
-```
