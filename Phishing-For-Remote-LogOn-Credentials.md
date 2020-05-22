@@ -28,7 +28,7 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 <br />
 
-**`[CredsPhish.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CredsPhish.ps1)`** allow attacker to Lock Target WorkStation and request for a valid UserAccount password to UnLock it, While in background it stores the credentials captured to a logfile (remote) under **`$env:tmp`** folder for later review, only then it will UnLock target WorkStation ..<br />
+**[CredsPhish.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CredsPhish.ps1)** allow attacker to Lock Target WorkStation and request for a valid UserAccount password to UnLock it, While in background it stores the credentials captured to a logfile (remote) under **`$env:tmp`** folder for later review, only then it will UnLock target WorkStation ..<br />
 ![4](https://user-images.githubusercontent.com/23490060/82614682-588ec880-9bc0-11ea-9139-bca59cff8227.png)
 
 - **Remark:**<br />
