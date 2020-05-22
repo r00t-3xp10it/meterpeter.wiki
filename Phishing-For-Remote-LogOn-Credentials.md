@@ -36,7 +36,7 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
   - The meterpeter (Server) will remain **`frozen`** While a valid credential its not enter remotely.<br />
   - The credentials enter will be validated (or not) against the **`DomainControler`** or **`LocalMachine`**.<br />
   - **[CredsPhish.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CredsPhish.ps1)** will run in infinite loop (allmost) when exec in a machine that does not have<br />
-the LogOn password set by default. (its set to run 1000000000 times before exit execution).<br />
+the LogOn password set by default. (its set to run 1000000000 times before exit execution).<br /><br />
 ![count](https://user-images.githubusercontent.com/23490060/82690667-89b8d880-9c54-11ea-9bb3-261968bcbb91.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
