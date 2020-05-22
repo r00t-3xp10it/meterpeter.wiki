@@ -22,15 +22,14 @@ This Module allows attackers to<br />  **[url] [Fileless UAC Bypass in Windows S
 ### Phish for Credentials
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
-![1](https://user-images.githubusercontent.com/23490060/82614571-14032d00-9bc0-11ea-8ccc-033f08f92028.png)
+![1](https://user-images.githubusercontent.com/23490060/82624209-e6c37880-9bd9-11ea-9469-b5bd619cb1de.png)
 
 2º - Sellect meterpeter **'`CredPhi`'** Module
 ![2](https://user-images.githubusercontent.com/23490060/82614616-2a10ed80-9bc0-11ea-941e-95f8ec6e53bb.png)
 
 3º - Sellect meterpeter **'`exploit`'** Module<br />
-This Module Uploads **'`meterpeter\mimiRatz\trigger.vbs`'** to Target **'$env:tmp'** and Hijacks WSReset.exe HKCU Registry Key **[DelegateExecute](https://user-images.githubusercontent.com/23490060/76660015-dbb3f280-656f-11ea-9718-ac8847997c22.png)** to Exec our Client as **'`NT AUTHORITY/SYSTEM`'**.<br />
-**This Module will ask attacker to input the **'`Delay Time`'** (in seconds) to exec the vulnerable binary**.<br />
-![3](https://user-images.githubusercontent.com/23490060/82614648-43199e80-9bc0-11ea-8885-46ca4109e1dc.png)
+This Module <br />
+![3](https://user-images.githubusercontent.com/23490060/82624202-e1662e00-9bd9-11ea-9fa3-bef761166f5e.png)
 
 <br />
 
@@ -47,7 +46,7 @@ blabla bla<br />
 
 1º - Sellect meterpeter **'`ReadLog`'** Module<br />
 This Module allow attacker to Delete Old privilege escalation **'`configurations|files`'** left behind.
-![5](https://user-images.githubusercontent.com/23490060/82614787-92f86580-9bc0-11ea-9209-c1de95d43b50.png)
+![5](https://user-images.githubusercontent.com/23490060/82624233-f04ce080-9bd9-11ea-8e60-d41023ee9c7f.png)
 
 - **Remark:**<br />
   - Deleting old priv escal confs, will **'not'** downgrade our session (Client still runs as Admin)<br />
