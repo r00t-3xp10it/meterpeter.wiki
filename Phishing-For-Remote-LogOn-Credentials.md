@@ -34,7 +34,7 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 - **Remark:**<br />
   - The credentials enter will be validated (or not) against the **`DomainControler`** or **`LocalMachine`**.<br />
-  - meterpeter (Server) will remain **`frosen`** While a valid credential its not enter remotely [ctrl+c = abort]<br />
+  - The meterpeter (Server) will remain **`frosen`** While a valid credential its not enter remotely.<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
