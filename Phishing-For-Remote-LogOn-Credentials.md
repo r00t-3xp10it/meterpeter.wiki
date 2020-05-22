@@ -30,11 +30,11 @@ This Module allows attackers to<br />  **[url] [Fileless UAC Bypass in Windows S
 
 <br />
 
-CredsPhish.ps1 allow attacker to Lock Target WorkStation and request for a valid UserAccount password to UnLock it While in background it stores the credentials captired to a logfile (remote) under `$env:tmp folder for later review, only then it will UnLock target WorkStation..<br />
+**`CredsPhish.ps1`** allow attacker to Lock Target WorkStation and request for a valid UserAccount password to UnLock it While in background it stores the credentials captured to a logfile (remote) under **`$env:tmp`** folder for later review, only then it will UnLock target WorkStation ..<br />
 ![4](https://user-images.githubusercontent.com/23490060/82614682-588ec880-9bc0-11ea-9139-bca59cff8227.png)
 
 - **Remark:**<br />
-  - The credentials enter will be validated (or not) against the DomainControler or localmachine.<br />
+  - The credentials enter will be validated (or not) against the **`DomainControler`** or **`LocalMachine`**.<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
@@ -47,7 +47,7 @@ CredsPhish.ps1 allow attacker to Lock Target WorkStation and request for a valid
 ![5](https://user-images.githubusercontent.com/23490060/82624233-f04ce080-9bd9-11ea-8e60-d41023ee9c7f.png)
 
 - **Remark:**<br />
-  - ....<br />
+  - meterpeter will try to delete all Scripts/Files left behind after **`ReadLog`** Module execution.<br />
   - ....<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
