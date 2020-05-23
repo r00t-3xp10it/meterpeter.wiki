@@ -14,8 +14,8 @@ This Module allows attackers to Remote Control Target WebCam (Laptop|PC|Pads) to
 
 **Article Quick Jump List**<br />
 - [meterpeter - List All Remote-Host Webcams (devices) Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#list-all-remote-host-webcams-devices-available)
-- [meterpeter - Use Target WebCam to take a screenshot](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#use-target-webcam-to-take-a-screenshot
-)
+- [meterpeter - Use Default Target WebCam to take a screenshot](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#use-target-webcam-to-take-a-screenshot)
+- [meterpeter - Manual sellect webcam device name to use](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#use-target-webcam-to-take-a-screenshot)
 
 ---
 
@@ -57,6 +57,26 @@ This Module will take target screenshot using default webcam and store it on rem
 Use meterpeter **'Download'** Module to download remote-host screenshot
 ![5](https://user-images.githubusercontent.com/23490060/76253739-21f11500-6243-11ea-9a5d-cd42ecf64ac7.png)
 
+---
+
+<br />
+
+### Manual sellect webcam device name to use
+
+1º - Sellect meterpeter **'`PostExploit`'** Module
+![1](https://user-images.githubusercontent.com/23490060/76253234-38e33780-6242-11ea-930c-590c5bf86487.png)
+
+2º - Sellect meterpeter **'`CamSnap`'** Module
+![2](https://user-images.githubusercontent.com/23490060/76253325-64feb880-6242-11ea-8f64-bd1962e65f0a.png)
+
+3º - Sellect meterpeter **'`Device`'** Module
+![3](https://user-images.githubusercontent.com/23490060/76253458-a68f6380-6242-11ea-9136-89fcb706dc53.png)
+
+4º - Sellect meterpeter **'`Manual`'** Module
+![nm](https://user-images.githubusercontent.com/23490060/82727416-558bf900-9ce2-11ea-8467-33249f8fb352.png)
+
+
 - [@tedburke/CommandCam.exe](https://github.com/tedburke/CommandCam)<br />
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#description)**<br />
----
+
+--
