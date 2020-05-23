@@ -15,7 +15,7 @@ This Module allows attackers to Remote Control Target WebCam (Laptop|PC|Pads) to
 **Article Quick Jump List**<br />
 - [meterpeter - List All Remote-Host Webcams (devices) Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#list-all-remote-host-webcams-devices-available)
 - [meterpeter - Use Default Target WebCam to take a screenshot](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#use-target-webcam-to-take-a-screenshot)
-- [meterpeter - Manual sellect webcam device name to use](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#use-target-webcam-to-take-a-screenshot)
+- [meterpeter - Manual sellect webcam device name to use](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#manual-sellect-webcam-device-name-to-use)
 
 ---
 
@@ -79,4 +79,4 @@ Use meterpeter **'Download'** Module to download remote-host screenshot
 - [@tedburke/CommandCam.exe](https://github.com/tedburke/CommandCam)<br />
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe)#description)**<br />
 
---
+---
