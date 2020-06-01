@@ -6,6 +6,7 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 **Remark**<br />
 - **`CredsPhish.ps1`** will run infinite when exec in a machine that does not have **`LogOn password set`**<br />
+- **`NewPhish.ps1`** It keeps checking credentials agaitns the DC unless the process its stoped<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
@@ -30,9 +31,9 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 <br />
 
 This Module allow attacker to Lock Target WorkStation and request for a valid UserAccount password to UnLock it, While in background it stores the credentials captured to a logfile (remote) under **`$env:tmp`** folder for later review, only then it will UnLock target WorkStation ..<br /><br />
-**[Old Credentials MsgBox (windows <7)](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CredsPhish.ps1) - PostExploit -> CredPhi -> OldMsg**<br />
+**[Old Credentials MsgBox (windows <7)](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CredsPhish.ps1) - PostExploit -> CredPhi -> OldBox**<br />
 ![4](https://user-images.githubusercontent.com/23490060/82614682-588ec880-9bc0-11ea-9139-bca59cff8227.png)
-**[New Credentials MsgBox (windows >7)](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/NewPhish.ps1) - PostExploit -> CredPhi -> NewMsg**<br />
+**[New Credentials MsgBox (windows >7)](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/NewPhish.ps1) - PostExploit -> CredPhi -> NewBox**<br />
 ![new](https://user-images.githubusercontent.com/23490060/83390638-1f3d3080-a3ea-11ea-936b-57a334625470.png)
 
 - **Remark:**<br />
