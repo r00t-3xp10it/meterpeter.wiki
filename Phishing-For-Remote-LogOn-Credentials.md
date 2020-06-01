@@ -5,8 +5,8 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 
 **Remark**<br />
-- **`CredsPhish.ps1`** will run infinite when exec in a machine that does not have **`LogOn password set`**<br />
-- **`NewPhish.ps1`** It keeps checking credentials agaitns the DC unless the process its stoped<br />
+- **`NewPhish.ps1`** It keeps checking valid credentials againt the DC unless the **`process its stoped`**<br />
+- **`CredsPhish.ps1`** will run (loop) when exec in a machine that does not have **`LogOn password set`**<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
