@@ -5,7 +5,6 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 
 
 **Remark**<br />
-- Its not a **Real lock**, we simple stop remote **explorer.exe**. But at target eyes it seems like one.<br />
 - **`CredsPhish.ps1`** will run infinite when exec in a machine that does not have **`LogOn password set`**<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
