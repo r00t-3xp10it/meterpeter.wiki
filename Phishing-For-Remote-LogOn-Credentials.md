@@ -23,7 +23,7 @@ This Module allows attackers to **`Lock Target WorkStation`** and request for a 
 ![1](https://user-images.githubusercontent.com/23490060/82624209-e6c37880-9bd9-11ea-9469-b5bd619cb1de.png)
 
 2º - Sellect meterpeter **'`CredPhi`'** Module
-![2](https://user-images.githubusercontent.com/23490060/82614616-2a10ed80-9bc0-11ea-941e-95f8ec6e53bb.png)
+![fg](https://user-images.githubusercontent.com/23490060/83397267-41887b80-a3f5-11ea-9f4b-d83269da8e1e.png)
 
 3º - Sellect meterpeter **'`OldBox`'** OR **`NewBox`** Module<br />
 ![fg](https://user-images.githubusercontent.com/23490060/83397267-41887b80-a3f5-11ea-9f4b-d83269da8e1e.png)
