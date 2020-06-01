@@ -42,7 +42,7 @@ This Module allow attacker to Lock Target WorkStation and request for a valid Us
   - **[CredsPhish.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CredsPhish.ps1)** will run in infinite loop when executed in a machine that does not have<br />
 the logon password set by default. (its set to run 1000000000 times before exit execution).<br /><br />
 ![count](https://user-images.githubusercontent.com/23490060/82690667-89b8d880-9c54-11ea-9bb3-261968bcbb91.png)
-  - **[NewPhish.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/NewPhish.ps1)** It keeps checking credentials (loop) againts the DC unless the process its stoped<br />
+  - **[NewPhish.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/NewPhish.ps1)** It keeps checking credentials againts the DC unless the process its stoped<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
