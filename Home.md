@@ -22,6 +22,7 @@ Welcome to the meterpeter wiki!
 [17] [meterpeter - Manipulate Remote-Host **'`WebCam`'** (CommandCam.exe)](https://github.com/r00t-3xp10it/meterpeter/wiki/Manipulate-Remote-Host-WebCam-(CommandCam.exe))<br />
 [18] [meterpeter - WSReset.exe **'Privilege Escalation'** (Client UserLand to NT/System)](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))<br />
 [19] [meterpeter - Phishing for Remote **`LogOn Credentials`** (PromptForCredential)](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials)
+[20] [meterpeter - Enumerate Browsers Information](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Information-(IE%7CFirefox%7CChrome))
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
 - **[Video Tutorial - Working Under Linux Flavor](https://www.youtube.com/watch?v=CmMbWmN246E) <@codings9>**<br />
