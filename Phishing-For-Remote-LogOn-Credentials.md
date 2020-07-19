@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-This Module allows attackers to **`Lock Target WorkStation`** and request for a **`valid UserAccount password`** to UnLock it. While in background it **`stores`** the credentials captured to a logfile (remote) under **`$env:tmp`** folder for later review, only then it will UnLock target WorkStation ..<br />  **[url] [enigma0x3 - phishing for credentials](http://enigma0x3.net/2015/01/21/phishing-for-credentials-if-you-want-it-just-ask)**<br /><br />
+This Module allows attackers to **`Lock Target WorkStation`** and request for a **`valid UserAccount password`** to UnLock it. While in background it **`stores`** the credentials captured to a logfile (remote) under **`$env:tmp`** folder for later review, only then it will UnLock target WorkStation ..**[url] [enigma0x3 - phishing for credentials](http://enigma0x3.net/2015/01/21/phishing-for-credentials-if-you-want-it-just-ask)**<br /><br />
 
 
 **Remark**<br />
