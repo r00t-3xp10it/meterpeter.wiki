@@ -23,10 +23,17 @@
 ### GetBrowsers under meterpeter C2
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
-![1](https://user-images.githubusercontent.com/23490060/82624209-e6c37880-9bd9-11ea-9469-b5bd619cb1de.png)
+![1](https://user-images.githubusercontent.com/23490060/87965934-6e334800-cab4-11ea-930a-f54553800524.png)
 
-2º - Sellect meterpeter **'`browser`'** Module
-![fg](https://user-images.githubusercontent.com/23490060/83397267-41887b80-a3f5-11ea-9f4b-d83269da8e1e.png)
+2º - Sellect meterpeter **'`browser`'** Module<br />
+This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remote system.
+![2](https://user-images.githubusercontent.com/23490060/87965963-7b503700-cab4-11ea-8f46-83c9f85bd0e0.png)
+
+3º - Access GetBrowsers.ps1 cmdlet Comment_Based_Help
+![3](https://user-images.githubusercontent.com/23490060/87966001-899e5300-cab4-11ea-8a29-0f8543455bf3.png)
+
+4º - List ALL GetBrowsers.ps1 cmdlet Parameters available (arguments)
+![4](https://user-images.githubusercontent.com/23490060/87966024-94f17e80-cab4-11ea-91db-b1583e0ed8cd.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
 ---
