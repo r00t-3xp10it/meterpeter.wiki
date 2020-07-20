@@ -11,7 +11,7 @@
 
 **Article Quick Jump List**<br />
 - [meterpeter - GetBrowsers under meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
-- [meterpeter - GetBrowsers Fast Recon (browsers|versions|interfaces)](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#fast-recon-browsers-versions-and-interfaces)<br />
+- [meterpeter - GetBrowsers Fast Recon](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#fast-recon-browsers-versions-and-interfaces)<br />
 - [meterpeter - Enumerate IE|MsEdge Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-iemsedge-settings)<br />
 - [meterpeter - Enumerate Firefox Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-firefox-settings)<br />
 - [meterpeter - Enumerate Chrome Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-chrome-settings)<br />
