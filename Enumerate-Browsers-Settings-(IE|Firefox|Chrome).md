@@ -95,8 +95,9 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 ### Enumerate ALL Browsers Addons
 
-1º - ...<br />
-
+1º - ./GetBrowsers.ps1 -ADDONS<br />
+![17](https://user-images.githubusercontent.com/23490060/87980887-33d5a500-cacc-11ea-866f-c9412d830369.png)
+![18](https://user-images.githubusercontent.com/23490060/87980933-4ea81980-cacc-11ea-9888-1f70571945f0.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
 ---
