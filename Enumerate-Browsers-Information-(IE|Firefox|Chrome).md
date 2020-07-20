@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-**[url] [enigma0x3 - phishing for credentials](http://enigma0x3.net/2015/01/21/phishing-for-credentials-if-you-want-it-just-ask)**<br /><br />
+GetBrowsers.ps1 meterpreter post-exploitation module was developed in order to allow the attacker to list installed browsers settings. **[url] [enigma0x3 - phishing for credentials](http://enigma0x3.net/2015/01/21/phishing-for-credentials-if-you-want-it-just-ask)**<br /><br />
 
 
 **Remark**<br />
