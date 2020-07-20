@@ -119,7 +119,17 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 ### Other Modules Available
 
-1º - ...<br />
+1º - ./GetBrowsers.ps1 -IE $env:USERPROFILE\Desktop<br />
+![24](https://user-images.githubusercontent.com/23490060/87985226-240d8f00-cad3-11ea-948c-175ed5d6a77e.png)
+
+2º - ./GetBrowsers.ps1 -SCAN 135,137,445<br />
+![25](https://user-images.githubusercontent.com/23490060/87985486-9c745000-cad3-11ea-880e-5f7bec360b4c.png)
+
+**If none value its input after -SCAN then the most commonly hacked ports will be scanned**
+![26](https://user-images.githubusercontent.com/23490060/87985853-33410c80-cad4-11ea-9e0f-42822f1469f3.png)
+
+3º - ./GetBrowsers.ps1 -CLEAN<br />
+
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
