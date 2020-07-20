@@ -17,7 +17,7 @@
 - [meterpeter - Enumerate Chrome Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-chrome-settings)<br />
 - [meterpeter - Enumerate ALL Browsers Addons](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-all-browsers-addons)<br />
 - [meterpeter - Leak ALL Browsers Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#leak-all-browsers-credentials)<br />
-- [meterpeter - Other Modules Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#leak-all-browsers-credentials)<br />
+- [meterpeter - Other Modules Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#other-modules-available)<br />
 
 ---
 
