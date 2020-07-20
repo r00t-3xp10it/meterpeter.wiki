@@ -10,13 +10,13 @@
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - Enumerate Installed Browsers](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-installed-browsers)
+- [meterpeter - GetBrowsers under meterpeter C2](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-installed-browsers)
 
 ---
 
 <br />
 
-### Enumerate Installed Browsers
+### GetBrowsers under meterpeter C2
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
 ![1](https://user-images.githubusercontent.com/23490060/82624209-e6c37880-9bd9-11ea-9469-b5bd619cb1de.png)
