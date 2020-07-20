@@ -81,8 +81,10 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 ### Enumerate Chrome Settings
 
-1º - ...<br />
-
+1º - ./GetBrowsers.ps1 -CHROME<br />
+![14](https://user-images.githubusercontent.com/23490060/87979944-c117fa00-caca-11ea-884d-4ea8c6d29347.png)
+![15](https://user-images.githubusercontent.com/23490060/87980133-fd4b5a80-caca-11ea-88f2-069e6e0dfec0.png)
+![16](https://user-images.githubusercontent.com/23490060/87980205-1d7b1980-cacb-11ea-9b19-f14c722911b5.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
 ---
