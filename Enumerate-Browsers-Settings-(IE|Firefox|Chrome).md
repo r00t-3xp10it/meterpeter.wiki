@@ -42,10 +42,39 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 <br />
 
-### Read remote logfile
+### Enumerate IE|MsEdge Settings
 
-1º - Sellect meterpeter **'`ReadLog`'** Module<br />
-![5](https://user-images.githubusercontent.com/23490060/82624233-f04ce080-9bd9-11ea-8e60-d41023ee9c7f.png)
+1º - ...<br />
+
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
+---
+
+<br />
+
+### Enumerate IE|MsEdge Settings
+
+1º - ...<br />
+
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
+---
+
+<br />
+
+### Enumerate Firefox Settings
+
+1º - ...<br />
+
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
+---
+
+<br />
+
+### Enumerate Chrome Settings
+
+1º - ...<br />
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials#description)**<br />
