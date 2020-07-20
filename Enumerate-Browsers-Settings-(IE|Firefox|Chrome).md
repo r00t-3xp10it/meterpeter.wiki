@@ -120,6 +120,7 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 ### Other Modules Available
 
 1º - ./GetBrowsers.ps1 -IE $env:USERPROFILE\Desktop<br />
+**Remark:** This function will store the logfile on target sellected directory (write privileges required on output directory) 
 ![24](https://user-images.githubusercontent.com/23490060/87985226-240d8f00-cad3-11ea-948c-175ed5d6a77e.png)
 
 2º - ./GetBrowsers.ps1 -SCAN 135,137,445<br />
