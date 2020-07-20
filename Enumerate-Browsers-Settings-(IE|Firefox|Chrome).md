@@ -7,7 +7,7 @@
 **Remark**<br />
 - GetBrowsers.ps1 can be executed **`Local`** or **`Remotely`** (user choice)<br />
 - GetBrowsers.ps1 can be executed outside meterpreter C2 Framework Project.<br /> But it depends of two binary.exe files to fully work. **`Get-Help ./GetBrowsers.ps1 -full`** can be used to access the cmdlet Comment_Based_Help to list all dependencies (Mandatory|Optional), Parameters (arguments available) and mutch more.  <br />
-- ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
+- ALL the Modules Used in this article does not require the Client to be executed with Admin Privs (**UserLand**)<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - GetBrowsers under meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
