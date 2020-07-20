@@ -15,8 +15,9 @@
 - [meterpeter - Enumerate IE|MsEdge Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-iemsedge-settings)<br />
 - [meterpeter - Enumerate Firefox Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-firefox-settings)<br />
 - [meterpeter - Enumerate Chrome Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-chrome-settings)<br />
-- [meterpeter - Enumerate ALL Browsers Addons](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#other-functions-available)<br />
-- [meterpeter - Leak ALL Browsers Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#other-functions-available)<br />
+- [meterpeter - Enumerate ALL Browsers Addons](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-all-browsers-addons)<br />
+- [meterpeter - Leak ALL Browsers Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#leak-all-browsers-credentials)<br />
+- [meterpeter - Other Modules Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#leak-all-browsers-credentials)<br />
 
 ---
 
@@ -103,6 +104,14 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 <br />
 
 ### Leak ALL Browsers Credentials
+
+1º - ...<br />
+
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
+---
+
+### Other Modules Available
 
 1º - ...<br />
 
