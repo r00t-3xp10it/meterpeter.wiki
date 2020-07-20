@@ -26,7 +26,7 @@
 ![1](https://user-images.githubusercontent.com/23490060/87965934-6e334800-cab4-11ea-930a-f54553800524.png)
 
 2º - Sellect meterpeter **'`browser`'** Module<br />
-This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remote system.
+This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remote system (**`$env:TMP`**).
 ![2](https://user-images.githubusercontent.com/23490060/87965963-7b503700-cab4-11ea-8f46-83c9f85bd0e0.png)
 
 3º - Access GetBrowsers.ps1 cmdlet Comment_Based_Help
