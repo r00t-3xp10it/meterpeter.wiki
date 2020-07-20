@@ -56,8 +56,9 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 ### Enumerate IE|MsEdge Settings
 
-1º - ...<br />
-
+1º - ./GetBrowsers.ps1 -IE<br />
+![8](https://user-images.githubusercontent.com/23490060/87978809-f15e9900-cac8-11ea-9492-55d1c4c0979d.png)
+![9](https://user-images.githubusercontent.com/23490060/87978900-20750a80-cac9-11ea-8719-eba103b39d22.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
 ---
