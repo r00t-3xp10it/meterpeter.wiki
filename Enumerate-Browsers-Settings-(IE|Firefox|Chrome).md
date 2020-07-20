@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-**[GetBrowsers.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/GetBrowsers.ps1)** meterpreter post-exploitation module was developed in order to allow the attacker to list installed browsers settings sutch as: HomePage, Browsers Versions, Accepted Language, Download Directorys, History, Bookmarks, Extentions, StartPage, Stored Credentials **[url] [enigma0x3 - phishing for credentials](http://enigma0x3.net/2015/01/21/phishing-for-credentials-if-you-want-it-just-ask)**<br /><br />
+**[GetBrowsers.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/GetBrowsers.ps1)** meterpreter post-exploitation module was developed in order to allow the attacker to list installed browsers settings sutch as: HomePage, Browsers Versions, Accepted Languages, Download Directorys, History, Favorites, Bookmarks, Extentions, StartPage, Stored Credentials, etc .. **[url] [enigma0x3 - phishing for credentials](http://enigma0x3.net/2015/01/21/phishing-for-credentials-if-you-want-it-just-ask)**<br /><br />
 
 
 **Remark**<br />
