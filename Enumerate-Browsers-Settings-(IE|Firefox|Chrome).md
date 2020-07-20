@@ -31,6 +31,7 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 3º - Access GetBrowsers.ps1 cmdlet Comment_Based_Help
 ![3](https://user-images.githubusercontent.com/23490060/87966001-899e5300-cab4-11ea-8a29-0f8543455bf3.png)
+![5](https://user-images.githubusercontent.com/23490060/87966834-c1f26100-cab5-11ea-9aa9-0477f7de7ce8.png)
 
 4º - List ALL GetBrowsers.ps1 cmdlet Parameters available (arguments)
 ![4](https://user-images.githubusercontent.com/23490060/87966024-94f17e80-cab4-11ea-91db-b1583e0ed8cd.png)
