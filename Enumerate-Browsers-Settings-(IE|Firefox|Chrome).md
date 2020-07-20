@@ -10,7 +10,11 @@
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
-- [meterpeter - GetBrowsers under meterpeter C2](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-installed-browsers)
+- [meterpeter - GetBrowsers under meterpeter C2](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
+- [meterpeter - Enumerate IE|MsEdge Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
+- [meterpeter - Enumerate Firefox Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
+- [meterpeter - Enumerate Chrome Settings](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
+- [meterpeter - Other functions available](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
 
 ---
 
