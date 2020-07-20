@@ -106,7 +106,11 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 ### Leak ALL Browsers Credentials
 
-1º - ...<br />
+1º - ./GetBrowsers.ps1 -CREDS<br />
+![20](https://user-images.githubusercontent.com/23490060/87981417-22d96380-cacd-11ea-8b8f-991ff21d683d.png)
+![21](https://user-images.githubusercontent.com/23490060/87981578-60d68780-cacd-11ea-9a9d-c71309ea879e.png)
+![22](https://user-images.githubusercontent.com/23490060/87981744-a09d6f00-cacd-11ea-96cb-801ff3d5a1f2.png)
+![23](https://user-images.githubusercontent.com/23490060/87981871-d8a4b200-cacd-11ea-9211-d92af8d3edbe.png)
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
