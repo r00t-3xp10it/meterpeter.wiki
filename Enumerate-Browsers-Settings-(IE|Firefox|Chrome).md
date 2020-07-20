@@ -5,7 +5,7 @@
 
 
 **Remark**<br />
-- **[GetBrowsers.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/GetBrowsers.ps1)** can be used outside the meterpreter Framework,<br /> but it depends of two binary.exe files to fully work. (**`PS C:\> Get-Help ./GetBrowsers.ps1 -full`**) can be used to access cmdlet comment based help <br />
+- **[GetBrowsers.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/GetBrowsers.ps1)** can be used outside the meterpreter Framework,<br /> but it depends of two binary.exe files to fully work. (**`PS C:\> Get-Help ./GetBrowsers.ps1 -full`**) can be used to access cmdlet comment based help to list all dependencies (Mandatory|Optional), Parameters (arguments available) and many more info.  <br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs<br /><br />
 
 **Article Quick Jump List**<br />
