@@ -16,7 +16,7 @@
 
 <br />
 
-### Phish for Credentials
+### Enumerate Installed Browsers
 
 1º - Sellect meterpeter **'`PostExploit`'** Module
 ![1](https://user-images.githubusercontent.com/23490060/82624209-e6c37880-9bd9-11ea-9469-b5bd619cb1de.png)
