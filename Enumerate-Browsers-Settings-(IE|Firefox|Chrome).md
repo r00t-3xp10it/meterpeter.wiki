@@ -46,8 +46,8 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 ### Fast Recon (browsers, versions and interfaces)
 
-1º - ...<br />
-
+1º - ./GetBrowsers.ps1 -RECON<br />
+![7](https://user-images.githubusercontent.com/23490060/87968610-9ae95e80-cab8-11ea-9b47-1d5a024c5fbb.png)
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
 ---
