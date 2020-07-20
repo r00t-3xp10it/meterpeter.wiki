@@ -130,7 +130,8 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 ![26](https://user-images.githubusercontent.com/23490060/87985853-33410c80-cad4-11ea-9e0f-42822f1469f3.png)
 
 3º - ./GetBrowsers.ps1 -CLEAN<br />
-
+![27](https://user-images.githubusercontent.com/23490060/87986509-1c4eea00-cad5-11ea-9b5b-506cc675cf3f.png)
+![28](https://user-images.githubusercontent.com/23490060/87986593-3c7ea900-cad5-11ea-9320-87187f4157be.png)
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
