@@ -67,7 +67,11 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 
 ### Enumerate Firefox Settings
 
-1º - ...<br />
+1º - ./GetBrowsers.ps1 -FIREFOX<br />
+![10](https://user-images.githubusercontent.com/23490060/87979184-924d5400-cac9-11ea-84a5-101a0d52eed9.png)
+![11](https://user-images.githubusercontent.com/23490060/87979273-b1e47c80-cac9-11ea-8ae8-5110adfc7d06.png)
+![12](https://user-images.githubusercontent.com/23490060/87979501-10a9f600-caca-11ea-8c7e-7ed264fb24b8.png)
+![13](https://user-images.githubusercontent.com/23490060/87979718-65e60780-caca-11ea-856c-6fce0595721d.png)
 
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
