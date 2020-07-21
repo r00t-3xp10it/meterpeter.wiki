@@ -141,10 +141,11 @@ OR => if we wish to store the logfile <=
 2º - ./GetBrowsers.ps1 -SCAN 135,137,445<br />
 ![25](https://user-images.githubusercontent.com/23490060/87985486-9c745000-cad3-11ea-880e-5f7bec360b4c.png)
 
-**If none value its input after -SCAN then the most commonly hacked ports will be scanned**
+**If none value its input after -SCAN parameter, then the most commonly hacked ports will be scanned**
 ![26](https://user-images.githubusercontent.com/23490060/87985853-33410c80-cad4-11ea-9e0f-42822f1469f3.png)
 
 3º - ./GetBrowsers.ps1 -CLEAN<br />
+This Function will delete all temporary browser files (IE|MsEdge|Firefox|Chrome) to clean tracks.
 ![27](https://user-images.githubusercontent.com/23490060/87986509-1c4eea00-cad5-11ea-9b5b-506cc675cf3f.png)
 ![28](https://user-images.githubusercontent.com/23490060/87986593-3c7ea900-cad5-11ea-9320-87187f4157be.png)
 
