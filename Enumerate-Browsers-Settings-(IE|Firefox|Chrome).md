@@ -111,10 +111,10 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 ![20](https://user-images.githubusercontent.com/23490060/87981417-22d96380-cacd-11ea-8b8f-991ff21d683d.png)<br /><br />
 
 In order to Leak Plaintext credentials **[DarkRCovery.exe](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/DarkRCovery.exe)** (by 0xyg3n) must be uploaded to target **`$env:TMP`** Local|Remote folder ..<br /> meterpeter will **NOT** auto-upload the binary, but **`:meterpeter>`** Prompt can be used to upload the required binary.
-![non](https://user-images.githubusercontent.com/23490060/88004687-6fd62d80-caff-11ea-857a-e1c1ebe71c1e.png)<br />
+![non](https://user-images.githubusercontent.com/23490060/88004687-6fd62d80-caff-11ea-857a-e1c1ebe71c1e.png)<br /><br />
 
-**Example: Step-By-Step**<br />
-**Remark:** Use **`:meterpeter> pwd`** to check **Client** working directory (client working dir is were the upload goes)..<br />
+**Example:**<br />
+**Remark:** Use **`:meterpeter> pwd`** to check **Client** working directory (client working directory is were the upload ends)..<br />
 ```
 :meterpeter> upload
  - Upload Local File: mimiRatz\DarkRCovery.exe
