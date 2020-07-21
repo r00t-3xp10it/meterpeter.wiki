@@ -10,10 +10,6 @@
 - GetBrowsers.ps1 dependencies (the two binarys.exe) requires to be uploaded to **`$env:TMP`** for GetBrowsers to use them.<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs (**`UserLand`**)<br /><br />
 
-**Optional Dependencies**<br />
-[mozlz4-win32.exe => Used to convert firefox bookmarks files from: .jsonlz4 To: .json](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/mozlz4-win32.exe)<br />
-[DarkRCovery.exe => Used to decrypt firefox|chrome browser stored credentials to plain text](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/DarkRCovery.exe)<br /><br />
-
 **Article Quick Jump List**<br />
 - [meterpeter - GetBrowsers under meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
 - [meterpeter - GetBrowsers Fast Recon](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#fast-recon-browsers-versions-and-interfaces)<br />
@@ -23,6 +19,7 @@
 - [meterpeter - Enumerate ALL Browsers Addons](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-all-browsers-addons)<br />
 - [meterpeter - Leak ALL Browsers Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#leak-all-browsers-credentials)<br />
 - [meterpeter - Other Modules Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#other-modules-available)<br />
+- [GetBrowsers.ps1 - Optional Dependencies](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#other-modules-available)<br />
 
 ---
 
@@ -154,6 +151,14 @@ This Function will delete all temporary browser files (IE|MsEdge|Firefox|Chrome)
 ![27](https://user-images.githubusercontent.com/23490060/87986509-1c4eea00-cad5-11ea-9b5b-506cc675cf3f.png)
 ![28](https://user-images.githubusercontent.com/23490060/87986593-3c7ea900-cad5-11ea-9320-87187f4157be.png)
 
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
+---
+
+### GetBrowsers.ps1 Optional Dependencies
+
+[mozlz4-win32.exe => Used to convert firefox bookmarks files from: .jsonlz4 To: .json](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/mozlz4-win32.exe)<br />
+[DarkRCovery.exe => Used to decrypt firefox|chrome browser stored credentials to plain text](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/DarkRCovery.exe)<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
 ---
