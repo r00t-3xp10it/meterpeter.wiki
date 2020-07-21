@@ -109,6 +109,9 @@ This Module will upload **`GetBrowsers.ps1`** and **`mozlz4-win32.exe`** to remo
 1º - ./GetBrowsers.ps1 -CREDS<br />
 ![19](https://user-images.githubusercontent.com/23490060/87981347-076e5880-cacd-11ea-93b4-8b929c599d2b.png)
 ![20](https://user-images.githubusercontent.com/23490060/87981417-22d96380-cacd-11ea-8b8f-991ff21d683d.png)
+
+In order to Leak Plaintext credentials **[DarkRCovery.exe](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/DarkRCovery.exe)** must be uploaded to target **`$env:TMP`** remote folder for GetBrowsers.ps1 be abble to execute it ..
+
 ![21](https://user-images.githubusercontent.com/23490060/87981578-60d68780-cacd-11ea-9a9d-c71309ea879e.png)
 ![22](https://user-images.githubusercontent.com/23490060/87981744-a09d6f00-cacd-11ea-96cb-801ff3d5a1f2.png)
 ![23](https://user-images.githubusercontent.com/23490060/87981871-d8a4b200-cacd-11ea-9211-d92af8d3edbe.png)
