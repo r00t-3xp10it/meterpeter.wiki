@@ -19,7 +19,7 @@
 - [meterpeter - Enumerate ALL Browsers Addons](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#enumerate-all-browsers-addons)<br />
 - [meterpeter - Leak ALL Browsers Credentials](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#leak-all-browsers-credentials)<br />
 - [meterpeter - Other Modules Available](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#other-modules-available)<br />
-- [GetBrowsers.ps1 - Optional Dependencies](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#other-modules-available)<br />
+- [GetBrowsers.ps1 - Optional Dependencies](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsersps1-optional-dependencies)<br />
 
 ---
 
@@ -155,10 +155,12 @@ This Function will delete all temporary browser files (IE|MsEdge|Firefox|Chrome)
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
 ---
 
+<br />
+
 ### GetBrowsers.ps1 Optional Dependencies
 
-[mozlz4-win32.exe => Used to convert firefox bookmarks files from: .jsonlz4 To: .json](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/mozlz4-win32.exe)<br />
-[DarkRCovery.exe => Used to decrypt firefox|chrome browser stored credentials to plain text](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/DarkRCovery.exe)<br />
+**[mozlz4-win32.exe](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/mozlz4-win32.exe)** => Used to convert firefox bookmarks files from: .jsonlz4 To: .json<br />
+**[DarkRCovery.exe](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/DarkRCovery.exe)** => Used to decrypt firefox|chrome browser stored credentials to plain text<br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#description)**<br />
 ---
