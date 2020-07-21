@@ -7,6 +7,7 @@
 **Remark**<br />
 - GetBrowsers.ps1 can be executed **`Local`** or **`Remotely`** (user choice)<br />
 - GetBrowsers.ps1 can be executed outside meterpreter C2 Framework Project.<br /> But it depends of two binary.exe files to fully work. **`Get-Help ./GetBrowsers.ps1 -full`** can be used to access the cmdlet Comment_Based_Help to list all dependencies (Mandatory|Optional), Parameters (arguments available) and mutch more.  <br />
+- GetBrowsers.ps1 dependencies (the two binarys.exe) requires to be uploaded to **`$env:TMP`** for GetBrowsers to use them.<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs (**`UserLand`**)<br /><br />
 
 **Article Quick Jump List**<br />
