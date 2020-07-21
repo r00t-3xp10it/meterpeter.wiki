@@ -10,6 +10,10 @@
 - GetBrowsers.ps1 dependencies (the two binarys.exe) requires to be uploaded to **`$env:TMP`** for GetBrowsers to use them.<br />
 - ALL the Modules Used in this article does not require the Client to be executed with Admin Privs (**`UserLand`**)<br /><br />
 
+**Optional Dependencies**<br />
+[mozlz4-win32.exe => Used to convert firefox bookmarks files from: .jsonlz4 To: .json](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/mozlz4-win32.exe)<br />
+[DarkRCovery.exe => Used to decrypt firefox|chrome browser stored credentials to plain text](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/DarkRCovery.exe)<br /><br />
+
 **Article Quick Jump List**<br />
 - [meterpeter - GetBrowsers under meterpeter](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsers-under-meterpeter-c2)<br />
 - [meterpeter - GetBrowsers Fast Recon](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#fast-recon-browsers-versions-and-interfaces)<br />
