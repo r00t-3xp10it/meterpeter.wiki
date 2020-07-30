@@ -6,7 +6,7 @@ Project **[`meterpeter`](https://github.com/r00t-3xp10it/meterpeter)** comes equ
 
 
 ### Why 'convert' the Client.ps1 to standalone executable?
-From the perspective of pentesting, it is difficult to convince the target user to execute any type of script [.ps1 | .bat .py | etc ]<br />on your machines without looking suspicious, thats the reason why we tend to compile this kind of scripts to standalone executables. **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** its not perfect .. Because it does not 'really compile' the powershell script, but ratter creates one **`C++`** program thats going to be 'compiled' with the help of **`.NET`** framework ..
+From the perspective of pentesting, it is difficult to convince the target user to execute any type of script [.ps1 | .bat .py | etc ]<br />on your machines without looking suspicious, thats the reason why we tend to compile this kind of scripts to standalone executables. **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** its not perfect .. Because it does not 'really compile' the powershell script, but ratter creates one **`C++`** program thats going to be 'compiled' with the help of **`.NET`** framework, Thats triggers all kind of issues working remotelly. 
 
 <br /><br />
 
