@@ -16,7 +16,8 @@ on your machines without looking suspicious, that's the reason why we tend to co
 <br /><br />
 
 **Article Quick Jump List**<br />
-- [GetBrowsers.ps1 - Optional Dependencies](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome)#getbrowsersps1-optional-dependencies)<br />
+- [meterpeter - Auto-Compile Function](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter-auto-compile-function)<br />
+- [meterpeter - Migrate to a stable connection](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter-auto-compile-function)<br />
 
 ---
 
