@@ -23,7 +23,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ---
 
-### PS2EXE - Manually-Compile Client
+### PS2EXE - Manually Compile Client
 
 
 ---
