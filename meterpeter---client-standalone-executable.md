@@ -9,7 +9,7 @@ From the perspective of pentesting, it is difficult to convince the target user 
 on your machines without looking suspicious, that's the reason why we tend to compile this kind of scripts to standalone executables. **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** its not perfect .. Because it does not 'really compile' the powershell script, but ratter creates one **`C++`** program that's going to be 'compiled' with the help of **`.NET`** framework, Thats triggers all kind of issues working remotelly.<br /><br />
 
 **Remark**<br />
-- **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** **auto-compile** function only works on Windows flavors.<br />
+- **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** **auto-compile** function only works on Windows flavors (attacker)<br />
 - **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** created standalone executable triggers issues working remotelly
 <br /><br />
 
