@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-Project **[`meterpeter`](https://github.com/r00t-3xp10it/meterpeter)** comes equipped with **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** (by Ingo Karstein | MScholtes) that allows the attacker to '**compile**' the Client.ps1 created by the meterpeter C2 into an executables (.exe), But it will **not** try for any means to 'deliver' it.<br />That task must be manualy performed by the attacker.<br /><br />
+Project **[`meterpeter`](https://github.com/r00t-3xp10it/meterpeter)** comes equipped with **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** (by Ingo Karstein | MScholtes) that allows the attacker to '**compile**' the Client.ps1 created by the meterpeter C2 into an executables (.exe), But it will **not** try for any means to 'deliver' it.<br />That task must be manualy performed by the attacker. But this WIKI will explain how to auto-compile the Client created by meterpeter C2 into one executable, how to migrate from binary.exe to a stable connection,etc ..<br /><br />
 
 
 
