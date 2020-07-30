@@ -24,6 +24,10 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### PS2EXE - Manually Compile Client
 
+- 1º - Use meterpeter C2 to create the **Client.ps1** reverse shell
+![1](https://user-images.githubusercontent.com/23490060/88956470-510d2f00-d295-11ea-980c-d1a9d04328cb.png)
+
+- 2º - 
 
 ---
 
