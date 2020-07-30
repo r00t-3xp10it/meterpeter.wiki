@@ -6,7 +6,7 @@ Project **[`meterpeter`](https://github.com/r00t-3xp10it/meterpeter)** comes equ
 
 
 ### Why 'convert' the Client.ps1 to standalone executable?
-From an pentesting perspective its hard to convice the target user to execute any kind of scripts [ .ps1 | .bat | .py | etc ] on there machines without sounding suspicious,
+From the perspective of pentesting, it is difficult to convince the target user to execute any type of script [.ps1 | .bat .py | etc ] on your machines without looking suspicious, thats the reason why we tend to compile this kind of scripts to standalone executables.
 
 <br /><br />
 
