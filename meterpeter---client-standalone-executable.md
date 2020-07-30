@@ -1,11 +1,12 @@
 <br />
 
 ### Description
-Project **[`meterpeter`](https://github.com/r00t-3xp10it/meterpeter)** comes equipped with **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** (by Ingo Karstein | MScholtes) that allows the attacker to '**compile**' the Client.ps1 created by the meterpeter C2 into an standalone executable (.exe), But it will **not** try for any means to 'deliver' it<br /> That task must be manualy performed by the attacker.<br /><br />
+Project **[`meterpeter`](https://github.com/r00t-3xp10it/meterpeter)** comes equipped with **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** (by Ingo Karstein | MScholtes) that allows the attacker to '**compile**' the Client.ps1 created by the meterpeter C2 into an standalone executable (.exe), But it will **not** try for any means to 'deliver' it.<br />That task must be manualy performed by the attacker.<br /><br />
 
 
 
 ### Why 'convert' the Client.ps1 to standalone executable?
+From an pentesting perspective its hard to convice the target user to execute any kind of scripts [ .ps1 | .bat | .py | etc ] on there machines without sounding suspicious,
 
 <br /><br />
 
