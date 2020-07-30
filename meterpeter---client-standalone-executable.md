@@ -1,7 +1,7 @@
 <br />
 
 ### Description
-**[GetBrowsers.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/GetBrowsers.ps1)** meterpreter post-exploitation module was developed in order to allow the attacker to list installed browsers settings sutch as: HomePage, Browsers Versions, Accepted Languages, Download Directorys, History, Bookmarks, Extentions, Start Page, Stored Credentials (Encrypted|PlainText), Clean browsers cached files, display browser process PID|Start-Time, etc.<br /><br />
+Project meterpeter comes equipped with **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** (by Ingo Karstein | MScholtes) that allows the attacker to '**compile**' the Client.ps1 created by the meterpeter into an standalone executable (.exe)<br /><br />
 
 
 **Remark**<br />
