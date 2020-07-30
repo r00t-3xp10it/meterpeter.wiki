@@ -29,12 +29,12 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 <br />
 
-### meterpeter **`auto-compile`** function
+### meterpeter auto-compile function
 
 ---
 
 <br />
 
-### Migrate from Client.exe process to a stable connection
+### meterpeter migrate from Client.exe to a stable connection
 
 ---
