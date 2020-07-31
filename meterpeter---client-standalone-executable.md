@@ -22,7 +22,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### PS2EXE - Manually Compile Client
 
-  - **Description:** This section will explain how to use **`PS2EXE`** to 'convert' Client.ps1 created by meterpeter C2 (or any other powershell scripts) into an standalone executable.
+  - **Description:** This section will explain how to use **`PS2EXE`** (By: Ingo Karstein|MScholtes) to 'convert' Client.ps1 created by meterpeter C2 (or any other powershell scripts) into an standalone executable.<br />
 
 1º - Use meterpeter C2 to create the **`Client.ps1`** reverse shell.
 ![1](https://user-images.githubusercontent.com/23490060/88958012-bf52f100-d297-11ea-8f2a-ea8a4dba0d5e.png)<br /><br />
@@ -48,6 +48,8 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### meterpeter - Auto-Compile function
 
+  - **Description:** This section will explain how to use **`PS2EXE`** (By: Ingo Karstein|MScholtes) to 'convert' Client.ps1 created by meterpeter C2 (or any other powershell scripts) into an standalone executable.<br />
+
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script)
 ![one](https://user-images.githubusercontent.com/23490060/88992917-72ddd480-d2dc-11ea-8db2-96d2ccdf6ccb.png)<br /><br />
 
@@ -69,6 +71,9 @@ on your machines without looking suspicious, that's the reason why we tend to co
 <br />
 
 ### meterpeter - Migrate from Client.exe to a stable connection<br />
+
+  - **Description:** This section will explain how to use **`PS2EXE`** (By: Ingo Karstein|MScholtes) to 'convert' Client.ps1 created by meterpeter C2 (or any other powershell scripts) into an standalone executable.<br />
+
 1º - **`:meterpeter> upload`**<= upload Client.ps1 to TMP folder<br />
 2º - **` - Upload Local File: Update-KB4524147.ps1`**<= upload Client.ps1 to TMP folder<br />
 3º - **`:meterpeter:Adv:Task> create`**<= Create a new task<br />
