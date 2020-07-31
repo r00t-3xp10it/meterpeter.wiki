@@ -48,7 +48,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### meterpeter - Auto-Compile function
 
-  - **Description:** ...<br />
+  - **Description:** ...<br /><br />
 
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script)
 ![one](https://user-images.githubusercontent.com/23490060/88992917-72ddd480-d2dc-11ea-8db2-96d2ccdf6ccb.png)<br /><br />
@@ -73,7 +73,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 ### meterpeter - Migrate from Client.exe to a stable connection<br />
 
   - **Description:** ...<br />
-    - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under baterie usage.
+    - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under baterie usage.<br /><br />
 
 1º - **`:meterpeter> upload`**<= Use meterpeter upload function.<br />
 2º - **` - Upload Local File: Update-KB4524147.ps1`**<= upload Client.ps1 to TMP folder<br /><br />
