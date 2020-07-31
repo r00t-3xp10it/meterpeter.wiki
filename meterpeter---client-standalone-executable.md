@@ -63,7 +63,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 **OR:** Compress Update-KB4524147.exe befor deliver it. `Compress-Archive -LiteralPath Update-KB4524147.exe -DestinationPath Update-KB4524147.zip -Force`
 ![5](https://user-images.githubusercontent.com/23490060/88976589-339b8d80-d2b4-11ea-8274-0c7aa76461ab.png)<br /><br />
 
-5º - Execute Update-KB4524147.exe (**`remote`**) to recive the connection back<br />
+5º - Execute Update-KB4524147.exe (**`remote`**) to recive the connection back on meterpeter C2 server.<br />
 ![7](https://user-images.githubusercontent.com/23490060/88976928-da802980-d2b4-11ea-98db-26a6b61e17f5.png)<br /><br />
 
 ---
