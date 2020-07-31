@@ -47,7 +47,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 ### meterpeter - Auto-Compile function
 
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**
-![1](https://user-images.githubusercontent.com/23490060/88975455-1ebdfa80-d2b2-11ea-84c1-dff1cfd1cd88.png)<br /><br />
+![one](https://user-images.githubusercontent.com/23490060/88992917-72ddd480-d2dc-11ea-8db2-96d2ccdf6ccb.png)<br /><br />
 
 2º - execute **`meterpeter.ps1`** to create both files (Client.ps1 and Client.exe)
 ![3](https://user-images.githubusercontent.com/23490060/88975948-15815d80-d2b3-11ea-86f5-6c579c39ec5e.png)<br /><br />
