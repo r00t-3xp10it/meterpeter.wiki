@@ -79,10 +79,10 @@ on your machines without looking suspicious, that's the reason why we tend to co
 ### meterpeter - Migrate from Client.exe to a stable connection<br />
 
   - **Description:** As explained at the **[`beginning`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)** of this wiki the executable created by **`PS2EXE`** is prone to malfunctions. To prevent this kind of issues this section explains how to **'migrate'** from Client.exe process to a more stable connection.<br />
-  - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under battery usage.<br />
+  - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under battery Mode.<br />
 ![err](https://user-images.githubusercontent.com/23490060/88999706-3070c380-d2ed-11ea-88af-2567ef85967d.png)<br /><br /><br />
 
-1º - Use **`:meterpeter> upload`** to upload the Client.ps1 to remote $env:TMP directory.<br />
+1º - Use **`:meterpeter> upload`** to upload the Client.ps1 to remote **`$env:TMP`** directory.<br />
 ![1](https://user-images.githubusercontent.com/23490060/89056063-54ff8680-d353-11ea-9899-2bfedaf03ea4.png)<br /><br />
 
 2º - Use **`:meterpeter:Adv:Task> create`** to create a task to exec our Client.ps1<br />
@@ -92,7 +92,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 3º - **`:meterpeter> exit`** <= Exit meterpeter C2 and put it on Listenner Mode (use the same **`IP|Port|Obfuscation`**)<br />
 ![done](https://user-images.githubusercontent.com/23490060/89058164-c0972300-d356-11ea-91be-5b2c037fc54d.png)<br /><br />
 
-4º - After One minute of waiting ... we get the Client.ps1 connection back.<br />
+4º - After **One minute** of waiting ... we get the Client.ps1 connection back.<br />
 ![7](https://user-images.githubusercontent.com/23490060/88976928-da802980-d2b4-11ea-98db-26a6b61e17f5.png)<br /><br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)**<br />
