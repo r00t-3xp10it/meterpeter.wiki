@@ -98,3 +98,21 @@ on your machines without looking suspicious, that's the reason why we tend to co
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)**<br />
 
 ---
+
+
+<br />
+
+### meterpeter - Delete remote Task<br />
+
+  - **Description:** This section explain how to delete the task used to **[`migrate`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)** to a stable connection.<br /><br /><br />
+
+1º - Use **`:meterpeter:Adv:Task> check`** to check Task Name.<br />
+![2](https://user-images.githubusercontent.com/23490060/89056372-d3f4bf00-d353-11ea-8241-36d20e24cc15.png)<br /><br />
+
+2º - Use **`:meterpeter:Adv:Task> delete`** to delete the remote Task by is display name.<br />
+![done](https://user-images.githubusercontent.com/23490060/89058164-c0972300-d356-11ea-91be-5b2c037fc54d.png)<br /><br />
+
+
+- **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)**<br />
+
+---
