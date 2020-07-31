@@ -54,10 +54,11 @@ on your machines without looking suspicious, that's the reason why we tend to co
 2º - execute **`meterpeter.ps1`** to create both files (Client.ps1 and Client.exe)
 ![3](https://user-images.githubusercontent.com/23490060/88975948-15815d80-d2b3-11ea-86f5-6c579c39ec5e.png)
 
-3º - Copy **`Update-KB4524147.exe`** to **`C:\Users\pedro\AppData\Local\webroot\`** (webroot directory)
+3º - Copy **`Update-KB4524147.exe`** to **`C:\Users\pedro\AppData\Local\webroot\`** (webroot directory)<br />
 ![4](https://user-images.githubusercontent.com/23490060/88976291-b3752800-d2b3-11ea-8192-87391be3340c.png)
 
 4º - Deliver Update-KB4524147.exe => `http://192.168.1.72:8083/Update-KB4524147.exe`
+**OR:** Compress Update-KB4524147.exe befor deliver it. `Compress-Archive -LiteralPath Update-KB4524147.exe -DestinationPath Update-KB4524147.zip -Force`
 ![5](https://user-images.githubusercontent.com/23490060/88976589-339b8d80-d2b4-11ea-8274-0c7aa76461ab.png)
 
 5º - Execute Update-KB4524147.exe to recive the connection back<br />
