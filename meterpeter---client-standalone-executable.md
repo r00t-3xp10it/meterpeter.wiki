@@ -78,7 +78,8 @@ on is machines without looking suspicious, that's the reason why we tend to comp
 ### meterpeter - Migrate from Client.exe to a stable connection<br />
 
   - **Description:** ...<br />
-    - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under battery usage.<br /><br />
+    - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under battery usage.<br />
+![err](https://user-images.githubusercontent.com/23490060/88999706-3070c380-d2ed-11ea-88af-2567ef85967d.png)<br /><br />
 
 1º - **`:meterpeter> upload`**<= Use meterpeter upload function.<br />
 2º - **` - Upload Local File: Update-KB4524147.ps1`**<= upload Client.ps1 to TMP folder<br /><br />
