@@ -59,7 +59,7 @@ on is machines without looking suspicious, that's the reason why we tend to comp
 2º - execute **`meterpeter.ps1`** to create both files (Client.ps1 and Client.exe)
 ![3](https://user-images.githubusercontent.com/23490060/88975948-15815d80-d2b3-11ea-86f5-6c579c39ec5e.png)<br /><br />
 
-3º - meterpeter Auto-Compile function will **`zip`** the standalone executable<br />
+3º - meterpeter Auto-Compile function will **`zip`** the standalone executable for you.<br />
 ![att](https://user-images.githubusercontent.com/23490060/89054769-47e19800-d351-11ea-8298-d3545f490e89.png)<br /><br />
 
 4º - Deliver Update-KB4524147.zip => `http://192.168.1.72:8083/Update-KB4524147.zip`
