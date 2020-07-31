@@ -80,7 +80,7 @@ on is machines without looking suspicious, that's the reason why we tend to comp
 
   - **Description:** ...<br />
     - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under battery usage.<br />
-![err](https://user-images.githubusercontent.com/23490060/88999706-3070c380-d2ed-11ea-88af-2567ef85967d.png)<br /><br />br />
+![err](https://user-images.githubusercontent.com/23490060/88999706-3070c380-d2ed-11ea-88af-2567ef85967d.png)<br /><br /><br />
 
 1º - Use **`:meterpeter> upload`** to upload the Client.ps1 to remote $env:TMP directory.<br />
 ![1](https://user-images.githubusercontent.com/23490060/89056063-54ff8680-d353-11ea-9899-2bfedaf03ea4.png)<br /><br />
