@@ -78,7 +78,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### meterpeter - Migrate from Client.exe to a stable connection<br />
 
-  - **Description:** ...<br />
+  - **Description:** As explained at the **[`beginning`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)** of this wiki the executable created by PS2EXE is prone to malfunctions. To prevent that kind of issues this section explains how to 'migrate' from binary.exe (Client.exe) to a stable connection (Client.ps1 its malfuction free).<br /><br />
     - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under battery usage.<br />
 ![err](https://user-images.githubusercontent.com/23490060/88999706-3070c380-d2ed-11ea-88af-2567ef85967d.png)<br /><br /><br />
 
