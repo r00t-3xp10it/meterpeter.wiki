@@ -59,14 +59,13 @@ on is machines without looking suspicious, that's the reason why we tend to comp
 2º - execute **`meterpeter.ps1`** to create both files (Client.ps1 and Client.exe)
 ![3](https://user-images.githubusercontent.com/23490060/88975948-15815d80-d2b3-11ea-86f5-6c579c39ec5e.png)<br /><br />
 
-3º - Copy **`Update-KB4524147.exe`** to **`C:\Users\pedro\AppData\Local\webroot\`** (webroot directory)<br />
-![4](https://user-images.githubusercontent.com/23490060/88976291-b3752800-d2b3-11ea-8192-87391be3340c.png)<br /><br />
+3º - meterpeter Auto-Compile function will **`zip`** the standalone executable<br />
+![att](https://user-images.githubusercontent.com/23490060/89054769-47e19800-d351-11ea-8298-d3545f490e89.png)<br /><br />
 
-4º - Deliver Update-KB4524147.exe => `http://192.168.1.72:8083/Update-KB4524147.exe`
-**OR:** Compress Update-KB4524147.exe befor deliver it. `Compress-Archive -LiteralPath Update-KB4524147.exe -DestinationPath Update-KB4524147.zip -Force`
+3º - Deliver Update-KB4524147.rar => `http://192.168.1.72:8083/Update-KB4524147.rar`
 ![5](https://user-images.githubusercontent.com/23490060/88976589-339b8d80-d2b4-11ea-8274-0c7aa76461ab.png)<br /><br />
 
-5º - Execute Update-KB4524147.exe (**`remote`**) to recive the connection back on meterpeter C2 server.<br />
+4º - Execute Update-KB4524147.exe (**`remote`**) to recive the connection back on meterpeter C2 server.<br />
 ![7](https://user-images.githubusercontent.com/23490060/88976928-da802980-d2b4-11ea-98db-26a6b61e17f5.png)<br /><br />
 
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)**<br />
