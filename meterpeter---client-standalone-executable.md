@@ -11,7 +11,7 @@ on is machines without looking suspicious, that's the reason why we tend to comp
 - **`$env:TMP`** its the Client Default Working Directory (remote|local)<br />
 - **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** created standalone executable (rat) migth trigger issues working remotelly.<br />
 - **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** **auto-compile** function its **'only'** available for Windows flavors (attacker)<br />
-- Its advice to **[`migrate`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)** from **`Client.exe`** remote process as soon as possible, because of malfunctions related to the 'convertion'.<br /><br />
+- Its advice to **[`migrate`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)** from **`Client.exe`** process as soon as possible, because of malfunctions related to the 'convertion'.<br /><br />
 
 **Article Quick Jump List**<br />
 - [meterpeter - Manually Compile Client](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#ps2exe---manually-compile-client)<br />
