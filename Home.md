@@ -23,7 +23,7 @@ Welcome to the meterpeter wiki!
 [18] [meterpeter - WSReset.exe **'Privilege Escalation'** (Client UserLand to NT/System)](https://github.com/r00t-3xp10it/meterpeter/wiki/WSReset.exe-Privilege-Escalation-(Client.ps1))<br />
 [19] [meterpeter - Phishing for Remote **`LogOn Credentials`** (PromptForCredential)](https://github.com/r00t-3xp10it/meterpeter/wiki/Phishing-For-Remote-LogOn-Credentials)<br />
 [20] [meterpeter - Enumerate Browsers Settings **`(IE|Firefox|Chrome)`**](https://github.com/r00t-3xp10it/meterpeter/wiki/Enumerate-Browsers-Settings-(IE%7CFirefox%7CChrome))<br />
-[21] [meterpeter - Client standalone executable convertion](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable)<br />
+[21] [meterpeter - Client standalone executable convertion **`(PS2EXE)`**](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable)<br />
 
 
 - **The full List of meterpeter Modules can be consulted [here:](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#meterpeter-server-available-modules)**<br />
