@@ -9,7 +9,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 **Remark**<br />
 - **`$env:TMP`** its the Client Default Working Directory (remote|local)<br />
-- **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** **auto-compile** function only works on Windows flavors (attacker)<br />
+- **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** **auto-compile** function its available for Windows flavors (attacker)<br />
 - **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** created standalone executable (rat) migth trigger issues working remotelly.<br /><br />
 
 **Article Quick Jump List**<br />
