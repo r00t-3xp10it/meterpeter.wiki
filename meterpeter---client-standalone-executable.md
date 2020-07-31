@@ -88,6 +88,7 @@ on is machines without looking suspicious, that's the reason why we tend to comp
 ![2](https://user-images.githubusercontent.com/23490060/89056372-d3f4bf00-d353-11ea-8241-36d20e24cc15.png)<br /><br />
 
 3º - **`:meterpeter> exit`** <= Exit meterpeter C2 and put it on Listenner Mode (use the same **`IP|Port|Obfuscation`**)<br />
+![done](https://user-images.githubusercontent.com/23490060/89058164-c0972300-d356-11ea-91be-5b2c037fc54d.png)<br /><br />
 
 4º - After One minute of waiting ... we get the Client.ps1 connection back.<br />
 ![7](https://user-images.githubusercontent.com/23490060/88976928-da802980-d2b4-11ea-98db-26a6b61e17f5.png)<br /><br />
