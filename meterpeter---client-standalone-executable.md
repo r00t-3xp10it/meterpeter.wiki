@@ -3,7 +3,6 @@
 ### Description
 Project **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** comes equipped with **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** (By: Ingo Karstein|MScholtes) that allows the attacker to '**compile**' the Client.ps1 created by the meterpeter C2 into an executable (.exe). But it will **not** try for any means to 'deliver' it. That task must be manually performed by the attacker. This WIKI also explains how to **auto-compile** the Client created by meterpeter C2 into one standalone executable, how to **manually** compile the Client.ps1, how to migrate from binary.exe process to a stable connection, etc ..<br /><br />
 
-
 ### Why 'convert' the Client.ps1 to standalone executable?
 From the perspective of pentesting, it is difficult to convince the target user to execute any type of script [ .ps1 | .bat | .py ]<br />
 on your machines without looking suspicious, that's the reason why we tend to compile this kind of scripts to standalone executables. **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** its not perfect .. Because it does not 'really compile' the powershell script, but ratter creates one **`C++`** program that's going to be 'compiled' with the help of **`.NET`** framework, That triggers all kind of issues working remotelly.<br /><br />
@@ -23,24 +22,23 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### PS2EXE - Manually Compile Client
 
-1º - Use meterpeter C2 to create the **Client.ps1** reverse shell
-![1](https://user-images.githubusercontent.com/23490060/88958012-bf52f100-d297-11ea-8f2a-ea8a4dba0d5e.png)
+1º - Use meterpeter C2 to create the **`Client.ps1`** reverse shell.
+![1](https://user-images.githubusercontent.com/23490060/88958012-bf52f100-d297-11ea-8f2a-ea8a4dba0d5e.png)<br /><br />
 
-2º - Copy the created Client.ps1 (Update-KB4524147.ps1) to PS2EXE Folder
-![2](https://user-images.githubusercontent.com/23490060/88957024-28396980-d296-11ea-8bab-529c6ac08b10.png)
+2º - Copy the created Client.ps1 (Update-KB4524147.ps1) to **`PS2EXE`** Folder.
+![2](https://user-images.githubusercontent.com/23490060/88957024-28396980-d296-11ea-8bab-529c6ac08b10.png)<br /><br />
 
-3º - Open Powershell terminal in PS2EXE directory
-![3](https://user-images.githubusercontent.com/23490060/88957534-e3620280-d296-11ea-8527-92500a383b77.png)
+3º - Open Powershell terminal in **`PS2EXE`** directory.
+![3](https://user-images.githubusercontent.com/23490060/88957534-e3620280-d296-11ea-8527-92500a383b77.png)<br /><br />
 
 4º - Use ps2exe.ps1 to compile the Client<br />
 ```
 .\ps2exe.ps1 -inputFile 'Update-KB4524147.ps1' -outputFile 'Update-KB4524147.exe' -iconFile 'meterpeter.ico' -title 'meterpeter binary file' -version '2.10.6' -description 'meterpeter binary file' -product 'meterpeter C2 Client' -company 'Microsoft Corporation' -copyright '©Microsoft Corporation. All Rights Reserved' -noConsole -noVisualStyles -noError
 ```
-![4](https://user-images.githubusercontent.com/23490060/88957901-8dda2580-d297-11ea-8a61-ee7f941a3bad.png)
+![4](https://user-images.githubusercontent.com/23490060/88957901-8dda2580-d297-11ea-8a61-ee7f941a3bad.png)<br /><br />
 
-5º - Now this standalone executable can be manually deliver to target<br />
-![5](https://user-images.githubusercontent.com/23490060/88958498-764f6c80-d298-11ea-93db-6db9bfa69e1f.png)
-
+5º - Now this standalone executable can be **`manually`** deliver to target host.<br />
+![5](https://user-images.githubusercontent.com/23490060/88958498-764f6c80-d298-11ea-93db-6db9bfa69e1f.png)<br /><br />
 
 ---
 
@@ -49,20 +47,20 @@ on your machines without looking suspicious, that's the reason why we tend to co
 ### meterpeter - Auto-Compile function
 
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**
-![1](https://user-images.githubusercontent.com/23490060/88975455-1ebdfa80-d2b2-11ea-84c1-dff1cfd1cd88.png)
+![1](https://user-images.githubusercontent.com/23490060/88975455-1ebdfa80-d2b2-11ea-84c1-dff1cfd1cd88.png)<br /><br />
 
 2º - execute **`meterpeter.ps1`** to create both files (Client.ps1 and Client.exe)
-![3](https://user-images.githubusercontent.com/23490060/88975948-15815d80-d2b3-11ea-86f5-6c579c39ec5e.png)
+![3](https://user-images.githubusercontent.com/23490060/88975948-15815d80-d2b3-11ea-86f5-6c579c39ec5e.png)<br /><br />
 
 3º - Copy **`Update-KB4524147.exe`** to **`C:\Users\pedro\AppData\Local\webroot\`** (webroot directory)<br />
-![4](https://user-images.githubusercontent.com/23490060/88976291-b3752800-d2b3-11ea-8192-87391be3340c.png)
+![4](https://user-images.githubusercontent.com/23490060/88976291-b3752800-d2b3-11ea-8192-87391be3340c.png)<br /><br />
 
 4º - Deliver Update-KB4524147.exe => `http://192.168.1.72:8083/Update-KB4524147.exe`
 **OR:** Compress Update-KB4524147.exe befor deliver it. `Compress-Archive -LiteralPath Update-KB4524147.exe -DestinationPath Update-KB4524147.zip -Force`
-![5](https://user-images.githubusercontent.com/23490060/88976589-339b8d80-d2b4-11ea-8274-0c7aa76461ab.png)
+![5](https://user-images.githubusercontent.com/23490060/88976589-339b8d80-d2b4-11ea-8274-0c7aa76461ab.png)<br /><br />
 
-5º - Execute Update-KB4524147.exe to recive the connection back<br />
-![7](https://user-images.githubusercontent.com/23490060/88976928-da802980-d2b4-11ea-98db-26a6b61e17f5.png)
+5º - Execute Update-KB4524147.exe (**`remote`**) to recive the connection back<br />
+![7](https://user-images.githubusercontent.com/23490060/88976928-da802980-d2b4-11ea-98db-26a6b61e17f5.png)<br /><br />
 
 ---
 
