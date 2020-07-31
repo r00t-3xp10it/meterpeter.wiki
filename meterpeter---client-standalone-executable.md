@@ -51,7 +51,7 @@ on is machines without looking suspicious, that's the reason why we tend to comp
 
 ### meterpeter - Auto-Compile function
 
-  - **Description:** ...<br /><br />
+  - **Description:** meterpreter users can use this function to **'automatically'** compile the client created by meterpeter C2 into a standalone executable (**.exe**)...<br /><br />
 
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script)
 ![one](https://user-images.githubusercontent.com/23490060/88992917-72ddd480-d2dc-11ea-8db2-96d2ccdf6ccb.png)<br /><br />
