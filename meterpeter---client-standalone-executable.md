@@ -109,7 +109,10 @@ on your machines without looking suspicious, that's the reason why we tend to co
 1º - Use **`:meterpeter:Adv:Task> check`** to check Task Name.<br />
 ![rel1](https://user-images.githubusercontent.com/23490060/89077193-88eda280-d379-11ea-9a2b-59dbda5e1c42.png)<br /><br />
 
-2º - Use **`:meterpeter:Adv:Task> delete`** to delete the remote Task by is display name.<br />
+2º - Use **`:meterpeter:Adv:Task> inform`** to retrieve remote task **detailed** information.<br />
+![edr](https://user-images.githubusercontent.com/23490060/89089724-9402fb80-d396-11ea-8ef5-d103ea4ed4b1.png)
+
+3º - Use **`:meterpeter:Adv:Task> delete`** to delete the remote Task by is **display name**.<br />
 ![rel2](https://user-images.githubusercontent.com/23490060/89077208-93a83780-d379-11ea-8f8d-1b92870ee0eb.png)<br /><br />
 
 
