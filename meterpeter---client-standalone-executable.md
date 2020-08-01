@@ -23,7 +23,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### PS2EXE - Manually Compile Client
 
-  - **Description:** This section will explain how to use **`PS2EXE`** (By: Ingo Karstein|MScholtes) to 'convert' the Client.ps1 created by meterpeter C2 (or any other powershell scripts that you wish to test) into an standalone executable (social engineering).<br /><br />
+  - **Description:** This section will explain how to use **`PS2EXE`** (By: Ingo Karstein|MScholtes) to 'convert' the Client.ps1 created by meterpeter C2 (or any other powershell scripts that you wish to test) into an standalone executable (For social engineering).<br /><br />
 
 1º - Use meterpeter C2 to create the **`Client.ps1`** reverse tcp shell.
 ![1](https://user-images.githubusercontent.com/23490060/88958012-bf52f100-d297-11ea-8f2a-ea8a4dba0d5e.png)<br /><br />
