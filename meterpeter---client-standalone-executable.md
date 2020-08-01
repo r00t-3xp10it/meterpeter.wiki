@@ -65,7 +65,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 3º - meterpeter **'Auto-Compile'** function will **`zip`** the standalone executable and place it on **`webroot`** directory for you.<br />
 ![att](https://user-images.githubusercontent.com/23490060/89054769-47e19800-d351-11ea-8298-d3545f490e89.png)<br /><br />
 
-4º - Deliver Update-KB4524147.zip => `http://192.168.1.72:8083/Update-KB4524147.zip`
+4º - Deliver Update-KB4524147.zip => `http://192.168.1.72:8083/Update-KB4524147.zip` (Update-KB4524147.exe Ziped)<br />
 ![att2](https://user-images.githubusercontent.com/23490060/89055564-7c098880-d352-11ea-9db0-fbd3271f5ef4.png)<br /><br />
 
 5º - Execute Update-KB4524147.exe (**`remote`**) to recive the connection back on meterpeter C2 server.<br />
