@@ -104,7 +104,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### meterpeter - Delete remote Task<br />
 
-  - **Description:** This section explain how to delete the task used to **[`migrate`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)** to a stable connection.<br /><br /><br />
+  - **Description:** This section explain how to delete the task used to **[`migrate`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)** to a stable connection.<br /><br />
 
 1º - Use **`:meterpeter:Adv:Task> check`** to check Task Name.<br />
 ![rel1](https://user-images.githubusercontent.com/23490060/89077193-88eda280-d379-11ea-9a2b-59dbda5e1c42.png)<br /><br />
