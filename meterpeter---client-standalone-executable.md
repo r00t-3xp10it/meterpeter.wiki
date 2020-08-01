@@ -78,7 +78,10 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 ### meterpeter - Migrate from Client.exe to a stable connection<br />
 
-  - **Description:** As explained at the **[`beginning`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)** of this wiki the executable created by **`PS2EXE`** is prone to malfunctions. To prevent this kind of issues this section explains how to **'migrate'** from Client.exe process to a more stable connection.<br /><br />
+  - **Description:** As explained at the **[`beginning`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)** of this wiki the executable created by **`PS2EXE`** is prone to malfunctions. To prevent this kind of issues this section explains how to **'migrate'** from Client.exe process to a more stable connection.<br />
+  - **Remark:** The next screenshot shows some of the things that can go wrong using the 'converted' standalone executable remotelly.<br />
+      One of his default behavior its to replace all **echo** calls by **msgBoxs** (this behavior its not good under attacker perspective).<br /> 
+![binerror](https://user-images.githubusercontent.com/23490060/89090010-2657cf00-d398-11ea-9a68-f562d3b43df8.png)<br /><br />
   - **Remark:** **[`Schtasks.exe`](https://docs.microsoft.com/en-us/windows/win32/taskschd/schtasks)** in some systems its configurated to **NOT** run tasks under battery Mode.<br />
 ![err](https://user-images.githubusercontent.com/23490060/88999706-3070c380-d2ed-11ea-88af-2567ef85967d.png)<br /><br /><br />
 
