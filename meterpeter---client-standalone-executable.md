@@ -95,6 +95,8 @@ on your machines without looking suspicious, that's the reason why we tend to co
 4º - After **'One minute'** of waiting ... we get the Client.ps1 connection back (stable connection - none malfuctions).<br />
 ![7](https://user-images.githubusercontent.com/23490060/88976928-da802980-d2b4-11ea-98db-26a6b61e17f5.png)<br /><br />
 
+
+- **More Information about working with tasks [HERE](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)**<br />
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)**<br />
 
 ---
@@ -115,7 +117,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 3º - Use **`:meterpeter:Adv:Task> delete`** to delete the remote Task by is **display name**.<br />
 ![rel2](https://user-images.githubusercontent.com/23490060/89077208-93a83780-d379-11ea-8f8d-1b92870ee0eb.png)<br /><br />
 
-
+- **More Information about working with tasks [HERE](https://github.com/r00t-3xp10it/meterpeter/wiki/Working-with-Remote-Tasks---Using-Schtasks-Native-Appl)**<br />
 - **[Jump To Top](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#description)**<br />
 
 ---
