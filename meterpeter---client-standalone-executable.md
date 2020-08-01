@@ -53,7 +53,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
   - **Description:** meterpreter users can use this function to **'automatically'** compile the client created by meterpeter C2 into a standalone executable (**.exe**), meterpeter will create **`Client.ps1`** and **`Client.exe`**, Them 'Converts' the Client.ps1 into an **standalone executable**, and finally uses winrar application to **`ZIP`** the binary.exe, and port it to attacker **webroot** directory, to be accessible for deliver (LAN) using meterpeter attack vector URL function.<br />
 
-  - **Remark:** The **Auto-Compile** function its **'only'** available for Windows flavors (attacker system)<br />
+  - **Remark:** The **'Auto-Compile'** function its **'only'** available for Windows flavors (attacker system)
   - **Remark:** This function will delete the **`dropper.bat`** and the correspondent **`zip`** archive from attacker **webroot**, replacing it by the generated standalone executable ziped. (This function will **skip** dropper function to change the PS ExecutionPolicy).<br /><br /><br />
 
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script)
