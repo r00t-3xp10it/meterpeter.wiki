@@ -9,7 +9,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 **Remark**<br />
 - **`$env:TMP`** its the Client Default Working Directory (remote|local)<br />
-- **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** created standalone executable (**rat**) migth trigger issues when working remotelly.<br />
+- **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** created standalone executable migth trigger malfunctions when working remotelly.<br />
 - **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** **auto-compile** function its **'only'** available for Windows flavors (attacker system)<br />
 - Its advice to **[`migrate`](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)** from **`Client.exe`** process as soon as possible, to prevent Client.exe possible malfunctions.<br /><br />
 
