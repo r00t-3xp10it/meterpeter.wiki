@@ -15,7 +15,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 **Article Quick Jump List**<br />
 - [meterpeter - Manually Compile Client](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#ps2exe---manually-compile-client)<br />
-- [meterpeter - Auto-Compile Function](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---auto-compile-function)<br />
+- [meterpeter - The Auto-Compile Function](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter--The--auto-compile-function)<br />
 - [meterpeter - Migrate to a stable connection](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)<br />
 - [meterpeter - Delete remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---delete-remote-task)<br /><br />
 
@@ -49,10 +49,11 @@ on your machines without looking suspicious, that's the reason why we tend to co
 
 <br />
 
-### meterpeter - Auto-Compile function
+### meterpeter - The Auto-Compile function
 
   - **Description:** meterpreter users can use this function to **'automatically'** compile the client created by meterpeter C2 into a standalone executable (**.exe**), meterpeter will create **`Client.ps1`** and **`Client.exe`**, Them 'Converts' the Client.ps1 into an **standalone executable**, and finally uses winrar application to **`ZIP`** the binary.exe, and port it to attacker **webroot** directory, to be accessible for deliver (LAN) using meterpeter attack vector URL function.<br />
 
+  - **Remark:** The **Auto-Compile** function its **'only'** available for Windows flavors (attacker system)<br />
   - **Remark:** This function will delete the **`dropper.bat`** and the correspondent **`zip`** archive from attacker **webroot**, replacing it by the generated standalone executable ziped. (This function will **skip** dropper function to change the PS ExecutionPolicy).<br /><br /><br />
 
 1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script)
