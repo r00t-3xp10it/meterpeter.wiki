@@ -56,7 +56,7 @@ on your machines without looking suspicious, that's the reason why we tend to co
   - **Remark:** The **'Auto-Compile'** function its **'only'** available for Windows flavors (attacker system)
   - **Remark:** This function will delete the **`dropper.bat`** and the correspondent **`zip`** archive from attacker **webroot**, replacing it by the generated standalone executable ziped. (This function will **skip** dropper function to change the PS ExecutionPolicy).<br /><br /><br />
 
-1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script)
+1º - edit **`meterpeter.ps1`** and change the next value to **`$True`**. (Dont forget to **save** the script after)
 ![one](https://user-images.githubusercontent.com/23490060/88992917-72ddd480-d2dc-11ea-8db2-96d2ccdf6ccb.png)<br /><br />
 
 2º - execute **`meterpeter.ps1`** to create both files (Client.ps1 and Client.exe)
