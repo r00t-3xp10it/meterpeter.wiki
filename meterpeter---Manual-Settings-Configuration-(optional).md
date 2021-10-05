@@ -13,5 +13,6 @@ By default meterpeter server (attacker side) sellects the directory where it as 
 Changing this setting to `True` will Spawn a msgbox (`Under Windows Distros`) to sellect another meterpeter working directory.<br />
 
 ## Requirements
-- Edit meterpeter.ps1 (server) and change the `'$ManualWorkingDir'` value to `'True'`, and save the changes before running meterpeter server.
+- Edit meterpeter.ps1 (server) and change the `'$ManualWorkingDir'` value to `'True'`
+  - save the changes made before running meterpeter server.
 ![os](https://user-images.githubusercontent.com/23490060/136012867-18c65001-f983-4d5d-844b-25632e37ec95.png)<br />
