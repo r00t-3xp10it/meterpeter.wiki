@@ -1,6 +1,3 @@
-<H2>meterpeter v2.10.10 - Manual settings (optional)</H2><br /><br />
-
-
 ### Setting
 - Spawn a msgbox to sellect meterpeter working directory?<br /><br />
 
