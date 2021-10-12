@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 |1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering (**`Get-HotFix`**).<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
-#### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines for faster batch execution:</i><b/><br />
+#### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB4569132.bat) and delete the follow lines for faster batch execution:</i><b/><br />
 ![ggg2](https://user-images.githubusercontent.com/23490060/137038853-92c46560-3359-4290-9d1c-555c6670b090.png)<br /><br />
 
 ---
