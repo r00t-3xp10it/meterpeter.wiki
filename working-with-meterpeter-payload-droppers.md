@@ -18,7 +18,7 @@
 
 <br />
 
-### Dropper.bat faster execution:<br />
+### <b><i>Dropper.bat faster execution:</i><b/><br />
 Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines before running meterpeter C2 server ..
 
 - 1 - The line 3 displays terminal windows **TITLE** and security updates installed **(Get-Hotfix)**
