@@ -16,7 +16,7 @@
 |1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering command<br />spawn a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
 
-Dropper.bat faster execution:
+### Dropper.bat faster execution:<br />
 Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines before running meterpeter C2 server ..
 
 - 1 - The line 3 displays terminal windows **TITLE** and security updates installed **(Get-Hotfix)**
