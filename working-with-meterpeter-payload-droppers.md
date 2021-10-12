@@ -16,7 +16,7 @@
 
 ---
 
-|Id|Dropper file name|Format|AV Detection|Execution|
+|Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
 |1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering command.<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
@@ -38,16 +38,13 @@
 
 ---
 
-<br /><br />
+|Id|Dropper file name|Format|Detection|Execution|
+|---|---|---|---|---|
+|1|Update-KB5005101.hta|HTA|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
+<br />
 
 If you wish to supress dropper msgboxs then edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/update.ps1) and change:
 ![rot13](https://user-images.githubusercontent.com/23490060/136720890-102177e0-a02d-492d-be60-08bf6aadac0e.png)
 
 ---
-
-|Id|Dropper file name|Format|AV Detection|Execution|
-|---|---|---|---|---|
-|1|Update-KB5005101.hta|HTA|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
-
-<br />
