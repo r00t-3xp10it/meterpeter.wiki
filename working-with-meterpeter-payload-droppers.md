@@ -5,7 +5,7 @@
 <br /><br />
 
 ## :octocat: Remark<br />
-- **`$env:TMP:`** its the client (payload) default Working Directory (remote)<br /><br />
+- **`$env:TMP:`** its the client (payload) default Working Directory (remote)<br />
 
 <br />
 
