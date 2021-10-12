@@ -38,7 +38,7 @@
 |---|---|---|---|---|
 |3|Update-KB5005101.exe|EXE|[Suspicious](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#remark-about-windows-defender)|uac (admin) \ nouac (user) + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
-#### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/update.ps1) to supress dropper msgboxs:</i><b/><br />
+#### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/update.ps1) to supress dropper msgbox displays:</i><b/><br />
 ![rot13](https://user-images.githubusercontent.com/23490060/136720890-102177e0-a02d-492d-be60-08bf6aadac0e.png)<br /><br />
 
 ---
