@@ -13,9 +13,7 @@
 |---|---|---|---|---|
 |1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering command<br />spawn a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
-<br />
-
-### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines for faster execution:</i><b/><br />
+### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines for faster execution:</i><b/><br /><br />
 
 - 1 - The line 3 displays terminal windows **TITLE** and security updates installed **(Get-Hotfix)**
   - Get-hotfix will take aprox 2-3 seconds to present the security updates list 
