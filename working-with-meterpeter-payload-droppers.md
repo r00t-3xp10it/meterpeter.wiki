@@ -21,7 +21,7 @@
 |1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering command.<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
 #### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines for faster batch execution:</i><b/><br />
-![ggg2](https://user-images.githubusercontent.com/23490060/137035867-a15c5790-ea58-4c37-85b1-889096eb1ae0.png)
+![ggg2](https://user-images.githubusercontent.com/23490060/137035867-a15c5790-ea58-4c37-85b1-889096eb1ae0.png)<br /><br />
 
 ---
 
@@ -30,7 +30,7 @@
 |2|Update-KB5005101.hta|HTA|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [Update.hta](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.ps1) and delete the follow lines to supress mgsbox displays:</i><b/><br />
-![ggg](https://user-images.githubusercontent.com/23490060/137035402-75cf5149-41ae-43d8-8d75-f571ac2b3b5a.png)
+![ggg](https://user-images.githubusercontent.com/23490060/137035402-75cf5149-41ae-43d8-8d75-f571ac2b3b5a.png)<br /><br />
 
 ---
 
@@ -39,6 +39,6 @@
 |3|Update-KB5005101.ps1|EXE|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/update.ps1) to supress dropper msgboxs:</i><b/><br />
-![rot13](https://user-images.githubusercontent.com/23490060/136720890-102177e0-a02d-492d-be60-08bf6aadac0e.png)
+![rot13](https://user-images.githubusercontent.com/23490060/136720890-102177e0-a02d-492d-be60-08bf6aadac0e.png)<br /><br />
 
 ---
