@@ -30,7 +30,7 @@
 |2|Update-KB5005101.hta|HTA|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [Update.hta](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.ps1) and delete the follow lines to supress mgsbox displays:</i><b/><br />
-![ggg](https://user-images.githubusercontent.com/23490060/137035402-75cf5149-41ae-43d8-8d75-f571ac2b3b5a.png)<br /><br />
+![ggg](https://user-images.githubusercontent.com/23490060/137039041-8cd79488-7211-483a-8e97-7ec46e33d270.png)<br /><br />
 
 ---
 
