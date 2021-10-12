@@ -21,8 +21,7 @@
 |1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering (**`Get-HotFix`**).<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
 #### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines for faster batch execution:</i><b/><br />
-![ggg2](https://user-images.githubusercontent.com/23490060/137038219-7c5e6f70-8502-479e-935e-e4a6bcf4e98a.png)
-<br /><br />
+![ggg2](https://user-images.githubusercontent.com/23490060/137038853-92c46560-3359-4290-9d1c-555c6670b090.png)<br /><br />
 
 ---
 
@@ -40,7 +39,6 @@
 |3|Update-KB5005101.exe|EXE|[Suspicious](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#remark-about-windows-defender)|uac (admin) \ nouac (user) + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/update.ps1) to supress dropper msgbox displays:</i><b/><br />
-![ggg3](https://user-images.githubusercontent.com/23490060/137038096-23cb7bf4-a533-4c14-9583-0cfd5be3c63c.png)
-<br /><br />
+![ggg3](https://user-images.githubusercontent.com/23490060/137038626-420fec48-5d50-4001-a271-eda56e71d5e3.png)<br /><br />
 
 ---
