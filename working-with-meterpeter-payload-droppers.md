@@ -1,7 +1,8 @@
 <br />
 
 ### Description
-Project **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** comes equipped with **[`PS2EXE`](https://github.com/r00t-3xp10it/meterpeter/tree/master/PS2EXE)** (By: Ingo Karstein|MScholtes) that allows the attacker to '**compile**' the Client.ps1 created by the meterpeter C2 into an executable (.exe). This WIKI explains how to **auto-compile** the Client.ps1 created by meterpeter C2, how to **manually** compile the Client.ps1 (or any other Powershell scripts), how to migrate from binary.exe process to a stable connection (To prevent binary.exe malfunctions), etc ..<br /><br />
+**[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** auto-creates client (payload) <b><i>dropper(s)</i></b> in three diferent file formats (` BAT | HTA | EXE `), all of the droppers are capable of auto-change-PS-ExecutionPolicy to 'Unrestricted' to be abble to run silent PS1 scripts 
+<br /><br />
 
 ### Why 'convert' the Client.ps1 to standalone executable?
 From the perspective of pentesting, it is difficult to convince the target user to execute any type of script [ .ps1 | .bat | .py ]<br />
