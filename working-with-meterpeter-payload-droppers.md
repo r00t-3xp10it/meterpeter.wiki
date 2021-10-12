@@ -10,7 +10,7 @@
 <br />
 
 ## :octocat: Article Quick Jump List<br />
-- [meterpeter - Manually Compile Client](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#ps2exe---manually-compile-client)<br />
+- [meterpeter - Manual edit KB5005101.bat for faster execution](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#manual-edit-update-kb5005101bat-and-delete-the-follow-lines-for-faster-execution)<br />
 - [meterpeter - The Auto-Compile Function](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---the-auto-compile-function)<br />
 - [meterpeter - Migrate to a stable connection](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)<br />
 - [meterpeter - Delete remote Task](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---delete-remote-task)
