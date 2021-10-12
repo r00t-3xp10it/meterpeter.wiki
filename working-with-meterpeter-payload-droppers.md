@@ -18,7 +18,7 @@
 
 |Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
-|1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering **`Get-HotFix`**.<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
+|1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering (**`Get-HotFix`**).<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
 #### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines for faster batch execution:</i><b/><br />
 ![ggg2](https://user-images.githubusercontent.com/23490060/137035867-a15c5790-ea58-4c37-85b1-889096eb1ae0.png)<br /><br />
