@@ -36,7 +36,7 @@
 
 |Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
-|3|Update-KB5005101.ps1|EXE|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
+|3|Update-KB5005101.exe|EXE|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/update.ps1) to supress dropper msgboxs:</i><b/><br />
 ![rot13](https://user-images.githubusercontent.com/23490060/136720890-102177e0-a02d-492d-be60-08bf6aadac0e.png)<br /><br />
