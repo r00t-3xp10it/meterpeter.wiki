@@ -50,7 +50,7 @@
 
 |Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
-|3|Update.ps1|EXE|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
+|3|Update-KB5005101.ps1|EXE|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 <br />
 
