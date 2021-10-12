@@ -12,7 +12,7 @@
 ## :octocat: Article Quick Jump List<br />
 - [meterpeter - Manual edit KB5005101.bat for faster execution](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#manual-edit-update-kb5005101bat-and-delete-the-follow-lines-for-faster-execution)<br />
 - [meterpeter - Manual edit KB5005101.hta to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---the-auto-compile-function)<br />
-- [meterpeter - Manual edit KB5005101.exe to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)
+- [meterpeter - Manual edit KB5005101.exe to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/meterpeter---client-standalone-executable#meterpeter---migrate-from-clientexe-to-a-stable-connection)<br /><br />
 
 ---
 
