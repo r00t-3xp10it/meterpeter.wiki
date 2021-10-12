@@ -11,7 +11,7 @@
 
 |Id|Dropper file name|Format|AV Detection|Execution|
 |---|---|---|---|---|
-|1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering command<br />spawn a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
+|1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering command.<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
 ### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB5005101) and delete the follow lines for faster execution:</i><b/><br /><br />
 
