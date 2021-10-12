@@ -13,7 +13,7 @@
 
 |Id|Dropper file name|Format|AV Detection|Execution|
 |---|---|---|---|---|
-|1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering cmdline<br /> spawn mimimized cmd prompt while download\executing client|
+|1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Get-Hotfix Social Engineering command<br />spawn a mimimized cmd prompt while download\executing client|
 
 <br />
 
