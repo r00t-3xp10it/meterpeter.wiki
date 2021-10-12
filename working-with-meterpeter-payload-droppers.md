@@ -45,3 +45,9 @@ If you wish to supress dropper msgboxs then edit [update.ps1](https://github.com
 ![rot13](https://user-images.githubusercontent.com/23490060/136720890-102177e0-a02d-492d-be60-08bf6aadac0e.png)
 
 ---
+
+|Id|Dropper file name|Format|AV Detection|Execution|
+|---|---|---|---|---|
+|1|Update-KB5005101.hta|HTA|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />downloads\execute the client in a background process|
+
+<br />
