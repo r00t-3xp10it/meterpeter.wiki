@@ -45,6 +45,7 @@
 <br />
 
 #### <b><i>Manual edit [Update.hta](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.ps1) and delete the follow lines to supress mgsbos:</i><b/><br />
+![ggg](https://user-images.githubusercontent.com/23490060/137035402-75cf5149-41ae-43d8-8d75-f571ac2b3b5a.png)
 
 ---
 
