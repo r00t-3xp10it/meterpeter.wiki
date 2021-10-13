@@ -6,7 +6,7 @@
 
 ## :octocat: Remark<br />
 - **`$env:TMP:`** its the client (payload) default Working Directory (remote)<br />
-- **`Update-KB5005101.bat`** & **`Update-KB5005101.exe`** allow droppers to spawn UAC dialogbox to run elevated if selected.<br />
+- **`Update-KB5005101.bat`** & **`Update-KB5005101.exe`** allow droppers to spawn UAC dialogbox to run elevated. (if selected)<br />
 
 <br />
 
