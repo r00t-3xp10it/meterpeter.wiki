@@ -6,6 +6,7 @@
 
 ## :octocat: Remark<br />
 - **`$env:TMP:`** its the client (payload) default Working Directory (remote)<br />
+- **`dropper.bat & dropper.exe`** allow dropper to spawn UAC dialogbox to run elevated<br />
 
 <br />
 
