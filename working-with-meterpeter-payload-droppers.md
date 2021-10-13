@@ -4,9 +4,9 @@
 **[`meterpeter C2`](https://github.com/r00t-3xp10it/meterpeter)** auto-creates client (payload) <b><i>dropper(s)</i></b> in three diferent file formats (` BAT | HTA | EXE `), all of the droppers are capable of auto-change-PS-ExecutionPolicy to 'Unrestricted' to be abble to silent run PS1 scripts, all droppers will also spawn a messagebox (dialogbox) or any type of Social Engineering technic to better trick target user into executing our payload.
 <br /><br />
 
-#### Why use dropper(s) insted of using the actual payload file?
-1º - The dropper does not contain any malicious code that can be easy flagged by AV<br />
-2º - The dropper preforms PS execution Policy bypass before download\execute real payload<br />
+**Why use dropper(s) insted of using the actual payload file?**<br />
+- The dropper does not contain any malicious code that can be easy flagged by AV<br />
+- The dropper preforms PS execution Policy bypass before download\execute real payload<br />
 <br /><br />
 
 
