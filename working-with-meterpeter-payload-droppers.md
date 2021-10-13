@@ -32,8 +32,9 @@
 |---|---|---|---|---|
 |1|Update-KB5005101.bat|BAT|Undetected|PS ExecutionPolicy bypass + Social Engineering (**`Get-HotFix`**).<br />Spawns a mimimized cmd prompt for a few seconds while downloading\executing the client in a background process|
 
-#### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB4569132.bat) and delete the follow lines for faster batch execution:</i><b/><br />
-![ggg2](https://user-images.githubusercontent.com/23490060/137038853-92c46560-3359-4290-9d1c-555c6670b090.png)<br /><br />
+#### <b><i>Manual edit [Update-KB5005101.bat](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update-KB4569132.bat) and delete the follow lines for faster batch execution:</i><br /><br />
+![ggg2](https://user-images.githubusercontent.com/23490060/137038853-92c46560-3359-4290-9d1c-555c6670b090.png)
+- [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
 ---
 
@@ -45,8 +46,8 @@
 ![ggg](https://user-images.githubusercontent.com/23490060/137039041-8cd79488-7211-483a-8e97-7ec46e33d270.png)<br />
 
 **Remark:** some meterpeter modules migth malfunction in displaying module <b><i>stdout</i></b> when using HTA droppers ..
+- [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
-<br /><br />
 
 ---
 
@@ -55,6 +56,7 @@
 |3|Update-KB5005101.exe|EXE|[Suspicious](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#remark-about-windows-defender)|uac (admin) \ nouac (user) + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/update.ps1) and change the next value to supress dropper msgbox displays:</i><b/><br />
-![ggg3](https://user-images.githubusercontent.com/23490060/137040465-b88d5d99-482d-402e-8ed1-1cbee63b7758.png)<br /><br />
+![ggg3](https://user-images.githubusercontent.com/23490060/137040465-b88d5d99-482d-402e-8ed1-1cbee63b7758.png)
+- [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
 ---
