@@ -22,7 +22,7 @@
 <br />
 
 ## :octocat: Article Quick Jump List<br />
-- [meterpeter - Manual edit KB5005101.bat for faster execution](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#manual-edit-update-kb5005101bat-and-delete-the-follow-lines-for-faster-execution)<br />
+- [meterpeter - Manual edit KB5005101.bat for faster execution](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#manual-edit-update-kb5005101bat-and-delete-the-follow-lines-for-faster-batch-execution)<br />
 - [meterpeter - Manual edit KB5005101.hta to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers/_edit#manual-edit-updatehta-and-delete-the-follow-lines-to-supress-mgsbos)<br />
 - [meterpeter - Manual edit KB5005101.exe to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#manual-edit-updateps1-and-change-the-next-value-to-supress-dropper-msgbox-displays)<br /><br />
 
