@@ -45,7 +45,7 @@
 #### <b><i>Manual edit [Update.hta](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.hta) and delete the follow lines to supress mgsbox displays:</i><b/><br />
 ![ggg](https://user-images.githubusercontent.com/23490060/137039041-8cd79488-7211-483a-8e97-7ec46e33d270.png)<br />
 
-**Remark:** some meterpeter modules migth malfunction in displaying module <b><i>stdout</i></b> when using HTA droppers ..
+- **Remark:** some meterpeter modules migth malfunction in displaying module <b><i>stdout</i></b> when using HTA droppers ..
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
 
