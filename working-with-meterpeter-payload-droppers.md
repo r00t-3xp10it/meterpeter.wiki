@@ -18,8 +18,8 @@
 ## :octocat: Remark<br />
 - **`$Env:TMP`** its the client (payload) default Working Directory (remote host)<br />
 - **`Update-KB5005101.bat`** & **`Update-KB5005101.exe`** allow droppers to spawn UAC dialog box(s) to run elevated. (if selected)<br />
-- The service **`LanManServer`** 'running' on target is mandatory requirement <b><i>to trigger</i></b> UAC elevation in **`Update-KB5005101.bat`**<br />
-  - If sellected UAC elevation on Update-KB5005101.bat and the service its stoped, then dropper will enter in an infinite loop (not good).
+- The service **`LanManServer`** 'running' on target is mandatory requirement <b><i>to trigger</i></b> UAC elevation on **`Update-KB5005101.bat`**<br />
+  - If sellected UAC elevation on Batch file and the service its stoped, then dropper will enter in an infinite loop (not good).
 
 <br />
 
