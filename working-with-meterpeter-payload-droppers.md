@@ -39,7 +39,7 @@
 The service **`LanManServer`** 'running' on target is a mandatory requirement <b><i>to trigger</i></b> UAC elevation on **`Update-KB5005101.bat`**<br />
 If sellected UAC elevation on Batch file and the service its stoped, then the dropper will enter in an infinite loop (not good).<br />
 To prevent that a new function its added to Batch dropper that cheks for LanManServer service state before spawning the UAC<br />
-dialogbox. If the service its stoped on target macine, then the dropper will be executed under <b><i>UserLand</i></b> privileges token.<br />
+dialogbox. If the service its stoped on target macine, then the dropper will be executed under <b><i>'UserLand'</i></b> privileges token.<br />
 ![poise](https://user-images.githubusercontent.com/23490060/137410148-cb62266a-6245-40e0-a36e-9a59e60e0f87.png)
 
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
