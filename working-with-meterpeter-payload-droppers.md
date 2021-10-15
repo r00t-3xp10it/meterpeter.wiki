@@ -17,7 +17,7 @@
 
 ## :octocat: Remark<br />
 - **`$Env:TMP`** its the client (payload) default Working Directory (remote host)<br />
-- **`Update-KB5005101.bat`** & **`Update-KB5005101.exe`** allow droppers to spawn UAC dialog box(s) to run elevated. (if selected)<br />
+- **`Update-KB5005101.bat`** & **`Update-KB5005101.exe`** allow droppers to spawn UAC dialog box(s) to run elevated. ( <b><i>if selected</i></b> )<br />
 - The service **`LanManServer`** 'running' on target is mandatory requirement <b><i>to trigger</i></b> UAC elevation on **`Update-KB5005101.bat`**<br />
 
 <br />
