@@ -67,7 +67,7 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 #### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.ps1) and change the next value to supress dropper msgbox displays:</i><b/><br />
 ![ggg3](https://user-images.githubusercontent.com/23490060/137040465-b88d5d99-482d-402e-8ed1-1cbee63b7758.png)
 
-#### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.ps1) and change the next value to supress auto-set-powershell-execution-policy-to-unrestricted:</i><b/><br />
+#### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.ps1) and delete the follow cmdline to supress auto-set-powershell-execution-policy-to-unrestricted:</i><b/><br />
 ![dropperdois](https://user-images.githubusercontent.com/23490060/147389446-adbd718d-37ac-4df1-af7c-fe3fb9b0c621.png)
 
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
