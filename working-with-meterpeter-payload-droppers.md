@@ -50,6 +50,10 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 #### <b><i>Manual edit [Update.hta](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.hta) and delete the follow lines to supress mgsbox displays:</i><b/><br />
 ![ggg](https://user-images.githubusercontent.com/23490060/137039041-8cd79488-7211-483a-8e97-7ec46e33d270.png)<br />
 
+
+#### <b><i>Manual edit [Update.hta](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.hta) and delete the follow line to supress auto-set-powershell-execution-policy-to-unrestricted:</i><b/><br />
+![auto-set](https://user-images.githubusercontent.com/23490060/147389111-8d551953-790c-4b3e-9850-f6deddc01fbf.png)
+
 - **Remark:** some meterpeter modules migth malfunction in displaying module <b><i>stdout</i></b> when using HTA droppers ..
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
@@ -61,6 +65,7 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 |3|Update-KB5005101.exe|EXE|[Suspicious](https://github.com/r00t-3xp10it/meterpeter/blob/master/README.md#remark-about-windows-defender)|uac (admin) \ nouac (user) + Social Engineering msgbox.<br />downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [update.ps1](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Update.ps1) and change the next value to supress dropper msgbox displays:</i><b/><br />
+
 ![ggg3](https://user-images.githubusercontent.com/23490060/137040465-b88d5d99-482d-402e-8ed1-1cbee63b7758.png)
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
