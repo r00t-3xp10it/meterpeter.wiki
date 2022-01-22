@@ -81,7 +81,7 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 |---|---|---|---|---|
 |Not Available|User Input|EXE|UnDetected|download\execute the client.ps1 in background process|
 
-#### The follow Program.cs (not implemented in @Meterpeter yet) can be `Manually` compiled to standalone executable to download\execute our client.ps1 in ram ( FileLess ), for that we just change the `'Program.StartInfo.Arguments()'` api to point to our client.ps1 Then download `CsOnTheFly.ps1` cmdlet to compile the Program.cs to standalone executable with icon and file description all completed.
+#### The follow Program.cs (not implemented in @Meterpeter yet) can be `Manually` compiled to standalone executable to download\execute our client.ps1 in ram ( FileLess ), for that we just change the `'Program.StartInfo.Arguments()'` api to point to our client.ps1 Then download `CsOnTheFly.ps1` cmdlet to compile the Program.cs to standalone executable.
 ![CsOnTheFly2](https://user-images.githubusercontent.com/23490060/150617459-be5b615f-9e60-4c0b-be6f-4e840d2214ab.png)<br />
 
 ---
