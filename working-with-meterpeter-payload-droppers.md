@@ -81,7 +81,7 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 
 |Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
-|null|null|EXE|UnDetected|downloads\execute the client.ps1 in background process|
+|null|User Input|EXE|UnDetected|downloads\execute the client.ps1 in background process|
 
 
 
