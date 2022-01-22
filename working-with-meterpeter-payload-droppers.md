@@ -72,4 +72,20 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
+
+---
+
+<br />
+
+## Easter Egg Dropper
+
+|Id|Dropper file name|Format|Detection|Execution|
+|---|---|---|---|---|
+|null|null|EXE|UnDetected|downloads\execute the client.ps1 in background process|
+
+
+
+#### The follow Program.cs (not implemented in @Meterpeter yet) can be `Manually` compiled to standalone executable to download\execute our client.ps1 in ram ( FileLess )
+![CsOnTheFly2](https://user-images.githubusercontent.com/23490060/150617459-be5b615f-9e60-4c0b-be6f-4e840d2214ab.png)<br />
+
 ---
