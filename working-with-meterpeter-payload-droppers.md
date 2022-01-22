@@ -75,7 +75,7 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 
 ---
 
-## :octocat: Easter Egg Program.cs(EXE) Dropper
+## :octocat: Easter Egg - Program.cs(EXE) Dropper
 
 |Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
