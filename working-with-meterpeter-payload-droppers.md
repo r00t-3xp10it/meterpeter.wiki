@@ -12,6 +12,7 @@
 - The dropper performs manual UAC elevation (UAC dialogbox) before download\execute the real payload<br />
 - The dropper will download\execute our payload in a background process detach from parent process (hidden)<br />
 - The dropper can be safe deleted after execution, because our payload its running in a diferent process (orphan)<br />
+- Normally people scans payloads on virustotal, this way they are scanning the dropper sourcecode (not malicious) and leave the payload alone ;) ..
 <br /><br />
 
 
