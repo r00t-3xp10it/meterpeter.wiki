@@ -83,5 +83,6 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 
 #### The follow Program.cs (not implemented in @Meterpeter yet) can be `Manually` compiled to standalone executable to download\execute our client.ps1 in ram ( FileLess ), for that just change the `'Program.StartInfo.Arguments()'` API to point to our client.ps1, Then download `CsOnTheFly.ps1` cmdlet to compile the Program.cs into standalone executable.
 ![CsOnTheFly2](https://user-images.githubusercontent.com/23490060/150617459-be5b615f-9e60-4c0b-be6f-4e840d2214ab.png)<br />
+- [https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CScrandle_fileless.cs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CScrandle_fileless.cs)
 
 ---
