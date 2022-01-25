@@ -41,7 +41,7 @@ The service **`LanManServer`** 'running' on target is a mandatory requirement <b
 ![poise](https://user-images.githubusercontent.com/23490060/137410148-cb62266a-6245-40e0-a36e-9a59e60e0f87.png)
 
 The 2º line in the batch file makes the cmd prompt to start in 'minimized' state ..
-![dropper](https://user-images.githubusercontent.com/23490060/150998375-63e6786c-3426-4bfe-bbca-103e4fec6893.png)
+![dropper](https://user-images.githubusercontent.com/23490060/150999241-769a7d9e-839a-4a5a-bf2f-ad84ffce1552.png)
 
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
