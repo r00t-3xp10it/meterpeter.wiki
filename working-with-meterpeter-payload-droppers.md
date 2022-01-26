@@ -79,7 +79,7 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 
 ---
 
-## :octocat: Easter Egg - Program.cs(EXE) Payload Dropper
+## :octocat: Easter Egg - Program.cs(EXE) 'FileLess' Payload Dropper
 
 |Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
