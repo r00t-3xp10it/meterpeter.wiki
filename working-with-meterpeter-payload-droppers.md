@@ -94,6 +94,7 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 
 ##### Final Notes:
 - This vbs template will be heavily obfuscated with the help of [vbs_obfuscator.vbs from @DoctorLai](https://github.com/r00t-3xp10it/VBScript_Obfuscator/blob/master/vbs_obfuscator.vbs)
+
 ![exec](https://user-images.githubusercontent.com/23490060/151601367-a89736f4-3352-448d-aa0c-dd05d3a5761d.jpg)
 
 
