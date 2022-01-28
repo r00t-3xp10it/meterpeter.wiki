@@ -86,7 +86,7 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 #### <b><i>Manual edit [Download_Crandle.vbs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Download_Crandle.vbs) and delete the follow cmdline to supress dropper msgbox displays:</i><b/><br />
 ![msgbox](https://user-images.githubusercontent.com/23490060/151597513-7a1b0fc8-c419-414a-9532-a0483656eaaa.png)
 
-#### <b><i>Manual edit [Download_Crandle.vbs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Download_Crandle.vbs) and delete the follow cmdline to supress auto-set-powershell-execution-policy-to-unrestricted:</i><b/><br />
+#### <b><i>Edit [Download_Crandle.vbs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Download_Crandle.vbs) and delete the cmdline to supress auto-set-powershell-execution-policy-to-unrestricted:</i><b/><br />
 ![unrestricted](https://user-images.githubusercontent.com/23490060/151597999-f9fd942f-d750-4cda-873a-39359ef0cc26.png)
 
 #### <b><i>Manual edit [Download_Crandle.vbs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Download_Crandle.vbs) and delete the follow cmdline to stop Download_Crandle.vbs from auto-delete-it-self after execution:</i><b/><br />
