@@ -93,7 +93,7 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 ![autodelete](https://user-images.githubusercontent.com/23490060/151598353-168b4265-8ca0-4783-8305-155380410a98.png)
 
 ##### Final Notes:
-   This vbs template will be heavily obfuscated with the help of [vbs_obfuscator.vbs from @DoctorLai](https://github.com/r00t-3xp10it/VBScript_Obfuscator/blob/master/vbs_obfuscator.vbs)
+- This vbs template will be heavily obfuscated with the help of [vbs_obfuscator.vbs from @DoctorLai](https://github.com/r00t-3xp10it/VBScript_Obfuscator/blob/master/vbs_obfuscator.vbs)
 
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
