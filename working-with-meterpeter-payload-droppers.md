@@ -105,9 +105,7 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 
 ![exec](https://user-images.githubusercontent.com/23490060/151601367-a89736f4-3352-448d-aa0c-dd05d3a5761d.jpg)
 
-
 - [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
-
 
 ---
 
@@ -122,5 +120,7 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 - [https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CScrandle_fileless.cs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CScrandle_fileless.cs)
 - [https://gist.github.com/r00t-3xp10it/434fea2e7247fe8d27ccf44107dcc14d#gistcomment-4036392](https://gist.github.com/r00t-3xp10it/434fea2e7247fe8d27ccf44107dcc14d#gistcomment-4036392)
 - [https://docs.microsoft.com/en-us/windows/security/threat-protection/intelligence/fileless-threats](https://docs.microsoft.com/en-us/windows/security/threat-protection/intelligence/fileless-threats?fbclid=IwAR32zlJtX6L_ayiKcjZf7JD5h2EjcYcca-5PDTdgCfFo9_CYgPsZuKVBVWg)
+
+- [Article Quick Jump List](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-article-quick-jump-list)<br /><br />
 
 ---
