@@ -27,7 +27,7 @@
 - [meterpeter - Manual edit KB5005101.bat for faster execution](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-kb5005101bat)<br />
 - [meterpeter - Manual edit KB5005101.hta to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-kb5005101hta)<br />
 - [meterpeter - Manual edit KB5005101.exe to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-kb5005101exe)<br />
-- [meterpeter - Manual edit Update-KB5005101.vbs to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-kb5005101vbs)<br /><br />
+- [meterpeter - Manual edit KB5005101.vbs to supress Social Engineering msgboxs](https://github.com/r00t-3xp10it/meterpeter/wiki/working-with-meterpeter-payload-droppers#octocat-kb5005101vbs)<br /><br />
 
 ---
 ## :octocat: KB5005101.bat
