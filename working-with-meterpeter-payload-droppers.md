@@ -84,7 +84,7 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 
 |Id|Dropper file name|Format|Detection|Execution|
 |---|---|---|---|---|
-|4|Update-KB5005101.vbs|VBS|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox.<br />UAC elevation dialogbox + vbscript auto-delete-in-the-end<br />downloads\execute the client in a background process|
+|4|Update-KB5005101.vbs|VBS|Undetected|PS ExecutionPolicy bypass + Social Engineering msgbox +<br />UAC elevation dialogbox + vbscript auto-delete-in-the-end<br />+ downloads\execute the client in a background process|
 
 #### <b><i>Manual edit [Download_Crandle.vbs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Download_Crandle.vbs) and delete the follow cmdline to supress dropper msgbox displays:</i><b/><br />
 ![msgbox](https://user-images.githubusercontent.com/23490060/151597513-7a1b0fc8-c419-414a-9532-a0483656eaaa.png)
