@@ -92,6 +92,9 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 #### <b><i>Edit [Download_Crandle.vbs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/Download_Crandle.vbs) and delete the next cmdline to stop Download_Crandle.vbs from auto-delete-it-self:</i><b/><br />
 ![autodelete](https://user-images.githubusercontent.com/23490060/151598353-168b4265-8ca0-4783-8305-155380410a98.png)
 
+#### <b><i>Function that checks if current process (shell) its running under administrator pivileges,if not it spawns UAC dialogbox to run elevated </i><b/><br />
+![runas](https://user-images.githubusercontent.com/23490060/151640195-f9832bcb-8848-4a5a-9e91-44be3af7816a.png)
+
 ##### Final Notes:
 - This vbs template will be heavily obfuscated with the help of [vbs_obfuscator.vbs from @DoctorLai](https://github.com/r00t-3xp10it/VBScript_Obfuscator/blob/master/vbs_obfuscator.vbs)
 
