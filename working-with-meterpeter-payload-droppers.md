@@ -121,5 +121,6 @@ The 2º line in the batch file makes the cmd prompt to start in 'minimized' stat
 ![CsOnTheFly2](https://user-images.githubusercontent.com/23490060/150617459-be5b615f-9e60-4c0b-be6f-4e840d2214ab.png)<br />
 - [https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CScrandle_fileless.cs](https://github.com/r00t-3xp10it/meterpeter/blob/master/mimiRatz/CScrandle_fileless.cs)
 - [https://gist.github.com/r00t-3xp10it/434fea2e7247fe8d27ccf44107dcc14d#gistcomment-4036392](https://gist.github.com/r00t-3xp10it/434fea2e7247fe8d27ccf44107dcc14d#gistcomment-4036392)
+- [https://docs.microsoft.com/en-us/windows/security/threat-protection/intelligence/fileless-threats?fbclid=IwAR32zlJtX6L_ayiKcjZf7JD5h2EjcYcca-5PDTdgCfFo9_CYgPsZuKVBVWg](https://docs.microsoft.com/en-us/windows/security/threat-protection/intelligence/fileless-threats?fbclid=IwAR32zlJtX6L_ayiKcjZf7JD5h2EjcYcca-5PDTdgCfFo9_CYgPsZuKVBVWg)
 
 ---
